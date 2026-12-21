@@ -324,6 +324,24 @@ def main():
           return { recto, verso, boites: p ? [p.boite] : [] };""")
         verifier(c["recto"] and c["verso"] and c["boites"] == [3],
                  "hors ligne : une carte se retourne et « Facile » l'envoie en boîte 3 (%s → %s, boîte %s)" % (c["recto"], c["verso"], c["boites"]))
+        t = nav.js("""
+          location.hash = '#trous';
+          for (let i = 0; i < 30 && !document.getElementById('saisie-trou'); i++) await new Promise((ok) => setTimeout(ok, 100));
+          const phrase = document.querySelector('.phrase-trou').textContent;
+          document.getElementById('saisie-trou').value = 'Schluessel';
+          document.getElementById('verifier').click();
+          await new Promise((ok) => setTimeout(ok, 200));
+          const bien = document.querySelector('[data-note="bien"]');
+          if (bien) bien.click();
+          await new Promise((ok) => setTimeout(ok, 400));
+          const db = await new Promise((ok) => { const q = indexedDB.open('gru'); q.onsuccess = () => ok(q.result); });
+          const p = await new Promise((ok) => { const q = db.transaction('progression').objectStore('progression').get('trou:mot:schlüssel|n|der'); q.onsuccess = () => ok(q.result); });
+          db.close();
+          location.hash = '#accueil';
+          await new Promise((ok) => setTimeout(ok, 300));
+          return { phrase, juste: !!bien, boite: p ? p.boite : null };""")
+        verifier(t["juste"] and t["boite"] == 2 and "Büro" in t["phrase"],
+                 "hors ligne : une phrase à trous s'affiche, « Schluessel » est accepté et la fiche passe en boîte 2")
         b = nav.js("""
           location.hash = '#bibliotheque';
           for (let i = 0; i < 30 && !document.getElementById('compte'); i++) await new Promise((ok) => setTimeout(ok, 100));
