@@ -63,6 +63,7 @@
 }
 
 * { box-sizing: border-box; }
+[hidden] { display: none !important; } /* l'attribut hidden l'emporte sur display des boutons */
 
 html {
   -webkit-text-size-adjust: 100%;
@@ -501,6 +502,139 @@ button, .bouton, .onglet {
   cursor: pointer;
 }
 .touche:active { background: var(--bordure); }
+
+/* ---------- Bibliothèque ---------- */
+
+.mes-listes { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
+.boutons-listes { display: flex; flex-wrap: wrap; gap: 8px; }
+.boutons-listes .bouton { padding: 8px 14px; }
+
+.barre-recherche { display: flex; gap: 8px; margin: 14px 0 0; }
+.barre-recherche input {
+  flex: 1;
+  min-width: 0;
+  min-height: 44px;
+  padding: 8px 14px;
+  font: inherit;
+  font-size: 17px;
+  color: var(--texte);
+  background: var(--surface);
+  border: 1px solid var(--bordure);
+  border-radius: 12px;
+  -webkit-appearance: none;
+  appearance: none;
+}
+.barre-recherche input:focus { outline: 3px solid var(--or); outline-offset: 0; border-color: transparent; }
+.pastille:empty { display: none; }
+.pastille {
+  min-width: 22px;
+  height: 22px;
+  padding: 0 6px;
+  border-radius: 11px;
+  background: var(--bouton-fond);
+  color: var(--bouton-texte);
+  font-size: 13px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.filtres { margin-top: 10px; display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.filtres[hidden] { display: none; }
+.filtres label { display: flex; flex-direction: column; gap: 4px; font-size: 15px; font-weight: 600; color: var(--texte-2); }
+.filtres select {
+  min-height: 44px;
+  font: inherit;
+  font-size: 17px;
+  font-weight: 400;
+  color: var(--texte);
+  background: var(--surface-2);
+  border: 1px solid var(--bordure);
+  border-radius: 10px;
+  padding: 6px 10px;
+}
+.filtres .case { grid-column: 1 / -1; flex-direction: row; align-items: center; gap: 12px; font-weight: 400; color: var(--texte); font-size: 17px; }
+.filtres .case input { width: 24px; height: 24px; flex-shrink: 0; accent-color: var(--bouton-fond); }
+.filtres .case span { display: flex; flex-direction: column; }
+.filtres .case small { color: var(--texte-2); font-size: 14px; }
+.filtres > .bouton { grid-column: 1 / -1; }
+
+.compte { margin: 12px 2px 6px; }
+.liste-fiches { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+.fiche-ligne {
+  width: 100%;
+  min-height: 56px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 14px;
+  text-align: left;
+  font: inherit;
+  color: var(--texte);
+  background: var(--surface);
+  border: 1px solid var(--bordure);
+  border-radius: 12px;
+  cursor: pointer;
+}
+.fiche-ligne.choisie { border: 2px solid var(--accent); padding: 9px 13px; }
+.fiche-textes { display: flex; flex-direction: column; gap: 1px; min-width: 0; }
+.fiche-de { font-weight: 700; overflow-wrap: anywhere; }
+.fiche-fr { color: var(--texte-2); font-size: 15px; overflow-wrap: anywhere; }
+.fiche-boites { color: var(--texte-2); font-size: 13px; }
+.fiche-infos { display: flex; flex-direction: column; align-items: flex-end; gap: 4px; flex-shrink: 0; }
+.etiquette-perso { color: var(--or-texte); }
+.difficile { color: var(--danger); font-weight: 700; }
+.etiquette.difficile { color: var(--danger); }
+.marque-verif, .marque-signale {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  margin-left: 6px;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 700;
+  vertical-align: 2px;
+  background: var(--surface-2);
+  color: var(--or-texte);
+}
+.marque-signale { color: var(--danger); }
+.liste-fiches .vide { padding: 24px 16px; }
+
+.fiche-detail h3 { margin-top: 20px; }
+.fiche-titre { font-size: 28px; margin: 10px 0 8px; overflow-wrap: anywhere; }
+.etiquettes-gauche { justify-content: flex-start; }
+.etiquette-statut-signale { color: var(--danger); }
+.etiquette-statut-non_verifie { color: var(--or-texte); }
+.formes-fiche { margin: 4px 0 10px; }
+.auxiliaire { white-space: pre-line; }
+.texte-droite { text-align: right; }
+.sens { margin: 0; padding-left: 22px; }
+.fiche-detail .groupe { margin-bottom: 8px; }
+.fiche-detail .bouton-danger { margin-top: 12px; }
+
+.rapport .resume-import { margin: 8px 0 12px; padding-left: 20px; font-weight: 600; }
+.rapport .resume-import .rejet { color: var(--danger); }
+.liste-rapport { margin: 0; padding: 12px 16px 12px 34px; display: flex; flex-direction: column; gap: 6px; font-size: 15px; }
+.avertissement { border-left: 4px solid var(--or); padding: 4px 0 4px 10px; }
+
+/* iPhone : la liste, ou la fiche en plein écran */
+@media (max-width: 767px) {
+  .biblio.vue-detail .biblio-liste { display: none; }
+  .biblio:not(.vue-detail) .biblio-detail { display: none; }
+}
+/* iPad : la fiche reste visible pendant qu'on fait défiler la liste */
+@media (min-width: 768px) {
+  .biblio-detail {
+    position: sticky;
+    top: calc(env(safe-area-inset-top) + 76px);
+    max-height: calc(100vh - env(safe-area-inset-top) - 76px - var(--haut-onglets) - env(safe-area-inset-bottom) - 16px);
+    overflow-y: auto;
+  }
+  .deux-colonnes.biblio { grid-template-columns: minmax(300px, 420px) 1fr; }
+}
 
 /* ---------- iPad et grands écrans ---------- */
 
