@@ -313,7 +313,7 @@ def main():
           location.hash = '#accueil';
           await new Promise((ok) => setTimeout(ok, 300));
           return { compte };""")
-        verifier(b["compte"] == "260 fiches", "hors ligne : la bibliothèque affiche les 260 verbes (%s)" % b["compte"])
+        verifier(b["compte"] == "1060 fiches", "hors ligne : la bibliothèque affiche les 260 verbes et les 800 mots (%s)" % b["compte"])
 
         # 3. Version 2 publiée : 1er lancement en ligne = bandeau, 2e lancement = version 2
         changer_version(copie, 2)
