@@ -380,6 +380,19 @@ def main():
           return { n, justes, fin };""")
         verifier(f["n"] == 4 and f["justes"] == 4 and "Exercice terminé" in f["fin"],
                  "hors ligne : l'exercice de la famille de kommen se joue jusqu'au bout (4 verbes justes)")
+        st = nav.js("""
+          location.hash = '#stats';
+          for (let i = 0; i < 30 && !document.querySelector('.serie-chiffre'); i++) await new Promise((ok) => setTimeout(ok, 100));
+          const serie = document.querySelector('.serie-chiffre') ? document.querySelector('.serie-chiffre strong').textContent : null;
+          const blocs = document.querySelectorAll('.stats-mode').length;
+          const trous = [...document.querySelectorAll('.stats-mode')].find((b) => b.querySelector('h2').textContent === 'Phrases à trous');
+          const vues = trous && trous.querySelector('.chiffres strong') ? trous.querySelector('.chiffres strong').textContent : null;
+          location.hash = '#accueil';
+          await new Promise((ok) => setTimeout(ok, 400));
+          const accueil = document.querySelector('.serie-accueil') ? document.querySelector('.serie-accueil').textContent : '';
+          return { serie, blocs, vues, accueil };""")
+        verifier(st["serie"] == "1" and st["blocs"] == 4 and int(st["vues"] or 0) >= 1 and "1 jour" in st["accueil"],
+                 "hors ligne : Stats affiche la série (1 jour), les 4 blocs et les phrases vues ; l'accueil affiche la série (%s)" % st)
         b = nav.js("""
           location.hash = '#bibliotheque';
           for (let i = 0; i < 30 && !document.getElementById('compte'); i++) await new Promise((ok) => setTimeout(ok, 100));
