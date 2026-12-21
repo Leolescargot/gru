@@ -6,7 +6,7 @@ Usage privé, dans un cercle familial. Pas de compte, pas de publicité, pas d'a
 
 Adresse : https://leolescargot.github.io/gru/
 
-> État : étape 1 (socle de l'app, sauvegarde). Les modes de révision arrivent aux étapes suivantes ; les sections marquées « à venir » seront complétées au fil des étapes.
+> État : étape 2 (verbes irréguliers et entraîneur de verbes). Les autres modes de révision arrivent aux étapes suivantes ; les sections marquées « à venir » seront complétées au fil des étapes.
 
 ## Installation sur iPhone et iPad
 
@@ -70,7 +70,13 @@ Régénérer les icônes à partir de `icons/icon.svg` (avec qlmanage, fourni pa
 python3 outils/icones.py
 ```
 
-Contrôles du pack base : *à venir (étape 2)*.
+Contrôles du pack base : ils font partie des tests (`tests/donnees-verbes.test.js`) et se lancent avec la même commande. Ils vérifient `data/verbes.csv` :
+- colonnes et champs obligatoires, valeurs de `level`, `type` et `status` ;
+- marque finale du participe (`*` ou `(*)`), `aux_info` rempli seulement pour `(*)` ;
+- `cloze` présent tel quel dans `example_de`, au plus 3 sens dans `fr`, aucun id en double ;
+- chaque racine (`root`) existe dans le pack, et les formes d'un verbe préfixé concordent avec celles de sa racine (fährt ab / fuhr ab / abgefahren, versteht / verstand / verstanden).
+
+Un problème est signalé avec son numéro de ligne dans le fichier.
 
 ## Format des fichiers CSV d'import
 
@@ -87,6 +93,6 @@ Contrôles du pack base : *à venir (étape 2)*.
 - `js/logique/` : règles pures, sans accès à la page, testées automatiquement.
 - `js/stockage/` : IndexedDB (progression, fiches perso, journal) et localStorage (réglages).
 - `js/ecrans/`, `js/ui/` : écrans et éléments d'interface.
-- `data/` : pack base (`mots.csv`, `verbes.csv`), à venir.
+- `data/` : pack base. `verbes.csv` (260 verbes irréguliers, étape 2) ; `mots.csv` à venir (étape 4).
 - `tests/` : tests automatiques ; `outils/` : serveur local, icônes, vérification hors ligne.
 - `prive/` : fichiers personnels, jamais publiés (exclu par `.gitignore`).

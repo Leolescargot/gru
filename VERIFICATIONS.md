@@ -38,6 +38,27 @@ Ces points ne peuvent pas être vérifiés automatiquement sur le Mac. Cocher ch
 - [ ] Variante : ignorer le bandeau, fermer l'app, la rouvrir : la version 2 est affichée.
 - [ ] Le thème choisi et la date du dernier export sont conservés après la mise à jour.
 
+## Étape 2 : entraîneur de verbes
+
+### Saisie au clavier (réglage par défaut)
+- [ ] Accueil : « Verbes irréguliers : 0 à réviser · 10 nouveaux » au premier lancement ; toucher la carte ouvre l'entraîneur.
+- [ ] Au toucher du premier champ, le clavier s'ouvre et la rangée **ä ö ü ß *** apparaît juste au-dessus, sans cacher le champ.
+- [ ] Les touches de la rangée écrivent dans le champ sans fermer le clavier.
+- [ ] La touche « Suivant » du clavier passe au champ suivant ; « OK » sur le participe vérifie.
+- [ ] iOS ne met pas de majuscule, ne corrige pas et ne propose pas de mots.
+- [ ] Paysage sur iPhone : le champ actif reste visible au-dessus du clavier et de la rangée.
+- [ ] Après la vérification, les boutons Dur / Bien / Facile (ou Continuer) sont visibles sans devoir chercher.
+- [ ] « J'avais juste » transforme la forme en juste ; si les trois sont justes, Dur / Bien / Facile apparaissent.
+
+### QCM (Réglages → Révisions → Verbes irréguliers → QCM)
+- [ ] 4 propositions par forme, faciles à toucher ; la bonne réponse apparaît en vert après vérification, la mauvaise en rouge barrée.
+
+### Session
+- [ ] Un verbe raté revient plus tard dans la même session.
+- [ ] « Terminer » (en haut à droite, après une réponse) affiche le bilan.
+- [ ] Après une session, l'accueil affiche le bon nombre de verbes restants ; le lendemain, les verbes revus apparaissent « à réviser ».
+- [ ] En **mode avion**, l'entraîneur fonctionne (les verbes se chargent, les réponses sont enregistrées).
+- [ ] Pendant une session, aucun bandeau de mise à jour n'apparaît ; il apparaît à la fin.
+
 ## Étapes suivantes (à compléter)
-- [ ] Le clavier iOS ne masque pas le champ de saisie (étape 2b).
 - [ ] Import d'un CSV exporté de Numbers et d'Excel (étape 3).
