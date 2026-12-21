@@ -701,3 +701,27 @@ button, .bouton, .onglet {
 .notation-2 { grid-template-columns: repeat(2, 1fr); }
 #revision-libre { flex-direction: column; gap: 0; margin-top: 12px; }
 #revision-libre small { font-weight: 400; font-size: 13px; opacity: .85; }
+
+/* ---------- Phrases à trous (F4) ---------- */
+
+.phrase-trou { font-size: 22px; line-height: 1.5; margin: 12px 0 8px; overflow-wrap: anywhere; }
+.trou {
+  display: inline-block;
+  min-width: 4.5em;
+  border-bottom: 3px solid var(--or);
+  margin: 0 2px;
+  padding: 0 4px;
+  font-weight: 700;
+  text-align: center;
+}
+.trou.juste { color: var(--succes); border-bottom-color: var(--succes); }
+.trou.fausse { color: var(--danger); border-bottom-color: var(--danger); }
+.bouton-indice { margin: 4px auto 0; }
+.indice { margin: 8px 0 0; color: var(--texte-2); font-size: 18px; }
+.reponse-trou { margin-top: 16px; display: flex; flex-direction: column; gap: 12px; }
+.reponse-trou .forme input[type="text"] { text-align: center; }
+.verdict-trou { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; font-size: 18px; margin: 0 0 12px; }
+.verdict-trou.juste .signe { color: var(--succes); font-weight: 700; }
+.verdict-trou.fausse .signe { color: var(--danger); font-weight: 700; }
+.verdict-trou .barre { text-decoration: line-through; text-decoration-color: var(--danger); }
+.verdict-trou .bouton-petit { margin-left: auto; }
