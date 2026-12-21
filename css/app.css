@@ -375,8 +375,6 @@ button, .bouton, .onglet {
 .mode:active { transform: scale(.99); }
 .mode-calme { border-left-color: var(--bordure); }
 .mode-calme .mode-compteur { color: var(--texte-2); }
-.mode-inactif { border-left-color: var(--bordure); color: var(--texte-2); }
-.mode-inactif strong { color: var(--texte-2); }
 
 /* ---------- Entraîneur de verbes ---------- */
 
@@ -797,3 +795,52 @@ button, .bouton, .onglet {
 }
 .intro-familles .bouton, .familles-detail .bouton, .lien-famille { flex-direction: column; gap: 0; text-align: center; }
 .intro-familles .bouton small, .familles-detail .bouton small, .lien-famille small { font-weight: 400; font-size: 13px; opacity: .85; }
+
+/* ---------- Statistiques (F7) ---------- */
+
+.stats { gap: 14px; }
+.serie-stats { text-align: center; }
+.serie-chiffre { margin: 4px 0; font-size: 20px; }
+.serie-chiffre strong { font-size: 48px; font-variant-numeric: tabular-nums; }
+.serie-stats .discret { margin: 0 0 14px; }
+.semaine { list-style: none; margin: 0; padding: 0; display: flex; justify-content: space-between; gap: 4px; }
+.semaine li { display: flex; flex-direction: column; align-items: center; gap: 4px; flex: 1; }
+.rond-jour {
+  width: 32px; height: 32px; border-radius: 16px;
+  display: inline-flex; align-items: center; justify-content: center;
+  border: 2px solid var(--bordure); color: var(--surface); font-weight: 700;
+}
+.semaine .joue .rond-jour { background: var(--accent); border-color: var(--accent); }
+.semaine .aujourdhui .jour-court { font-weight: 700; color: var(--texte); }
+.jour-court { font-size: 13px; color: var(--texte-2); }
+.stats-mode h2 { margin: 0 0 10px; font-size: 19px; }
+.chiffres { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-bottom: 6px; }
+.chiffres p { margin: 0; display: flex; flex-direction: column; }
+.chiffres strong { font-size: 26px; font-variant-numeric: tabular-nums; }
+.chiffres span { font-size: 13px; color: var(--texte-2); line-height: 1.25; }
+.boites { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+.boites li { display: grid; grid-template-columns: 74px 1fr 44px; align-items: center; gap: 10px; }
+.boite-nom { font-size: 15px; display: flex; flex-direction: column; line-height: 1.15; }
+.boite-nom small { color: var(--texte-2); font-size: 12px; }
+.boite-piste { height: 12px; border-bottom: 1px solid var(--bordure); display: flex; align-items: flex-end; }
+.boite-barre { display: block; height: 10px; background: var(--accent); border-radius: 0 4px 4px 0; }
+.boite-nombre { text-align: right; font-variant-numeric: tabular-nums; font-weight: 600; }
+.stats-mode .groupe { margin-top: 8px; }
+.serie-accueil { display: block; margin: -4px 0 12px; color: var(--texte-2); text-decoration: none; }
+.serie-accueil strong { color: var(--texte); }
+
+/* Réglages : intervalles des 5 boîtes */
+.intervalles { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 6px; }
+.intervalle { display: flex; flex-direction: column; align-items: center; gap: 4px; font-size: 13px; color: var(--texte-2); }
+.intervalle span { display: flex; justify-content: center; width: 100%; color: var(--texte); }
+.intervalle input {
+  width: 100%; max-width: 3.4em; min-height: 44px; padding: 6px 2px; text-align: center;
+  font: inherit; font-size: 17px; color: var(--texte); background: var(--surface-2);
+  border: 1px solid var(--bordure); border-radius: 10px;
+}
+.intervalle input:focus { outline: 3px solid var(--or); outline-offset: 0; border-color: transparent; }
+.intervalle input[aria-invalid="true"] { border: 2px solid var(--danger); }
+.erreur-intervalles { color: var(--danger); font-weight: 600; }
+.ligne-intervalles .bouton[disabled] { opacity: .5; }
+.ligne-intervalles { flex-wrap: wrap; }
+.ligne-intervalles .ligne-texte { flex: 1 1 180px; }
