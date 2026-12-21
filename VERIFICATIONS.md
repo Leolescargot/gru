@@ -60,5 +60,27 @@ Ces points ne peuvent pas être vérifiés automatiquement sur le Mac. Cocher ch
 - [ ] En **mode avion**, l'entraîneur fonctionne (les verbes se chargent, les réponses sont enregistrées).
 - [ ] Pendant une session, aucun bandeau de mise à jour n'apparaît ; il apparaît à la fin.
 
+## Étape 3 : bibliothèque, import et export CSV
+
+Préparer les fichiers d'essai : ouvrir `exemples/mots-exemple.csv` dans **Numbers**, l'exporter en CSV (Fichier → Exporter vers → CSV) ; ouvrir `exemples/verbes-exemple.csv` dans **Excel**, l'enregistrer en « CSV UTF-8 ». Les envoyer sur l'appareil (AirDrop ou iCloud Drive → Fichiers).
+
+### Bibliothèque
+- [ ] L'onglet Bibliothèque affiche les 260 verbes, triés par ordre alphabétique, avec un « ? » sur les fiches non vérifiées.
+- [ ] La recherche trouve « fahren », « partir » et « fuhr ab » ; le clavier iOS n'ajoute ni majuscule ni correction.
+- [ ] Les filtres (niveau, catégorie, statut, « difficiles ») se combinent ; le nombre de fiches se met à jour.
+- [ ] iPhone : toucher une fiche l'ouvre en plein écran ; « Bibliothèque » en haut à gauche revient à la liste, au même endroit.
+- [ ] iPad : liste à gauche, fiche à droite, en portrait et en paysage.
+
+### Import
+- [ ] « Importer un CSV » ouvre le choix de fichier de iOS (Fichiers).
+- [ ] Mots (exporté de Numbers) : rapport avec 8 nouvelles fiches et 4 lignes rejetées (6, 10, 11, 13), accents et ß corrects ; « Importer 8 fiches » ; les mots apparaissent avec l'étiquette « perso ».
+- [ ] Verbes (enregistré par Excel) : 8 nouvelles fiches, lignes 9, 10 et 11 rejetées ; avertissement pour fahren, qui remplace la fiche du pack base.
+- [ ] Réimporter le même fichier : « 8 fiches déjà à jour », rien à importer.
+- [ ] La fiche d'un verbe importé (par exemple flechten) affiche ses formes, son auxiliaire et « Mes listes ». Il entrera dans l'entraîneur après les verbes du pack base de même niveau.
+- [ ] Importer une photo ou un PDF : message « Fichier refusé », rien ne change.
+
+### Export et retrait
+- [ ] « Exporter mes listes » : la feuille de partage propose deux fichiers (mots et verbes) ; les enregistrer dans Fichiers et les ouvrir dans Numbers : accents corrects, mêmes colonnes.
+- [ ] Ouvrir la fiche fahren (perso) puis « Retirer de mes listes » : après confirmation, la fiche du pack base reprend sa place.
+
 ## Étapes suivantes (à compléter)
-- [ ] Import d'un CSV exporté de Numbers et d'Excel (étape 3).

@@ -6,7 +6,7 @@ Usage privé, dans un cercle familial. Pas de compte, pas de publicité, pas d'a
 
 Adresse : https://leolescargot.github.io/gru/
 
-> État : étape 2 (verbes irréguliers et entraîneur de verbes). Les autres modes de révision arrivent aux étapes suivantes ; les sections marquées « à venir » seront complétées au fil des étapes.
+> État : étape 3 (verbes irréguliers, entraîneur de verbes, bibliothèque, import et export CSV). Les autres modes de révision arrivent aux étapes suivantes ; les sections marquées « à venir » seront complétées au fil des étapes.
 
 ## Installation sur iPhone et iPad
 
@@ -80,7 +80,48 @@ Un problème est signalé avec son numéro de ligne dans le fichier.
 
 ## Format des fichiers CSV d'import
 
-*À venir (étape 3).*
+Les listes perso s'importent depuis l'app : **Bibliothèque → Importer un CSV**. Elles restent sur l'appareil (jamais dans ce dépôt). Il faut un fichier pour les mots et un fichier pour les verbes ; l'app reconnaît le type aux noms des colonnes.
+
+- Codage UTF-8. Dans Excel : **Fichier → Enregistrer sous → CSV UTF-8**. Dans Numbers : **Fichier → Exporter vers → CSV**, codage Unicode (UTF-8).
+- Séparateur point-virgule, virgule ou tabulation, reconnu automatiquement.
+- Première ligne : les noms exacts des colonnes, dans n'importe quel ordre. Les colonnes inconnues sont ignorées.
+- Un champ qui contient le séparateur, un guillemet ou un retour à la ligne est entouré de guillemets doubles (`"banque ; banc"`) ; un guillemet s'écrit `""` à l'intérieur.
+- Plusieurs sens en français : séparés par « ; », 3 au plus, du plus courant au moins courant.
+
+**Mots.** Colonnes : `id;de;pos;plural;fr;example_de;cloze;alt;level;theme;source;status;note`. Obligatoires : id, de, pos, fr, level, source, status.
+
+- `id` en minuscules : `lemme|n|article` pour un nom (`hund|n|der`), `lemme|catégorie` sinon (`schnell|adj`).
+- `de` : avec l'article pour un nom (`der Hund`). `pos` : n, v, adj, adv, prep, conj ou expr.
+- `level` : A2, B1, B2 ou C1. `status` : ok, non_verifie ou signale. `source` : manuel, web ou un nom libre.
+- `cloze` : le mot exactement tel qu'il apparaît dans `example_de` (sans lui, pas de phrase à trous).
+
+```
+id;de;pos;plural;fr;example_de;cloze;alt;level;theme;source;status;note
+hund|n|der;der Hund;n;-e;chien;Der Hund schläft.;Hund;;A2;vie courante;manuel;ok;
+bank|n|die;die Bank;n;;"banque ; banc";Ich muss noch zur Bank.;Bank;;A2;vie courante;manuel;ok;Banken, Bänke
+```
+
+**Verbes irréguliers.** Colonnes : `inf;pres3;pret3;part2;aux_info;fr;example_de;cloze;alt;level;type;root;prefix;separable;source;status;note`. Obligatoires : inf, pres3, pret3, part2, fr, level, type, source, status.
+
+- `inf` : préfixe séparable marqué par « | » (`ab|fahren`) ; c'est aussi l'id du verbe.
+- `pres3`, `pret3` : 3e personne du singulier, particule comprise (`fährt ab`, `fuhr ab`).
+- `part2` : suivi de `*` si l'auxiliaire est sein, de `(*)` si haben et sein sont possibles selon le sens (alors `aux_info` explique les deux ; sans lui, l'app affiche « haben ou sein selon le sens »).
+- `type` : fort, mixte, modal ou irregulier. `alt` : variantes acceptées, `pret3=backte ; part2=gebacken`.
+
+```
+inf;pres3;pret3;part2;aux_info;fr;example_de;cloze;alt;level;type;root;prefix;separable;source;status;note
+flechten;flicht;flocht;geflochten;;tresser;Sie flicht ihr die Haare.;flicht;;C1;fort;;;;manuel;ok;
+```
+
+**Règles de l'import.**
+- Avant d'importer, l'app affiche un rapport : fiches nouvelles, mises à jour, déjà à jour, lignes rejetées (avec le numéro de ligne et la raison) et avertissements. Rien n'est enregistré avant « Importer ».
+- Réimporter un fichier met à jour les fiches de même id ; leur progression est conservée. Les fiches absentes du fichier ne sont pas supprimées.
+- Une ligne invalide (champ obligatoire vide, valeur hors liste, nom sans article) est ignorée.
+- Deux lignes de même id dans un fichier : la seconde remplace la première (avertissement).
+- Une fiche perso de même id qu'une fiche du pack base la remplace dans l'app ; la fiche base reste intacte et reprend sa place si la fiche perso est retirée.
+- **Exporter mes listes** produit un fichier par type, avec les mêmes colonnes : il se réimporte tel quel, sur le même appareil ou sur un autre.
+
+Deux fichiers d'essai, avec des lignes volontairement invalides, sont dans `exemples/` : `mots-exemple.csv` (point-virgule, BOM) et `verbes-exemple.csv` (virgules). Résultat attendu à l'import : 8 fiches chacun ; lignes 6, 10, 11 et 13 rejetées pour les mots, lignes 9, 10 et 11 pour les verbes.
 
 ## Verser des fiches perso dans le pack base
 
@@ -95,4 +136,5 @@ Un problème est signalé avec son numéro de ligne dans le fichier.
 - `js/ecrans/`, `js/ui/` : écrans et éléments d'interface.
 - `data/` : pack base. `verbes.csv` (260 verbes irréguliers, étape 2) ; `mots.csv` à venir (étape 4).
 - `tests/` : tests automatiques ; `outils/` : serveur local, icônes, vérification hors ligne.
+- `exemples/` : fichiers CSV d'essai pour l'import.
 - `prive/` : fichiers personnels, jamais publiés (exclu par `.gitignore`).
