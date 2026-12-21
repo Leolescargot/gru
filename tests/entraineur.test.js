@@ -2,7 +2,7 @@
 import { test, egal, egalProfond, verifier, aleaGraine, lireFichier, lancer } from "./outils-test.js";
 import { corrigerForme, corrigerVerbe, propositionsForme } from "../js/logique/entraineur.js";
 import { noter, estDifficile, estEchue, delaisParNote } from "../js/logique/leitner.js";
-import { contenuSession, quotasUtilises, remettreDansLaFile } from "../js/logique/sessions.js";
+import { contenuSession, quotasUtilises, remettreDansLaFile, fichesLibres } from "../js/logique/sessions.js";
 import { lireTableau } from "../js/logique/csv.js";
 import { validerVerbe, FORMES } from "../js/logique/verbes.js";
 
@@ -109,7 +109,7 @@ const fichesTest = [
   { inf: "b1", level: "B1" }, { inf: "a2", level: "A2" }, { inf: "c1", level: "C1" }, { inf: "a2bis", level: "A2" }
 ];
 const cleDe = (f) => "verbe:verbe:" + f.inf;
-const reglages = { nouvellesParJour: 10, revisionsMaxParJour: 100 };
+const reglages = { nouvellesParJour: 10 };
 
 test("Nouvelles fiches : par niveau croissant, puis dans l'ordre du fichier", () => {
   const s = contenuSession({ fiches: fichesTest, cleDe, progressions: new Map(), reponsesDuJour: [], jour: "2026-12-21", reglages });
@@ -145,6 +145,25 @@ test("Quotas du jour : par fiche, toutes sessions confondues ; une fiche revue n
   const s = contenuSession({ fiches, cleDe, progressions, reponsesDuJour: vus, jour: "2026-12-21", reglages });
   egal(s.nouvelles.length, 0, "quota de 10 nouvelles atteint");
   egal(s.quotaNouvellesAtteint, true);
+});
+
+test("Révisions sans limite : 150 fiches échues sont toutes proposées, même après 20 nouvelles", () => {
+  const fiches = Array.from({ length: 180 }, (_, i) => ({ inf: "r" + i, level: "A2" }));
+  const progressions = new Map(fiches.slice(0, 150).map((f) => [cleDe(f), { cle: cleDe(f), boite: 1, echeance: "2026-12-20" }]));
+  const s = contenuSession({ fiches, cleDe, progressions, reponsesDuJour: [], jour: "2026-12-21", reglages: { nouvellesParJour: 20 } });
+  egal(s.echues.length, 150);
+  egal(s.nouvelles.length, 20);
+});
+
+test("Révision libre : seulement les fiches déjà vues, les boîtes basses d'abord, 20 par tour", () => {
+  const fiches = Array.from({ length: 40 }, (_, i) => ({ inf: "l" + i, level: "A2" }));
+  const progressions = new Map(fiches.slice(0, 30).map((f, i) => [cleDe(f), { cle: cleDe(f), boite: i < 5 ? 1 : 3, echeance: "2026-12-30" }]));
+  const r = fichesLibres({ fiches, cleDe, progressions, hasard: () => 0.3 });
+  egal(r.total, 30);
+  egal(r.fiches.length, 20);
+  verifier(r.fiches.every((f) => progressions.has(cleDe(f))), "jamais une fiche nouvelle");
+  verifier(r.fiches.slice(0, 5).every((f) => progressions.get(cleDe(f)).boite === 1), "boîte 1 en tête");
+  egal(fichesLibres({ fiches, cleDe, progressions: new Map() }).total, 0);
 });
 
 test("« Encore » : la fiche revient après 3 autres, ou à la fin s'il en reste moins", () => {
