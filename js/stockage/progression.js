@@ -33,8 +33,8 @@ export const nouvelleSession = () => nouvelId("s");
 
 /* Session (au moins une réponse) : sert à la série de jours. Réécrite après chaque réponse,
    pour qu'une session interrompue (app fermée en cours de route) compte quand même. */
-export function enregistrerSession({ id, mode, jour, debut, reponses, justes }) {
-  return ecrire("sessions", { id, jour, mode, debut, fin: Date.now(), reponses, justes });
+export function enregistrerSession({ id, mode, jour, debut, reponses, justes, ...autres }) {
+  return ecrire("sessions", { ...autres, id, jour, mode, debut, fin: Date.now(), reponses, justes });
 }
 
 /* « J'avais juste » : compté par fiche, pour repérer les sens incomplets dans la bibliothèque. */
