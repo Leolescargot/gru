@@ -360,6 +360,26 @@ def main():
           return { n, fin };""")
         verifier(x["n"] == 20 and "Série terminée" in x["fin"],
                  "hors ligne : une série du mode mixte se joue jusqu'au bout (20 questions)")
+        f = nav.js("""
+          location.hash = '#familles/kommen/exercice';
+          for (let i = 0; i < 30 && !document.getElementById('saisie-famille'); i++) await new Promise((ok) => setTimeout(ok, 100));
+          const attendus = { 'ankommen': 'ist angekommen', 'mitkommen': 'ist mitgekommen', 'zurückkommen': 'ist zurückgekommen', 'bekommen': 'hat bekommen' };
+          let n = 0, justes = 0;
+          for (; n < 10 && document.getElementById('saisie-famille'); n++) {
+            const cible = document.querySelector('.cible-famille').textContent.replace(' → ?', '');
+            document.getElementById('saisie-famille').value = attendus[cible] || '?';
+            document.querySelector('.reponse-famille').requestSubmit();
+            await new Promise((ok) => setTimeout(ok, 100));
+            if (document.querySelector('.verdict-trou.juste')) justes++;
+            document.getElementById('suivant').click();
+            await new Promise((ok) => setTimeout(ok, 150));
+          }
+          const fin = document.querySelector('.fin') ? document.querySelector('.fin').textContent : '';
+          location.hash = '#accueil';
+          await new Promise((ok) => setTimeout(ok, 300));
+          return { n, justes, fin };""")
+        verifier(f["n"] == 4 and f["justes"] == 4 and "Exercice terminé" in f["fin"],
+                 "hors ligne : l'exercice de la famille de kommen se joue jusqu'au bout (4 verbes justes)")
         b = nav.js("""
           location.hash = '#bibliotheque';
           for (let i = 0; i < 30 && !document.getElementById('compte'); i++) await new Promise((ok) => setTimeout(ok, 100));
