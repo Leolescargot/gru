@@ -342,6 +342,24 @@ def main():
           return { phrase, juste: !!bien, boite: p ? p.boite : null };""")
         verifier(t["juste"] and t["boite"] == 2 and "Büro" in t["phrase"],
                  "hors ligne : une phrase à trous s'affiche, « Schluessel » est accepté et la fiche passe en boîte 2")
+        x = nav.js("""
+          location.hash = '#mixte';
+          for (let i = 0; i < 30 && !document.getElementById('lancer'); i++) await new Promise((ok) => setTimeout(ok, 100));
+          document.getElementById('lancer').click();
+          await new Promise((ok) => setTimeout(ok, 300));
+          let n = 0;
+          for (; n < 20 && document.getElementById('passer'); n++) {
+            document.getElementById('passer').click();
+            await new Promise((ok) => setTimeout(ok, 100));
+            document.getElementById('suivant').click();
+            await new Promise((ok) => setTimeout(ok, 150));
+          }
+          const fin = document.querySelector('.fin') ? document.querySelector('.fin').textContent : '';
+          location.hash = '#accueil';
+          await new Promise((ok) => setTimeout(ok, 300));
+          return { n, fin };""")
+        verifier(x["n"] == 20 and "Série terminée" in x["fin"],
+                 "hors ligne : une série du mode mixte se joue jusqu'au bout (20 questions)")
         b = nav.js("""
           location.hash = '#bibliotheque';
           for (let i = 0; i < 30 && !document.getElementById('compte'); i++) await new Promise((ok) => setTimeout(ok, 100));
