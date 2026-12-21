@@ -725,3 +725,29 @@ button, .bouton, .onglet {
 .verdict-trou.fausse .signe { color: var(--danger); font-weight: 700; }
 .verdict-trou .barre { text-decoration: line-through; text-decoration-color: var(--danger); }
 .verdict-trou .bouton-petit { margin-left: auto; }
+
+/* ---------- Mode mixte (F10) ---------- */
+
+.intro-mixte p { margin: 0 0 8px; }
+.intro-mixte p:last-child { margin-bottom: 0; }
+.types-mixte { border: 0; padding: 0; margin: 16px 0; }
+.types-mixte legend { font-weight: 600; margin-bottom: 8px; padding: 0; }
+.type-mixte { cursor: pointer; gap: 12px; justify-content: flex-start; }
+.type-mixte input { width: 22px; height: 22px; flex: none; accent-color: var(--accent); margin: 0; }
+.type-mixte.inactif { opacity: .5; cursor: default; }
+.barre-score { display: flex; justify-content: space-between; gap: 8px; font-size: 15px; color: var(--texte-2); margin: 0 4px 8px; }
+.barre-score strong { color: var(--texte); }
+.question-fr { font-size: 24px; font-weight: 600; margin: 12px 0 4px; overflow-wrap: anywhere; }
+.reponse-mixte { margin-top: 16px; display: flex; flex-direction: column; gap: 12px; }
+.reponse-mixte .forme > label small { font-weight: 400; }
+.boutons-reponse { display: flex; flex-direction: column; align-items: center; gap: 10px; }
+.points-gagnes { margin-left: auto; font-weight: 700; color: var(--succes); }
+.score-final { font-size: 20px; margin: 4px 0; }
+.score-final strong { font-size: 44px; }
+.liste-erreurs li { margin-bottom: 8px; }
+.liste-erreurs .barre { text-decoration: line-through; text-decoration-color: var(--danger); }
+.boutons-reponse .bouton-petit { margin: 0 auto; }
+
+/* Traduction française d'une phrase d'exemple */
+.traduction-phrase { margin: 4px 0 0; color: var(--texte-2); font-size: 16px; font-style: italic; }
+.phrase-trou + .traduction-phrase { font-size: 17px; margin-bottom: 4px; }
