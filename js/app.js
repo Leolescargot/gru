@@ -5,7 +5,7 @@ import { jourLocal } from "./logique/dates.js";
 import { initialiserMiseAJour, signalerNouvelleVersion } from "./mise-a-jour.js";
 import { afficherAccueil } from "./ecrans/accueil.js";
 import { afficherReglages } from "./ecrans/reglages.js";
-import { afficherAVenir } from "./ecrans/a-venir.js";
+import { afficherStats } from "./ecrans/stats.js";
 import { afficherJouer } from "./ecrans/jouer.js";
 import { afficherVerbes } from "./ecrans/verbes.js";
 import { afficherCartes } from "./ecrans/cartes.js";
@@ -24,7 +24,7 @@ const ECRANS = {
   mixte: { onglet: "jouer", afficher: afficherMixte },
   familles: { onglet: "jouer", afficher: afficherFamilles },
   bibliotheque: { onglet: "bibliotheque", afficher: afficherBibliotheque },
-  stats: { onglet: "stats", afficher: (e) => afficherAVenir(e, "stats") },
+  stats: { onglet: "stats", afficher: afficherStats },
   reglages: { onglet: "accueil", afficher: afficherReglages }
 };
 
