@@ -353,6 +353,155 @@ button, .bouton, .onglet {
 .dialogue-texte ul { margin: 0 0 10px; padding-left: 20px; }
 .dialogue-boutons { display: flex; flex-direction: column; gap: 8px; margin-top: 16px; }
 
+
+/* ---------- Modes de jeu (Accueil, Jouer) ---------- */
+
+.titre-accueil { margin: 4px 0 14px; }
+
+.mode {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  color: var(--texte);
+  text-decoration: none;
+  border-left: 5px solid var(--accent);
+  min-height: 72px;
+}
+.mode-texte { display: flex; flex-direction: column; gap: 2px; }
+.mode-compteur { font-weight: 600; color: var(--accent); }
+.mode svg { width: 22px; height: 22px; fill: var(--texte-2); flex-shrink: 0; }
+.mode:active { transform: scale(.99); }
+.mode-calme { border-left-color: var(--bordure); }
+.mode-calme .mode-compteur { color: var(--texte-2); }
+.mode-inactif { border-left-color: var(--bordure); color: var(--texte-2); }
+.mode-inactif strong { color: var(--texte-2); }
+
+/* ---------- Entraîneur de verbes ---------- */
+
+.progression-session { margin: 0 0 8px; text-align: right; }
+
+.question { text-align: center; padding: 18px 16px 20px; }
+.etiquettes { display: flex; gap: 6px; justify-content: center; flex-wrap: wrap; min-height: 24px; }
+.etiquette {
+  font-size: 13px;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 8px;
+  background: var(--surface-2);
+  color: var(--texte-2);
+}
+.etiquette-nouveau { color: var(--or-texte); }
+.infinitif { font-size: 32px; font-weight: 700; margin: 8px 0 2px; letter-spacing: .2px; overflow-wrap: anywhere; }
+.traduction { margin: 0; color: var(--texte-2); font-size: 18px; }
+
+.formes { margin-top: 16px; display: flex; flex-direction: column; gap: 12px; }
+.forme {
+  background: var(--surface);
+  border: 1px solid var(--bordure);
+  border-radius: var(--rayon);
+  padding: 12px 14px;
+  margin: 0;
+  min-width: 0;
+}
+.forme > label, .forme legend { display: block; font-size: 15px; font-weight: 600; color: var(--texte-2); margin-bottom: 6px; padding: 0; }
+.forme legend { float: left; width: 100%; }
+.forme legend + * { clear: both; }
+.forme input[type="text"] {
+  width: 100%;
+  min-height: 48px;
+  font: inherit;
+  font-size: 20px;
+  padding: 8px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--bordure);
+  background: var(--fond);
+  color: var(--texte);
+}
+.forme input[type="text"]:focus { outline: 3px solid var(--or); outline-offset: 0; border-color: transparent; }
+.forme input[readonly] { background: transparent; }
+.forme.juste { border-color: var(--succes); }
+.forme.fausse { border-color: var(--danger); }
+.forme.fausse input[type="text"] { text-decoration: line-through; text-decoration-color: var(--danger); }
+.verdict:empty { display: none; }
+.verdict { margin-top: 8px; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; font-size: 17px; }
+.juste .verdict .signe { color: var(--succes); font-weight: 700; }
+.fausse .verdict .signe { color: var(--danger); font-weight: 700; }
+.fausse .verdict strong { font-size: 19px; }
+.bouton-petit { min-height: 36px; padding: 4px 12px; font-size: 15px; margin-left: auto; }
+
+.propositions { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.propositions input { position: absolute; opacity: 0; pointer-events: none; }
+.propositions label {
+  min-height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 6px 8px;
+  border-radius: 10px;
+  border: 1px solid var(--bordure);
+  background: var(--fond);
+  font-size: 18px;
+  cursor: pointer;
+  -webkit-user-select: none;
+  user-select: none;
+  overflow-wrap: anywhere;
+}
+.propositions input:checked + label { border: 2px solid var(--accent); font-weight: 700; }
+.propositions input:focus-visible + label { outline: 3px solid var(--or); }
+.propositions input + label.bonne { border: 2px solid var(--succes); color: var(--succes); font-weight: 700; }
+.propositions input + label.choisie-fausse { border: 2px solid var(--danger); color: var(--danger); text-decoration: line-through; }
+.propositions input:disabled + label { cursor: default; }
+
+.aide { margin: 0; }
+.resultat { margin-top: 16px; }
+.resultat:empty { display: none; }
+.explications p { margin: 0 0 8px; }
+.explications p:last-child { margin-bottom: 0; }
+.exemple { font-style: italic; color: var(--texte-2); }
+.consigne { margin: 16px 0 10px; font-weight: 600; }
+.notation { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.notation .bouton { flex-direction: column; gap: 0; min-height: 60px; }
+.notation small { font-weight: 400; font-size: 13px; color: var(--texte-2); }
+.notation [data-note="bien"] { background: var(--bouton-fond); border-color: var(--bouton-fond); color: var(--bouton-texte); }
+.notation [data-note="bien"] small { color: inherit; opacity: .85; }
+
+.fin h2 { margin-bottom: 8px; }
+.liste-erreurs { margin: 0; padding-left: 20px; }
+.boutons-fin { display: flex; gap: 10px; margin-top: 16px; }
+.boutons-fin .bouton { flex: 1; }
+
+/* Rangée ä ö ü ß * au-dessus du clavier */
+.touches {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 30;
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+  padding: 6px calc(8px + env(safe-area-inset-right)) 6px calc(8px + env(safe-area-inset-left));
+  background: var(--surface-2);
+  border-top: 1px solid var(--bordure);
+}
+.touches[hidden] { display: none; }
+.touche {
+  flex: 1;
+  max-width: 64px;
+  min-height: 44px;
+  border: 0;
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--texte);
+  font: inherit;
+  font-size: 21px;
+  box-shadow: 0 1px 0 rgba(0, 0, 0, .25);
+  cursor: pointer;
+}
+.touche:active { background: var(--bordure); }
+
 /* ---------- iPad et grands écrans ---------- */
 
 @media (min-width: 768px) {
