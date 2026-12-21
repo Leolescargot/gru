@@ -2,7 +2,7 @@
    Met en cache tous les fichiers de l'app à l'installation, puis sert le cache en priorité.
    AVANT CHAQUE PUBLICATION : augmenter VERSION de 1, ici ET dans js/version.js (un test le vérifie).
    La progression (IndexedDB) et les réglages (localStorage) ne sont jamais touchés par une mise à jour. */
-const VERSION = 4;
+const VERSION = 5;
 const PREFIXE = "gru-v";
 const CACHE = PREFIXE + VERSION;
 
@@ -45,6 +45,7 @@ const FICHIERS = [
   "./icons/icon-180.png",
   "./icons/icon-192.png",
   "./icons/icon-512.png",
+  "./data/mots.csv",
   "./data/verbes.csv"
 ];
 
