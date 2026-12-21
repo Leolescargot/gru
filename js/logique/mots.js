@@ -75,3 +75,69 @@ export function validerMot(valeurs) {
 export function allemandAffiche(fiche) {
   return fiche.plural ? fiche.de + " (" + fiche.plural + ")" : fiche.de;
 }
+
+/* ---------- Contrôles du pack base des mots (avant publication) ---------- */
+
+export const THEMES_BASE = ["vie courante", "travail"];
+
+/* Verbes réguliers qui se terminent par l'infinitif d'un verbe irrégulier sans en dériver
+   (beantragen vient de der Antrag, heiraten n'a rien à voir avec raten). */
+export const REGULIERS_TROMPEURS = ["beantragen", "beauftragen", "heiraten", "bereiten", "vorbereiten",
+  "verbreiten", "veranlassen"];
+
+/* Infinitif nu d'un verbe de mots.csv : sans « sich », en minuscules. */
+function infinitifNu(de) {
+  return String(de || "").trim().toLowerCase().replace(/^sich\s+/, "");
+}
+
+/* Préfixes verbaux : un verbe formé d'une suite de ces préfixes et d'un verbe irrégulier
+   est lui-même irrégulier (vorbekommen = vor + be + kommen). */
+const PREFIXES_VERBAUX = ["ab", "an", "auf", "aus", "be", "bei", "dar", "durch", "ein", "ent", "emp", "er",
+  "fest", "fort", "frei", "ge", "her", "hin", "hinter", "los", "miss", "mit", "nach", "über", "um", "unter",
+  "ver", "voll", "vor", "weg", "weiter", "wider", "wieder", "zer", "zu", "zurück", "zusammen", "heraus",
+  "herein", "herunter", "hinaus", "hinein", "statt", "teil"];
+
+function suiteDePrefixes(debut) {
+  if (debut === "") return true;
+  return PREFIXES_VERBAUX.some((p) => debut.startsWith(p) && suiteDePrefixes(debut.slice(p.length)));
+}
+
+/* Verbe irrégulier du pack dont le mot est formé, préfixes compris : « herkommen » → « kommen »,
+   « bekommen » → « bekommen » (déjà dans le pack). Renvoie null pour un verbe régulier :
+   « trennen » ne vient pas de « rennen », ni « verschwenden » de « wenden ». */
+export function racineIrreguliere(de, irreguliers) {
+  const inf = infinitifNu(de);
+  if (REGULIERS_TROMPEURS.includes(inf)) return null;
+  let trouve = null;
+  for (const v of irreguliers) {
+    if (inf.endsWith(v) && suiteDePrefixes(inf.slice(0, inf.length - v.length)) && (!trouve || v.length > trouve.length)) trouve = v;
+  }
+  return trouve;
+}
+
+/* Contrôles du pack base : plus stricts que l'import, tout avertissement est une erreur.
+   irreguliers : infinitifs des verbes de verbes.csv, sans « | ». */
+export function controlerPackMots(lignes, entetes, irreguliers) {
+  const problemes = [];
+  const ajouter = (numero, id, message) => problemes.push({ numero, id, message });
+  if (entetes) for (const c of CHAMPS_MOT) if (!entetes.includes(c)) ajouter(1, "", "colonne « " + c + " » absente");
+
+  const fiches = new Map();
+  for (const { numero, valeurs } of lignes) {
+    const r = validerMot(valeurs);
+    for (const m of r.erreurs.concat(r.avertissements)) ajouter(numero, r.id, m);
+    const f = r.fiche;
+    if (f.theme && !THEMES_BASE.includes(f.theme)) ajouter(numero, r.id, "theme « " + f.theme + " » hors liste (" + THEMES_BASE.join(", ") + ")");
+    if (!f.theme) ajouter(numero, r.id, "theme vide");
+    if (f.pos === "v") {
+      const racine = racineIrreguliere(f.de, irreguliers);
+      if (racine) ajouter(numero, r.id, "verbe irrégulier (formé sur « " + racine + " ») : sa place est dans verbes.csv");
+    }
+    if (f.example_de && !f.cloze) ajouter(numero, r.id, "example_de sans cloze");
+    if (f.example_de && !/[.!?]$/.test(f.example_de)) ajouter(numero, r.id, "example_de sans ponctuation finale");
+    if (/\s{2,}/.test(f.de + " " + f.fr + " " + f.example_de)) ajouter(numero, r.id, "espaces en double");
+    if (fiches.has(r.id)) ajouter(numero, r.id, "id en double (déjà ligne " + fiches.get(r.id).numero + ")");
+    else fiches.set(r.id, { numero, fiche: f });
+  }
+  return { problemes, fiches: [...fiches.values()].map((x) => x.fiche) };
+}
