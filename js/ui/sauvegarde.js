@@ -6,6 +6,7 @@ import { lireReglages, ecrireReglages } from "../stockage/reglages.js";
 import { demander, informer } from "./dialogue.js";
 import { afficherMessage } from "./message.js";
 import { VERSION } from "../version.js";
+import { partagerFichiers } from "./fichiers.js";
 
 /* Exporte un fichier JSON. Sur iPhone et iPad : feuille de partage (Enregistrer dans Fichiers…) ;
    sur ordinateur : téléchargement. Renvoie true si l'export a eu lieu. */
@@ -21,29 +22,7 @@ export async function exporterSauvegarde() {
     return false;
   }
 
-  const fichier = new File([texte], nom, { type: "application/json" });
-  const ecranTactile = navigator.maxTouchPoints > 0;
-  let fait = false;
-
-  if (ecranTactile && navigator.canShare && navigator.canShare({ files: [fichier] })) {
-    try {
-      await navigator.share({ files: [fichier], title: "Sauvegarde Gru" });
-      fait = true;
-    } catch (e) {
-      if (e && e.name === "AbortError") return false; // le joueur a fermé la feuille de partage
-    }
-  }
-  if (!fait) {
-    const url = URL.createObjectURL(fichier);
-    const a = document.createElement("a");
-    a.href = url;
-    a.download = nom;
-    document.body.append(a);
-    a.click();
-    a.remove();
-    setTimeout(() => URL.revokeObjectURL(url), 10000);
-    fait = true;
-  }
+  if (!await partagerFichiers([{ nom, texte, type: "application/json" }], "Sauvegarde Gru")) return false;
   await ecrireDivers("dernierExport", jourLocal());
   afficherMessage("Sauvegarde exportée : " + nom);
   return true;
