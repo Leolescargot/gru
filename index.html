@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Gru</title>
+  <meta name="description" content="Révision de l'allemand : vocabulaire et verbes irréguliers.">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Gru">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="theme-color" content="#111113">
+  <meta name="color-scheme" content="light dark">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icons/icon-192.png" type="image/png">
+  <link rel="apple-touch-icon" href="icons/icon-180.png">
+  <link rel="stylesheet" href="css/app.css">
+  <script>
+    /* Thème choisi, appliqué avant l'affichage pour éviter un éclair de la mauvaise couleur. */
+    try {
+      var t = JSON.parse(localStorage.getItem("gru.reglages") || "{}").theme;
+      if (t === "clair" || t === "sombre") document.documentElement.dataset.theme = t;
+    } catch (e) {}
+  </script>
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <header class="entete">
+    <div class="entete-barre">
+      <div class="entete-gauche" id="entete-gauche"></div>
+      <h1 class="entete-titre" id="entete-titre">Gru</h1>
+      <div class="entete-droite" id="entete-droite"></div>
+    </div>
+    <div class="lisere" aria-hidden="true"><span></span><span></span><span></span></div>
+  </header>
+
+  <main id="ecran" class="ecran" tabindex="-1"></main>
+
+  <div id="bandeau" class="bandeau" role="status" aria-live="polite" hidden>
+    <span>Nouvelle version disponible</span>
+    <button type="button" class="bouton bouton-principal" id="bandeau-recharger">Recharger</button>
+  </div>
+  <div id="message" class="message" role="status" aria-live="polite" hidden></div>
+
+  <nav class="onglets" aria-label="Navigation principale">
+    <a class="onglet" href="#accueil" data-onglet="accueil">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg>
+      <span>Accueil</span>
+    </a>
+    <a class="onglet" href="#jouer" data-onglet="jouer">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4.5v15a1 1 0 0 0 1.5.86l12-7.5a1 1 0 0 0 0-1.72l-12-7.5A1 1 0 0 0 8 4.5z"/></svg>
+      <span>Jouer</span>
+    </a>
+    <a class="onglet" href="#bibliotheque" data-onglet="bibliotheque">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h4v18H4zM10 3h4v18h-4zM16.2 3.6l3.8-1 4 17.4-3.9 1z"/></svg>
+      <span>Bibliothèque</span>
+    </a>
+    <a class="onglet" href="#stats" data-onglet="stats">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21v-7h4v7zM10 21V9h4v12zM17 21V3h4v18z"/></svg>
+      <span>Stats</span>
+    </a>
+  </nav>
+
+  <dialog id="dialogue" class="dialogue" aria-labelledby="dialogue-titre">
+    <h2 id="dialogue-titre"></h2>
+    <div id="dialogue-texte" class="dialogue-texte"></div>
+    <div id="dialogue-boutons" class="dialogue-boutons"></div>
+  </dialog>
+
+  <input type="file" id="choix-fichier" class="champ-fichier" tabindex="-1" aria-hidden="true">
+</body>
+</html>
