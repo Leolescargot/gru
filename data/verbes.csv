@@ -1,0 +1,261 @@
+﻿inf;pres3;pret3;part2;aux_info;fr;example_de;cloze;alt;level;type;root;prefix;separable;source;status;note
+sein;ist;war;gewesen*;;être;Gestern war ich den ganzen Tag zu Hause.;war;;A2;irregulier;;;;claude;non_verifie;
+haben;hat;hatte;gehabt;;avoir;Letzte Woche hatten wir keine Zeit.;hatten;;A2;irregulier;;;;claude;non_verifie;
+werden;wird;wurde;geworden*;;devenir;Mein Bruder ist Lehrer geworden.;geworden;pret3=ward (ancienne);A2;irregulier;;;;claude;non_verifie;Sert aussi à former le futur (Ich werde kommen) et le passif (Das Haus wird gebaut). ward est une forme ancienne du prétérit (langue littéraire).
+können;kann;konnte;gekonnt;;"pouvoir ; savoir (faire)";Als Kind konnte ich noch nicht schwimmen.;konnte;;A2;modal;;;;claude;non_verifie;
+müssen;muss;musste;gemusst;;"devoir ; être obligé de";Gestern musste ich lange arbeiten.;musste;;A2;modal;;;;claude;non_verifie;
+wollen;will;wollte;gewollt;;vouloir;Eigentlich wollte sie ins Kino gehen.;wollte;;A2;modal;;;;claude;non_verifie;
+sollen;soll;sollte;gesollt;;"devoir (selon quelqu'un) ; être censé";Der Arzt sagt, du sollst mehr trinken.;sollst;;A2;modal;;;;claude;non_verifie;
+dürfen;darf;durfte;gedurft;;"avoir le droit de ; pouvoir";Hier darf man nicht rauchen.;darf;;A2;modal;;;;claude;non_verifie;
+mögen;mag;mochte;gemocht;;aimer (bien);Als Kind mochte ich keinen Spinat.;mochte;;A2;modal;;;;claude;non_verifie;Ich möchte (je voudrais) est le subjonctif II de mögen.
+wissen;weiß;wusste;gewusst;;savoir;Das habe ich nicht gewusst.;gewusst;;A2;irregulier;;;;claude;non_verifie;
+tun;tut;tat;getan;;faire;Was hast du am Wochenende getan?;getan;;A2;fort;;;;claude;non_verifie;Dans la langue courante, on dit plus souvent machen (régulier). Es tut mir leid = je suis désolé.
+gehen;geht;ging;gegangen*;;"aller (à pied) ; marcher";Wir sind zu Fuß nach Hause gegangen.;gegangen;;A2;fort;;;;claude;non_verifie;Wie geht es dir? = comment vas-tu ?
+kommen;kommt;kam;gekommen*;;"venir ; arriver";Der Bus kam zehn Minuten zu spät.;kam;;A2;fort;;;;claude;non_verifie;
+sehen;sieht;sah;gesehen;;"voir ; regarder";Hast du den Film schon gesehen?;gesehen;;A2;fort;;;;claude;non_verifie;
+geben;gibt;gab;gegeben;;donner;Sie gab mir ihre Telefonnummer.;gab;;A2;fort;;;;claude;non_verifie;Es gibt = il y a.
+nehmen;nimmt;nahm;genommen;;prendre;Er nimmt jeden Morgen den Bus zur Arbeit.;nimmt;;A2;fort;;;;claude;non_verifie;
+essen;isst;aß;gegessen;;manger;Was isst du am liebsten?;isst;;A2;fort;;;;claude;non_verifie;
+trinken;trinkt;trank;getrunken;;boire;Ich habe heute zu wenig Wasser getrunken.;getrunken;;A2;fort;;;;claude;non_verifie;
+schlafen;schläft;schlief;geschlafen;;dormir;Das Baby schläft endlich.;schläft;;A2;fort;;;;claude;non_verifie;
+fahren;fährt;fuhr;gefahren(*);"sein : se déplacer (Ich bin nach Berlin gefahren.) ; haben : conduire ou transporter quelque chose (Ich habe das Auto in die Garage gefahren.)";"aller (en véhicule) ; conduire";Am Sonntag fährt sie zu ihren Eltern.;fährt;;A2;fort;;;;claude;non_verifie;
+laufen;läuft;lief;gelaufen*;;"courir ; marcher ; fonctionner";Der Fernseher läuft den ganzen Abend.;läuft;;A2;fort;;;;claude;non_verifie;
+lesen;liest;las;gelesen;;lire;Er liest jeden Morgen die Zeitung.;liest;;A2;fort;;;;claude;non_verifie;
+sprechen;spricht;sprach;gesprochen;;parler;Sie spricht drei Sprachen.;spricht;;A2;fort;;;;claude;non_verifie;
+schreiben;schreibt;schrieb;geschrieben;;écrire;Ich habe dir gestern eine Nachricht geschrieben.;geschrieben;;A2;fort;;;;claude;non_verifie;
+finden;findet;fand;gefunden;;trouver;Hast du deine Brille gefunden?;gefunden;;A2;fort;;;;claude;non_verifie;Ich finde das gut = je trouve ça bien.
+bleiben;bleibt;blieb;geblieben*;;rester;Wegen des Regens sind wir zu Hause geblieben.;geblieben;;A2;fort;;;;claude;non_verifie;
+stehen;steht;stand;gestanden;;"être debout ; se trouver (debout)";Das Auto stand direkt vor der Tür.;stand;;A2;fort;;;;claude;non_verifie;Dans le sud de l'Allemagne, en Autriche et en Suisse, on dit aussi : ist gestanden.
+sitzen;sitzt;saß;gesessen;;être assis;Wir saßen lange im Garten.;saßen;;A2;fort;;;;claude;non_verifie;Dans le sud de l'Allemagne, en Autriche et en Suisse, on dit aussi : ist gesessen.
+liegen;liegt;lag;gelegen;;"être couché ; se trouver (à plat)";Das Handy lag auf dem Küchentisch.;lag;;A2;fort;;;;claude;non_verifie;Dans le sud de l'Allemagne, en Autriche et en Suisse, on dit aussi : ist gelegen.
+helfen;hilft;half;geholfen;;aider;Mein Nachbar hilft mir beim Umzug.;hilft;;A2;fort;;;;claude;non_verifie;Se construit avec le datif : Ich helfe dir.
+treffen;trifft;traf;getroffen;;"rencontrer ; retrouver ; toucher (une cible)";Ich habe gestern eine alte Freundin getroffen.;getroffen;;A2;fort;;;;claude;non_verifie;
+tragen;trägt;trug;getragen;;porter;Sie trägt heute ein rotes Kleid.;trägt;;A2;fort;;;;claude;non_verifie;
+waschen;wäscht;wusch;gewaschen;;laver;Er wäscht jeden Samstag sein Auto.;wäscht;;A2;fort;;;;claude;non_verifie;
+beginnen;beginnt;begann;begonnen;;commencer;Der Kurs begann pünktlich um neun.;begann;;A2;fort;;;;claude;non_verifie;
+bringen;bringt;brachte;gebracht;;"apporter ; amener";Der Kellner brachte uns die Rechnung.;brachte;;A2;mixte;;;;claude;non_verifie;
+denken;denkt;dachte;gedacht;;penser;Ich dachte, du kommst heute nicht.;dachte;;A2;mixte;;;;claude;non_verifie;
+kennen;kennt;kannte;gekannt;;connaître;Auf der Party kannte ich niemanden.;kannte;;A2;mixte;;;;claude;non_verifie;
+rufen;ruft;rief;gerufen;;"appeler ; crier";Wir haben sofort einen Krankenwagen gerufen.;gerufen;;A2;fort;;;;claude;non_verifie;
+heißen;heißt;hieß;geheißen;;"s'appeler ; signifier";Wie hieß das Hotel noch mal?;hieß;;A2;fort;;;;claude;non_verifie;
+halten;hält;hielt;gehalten;;"tenir ; s'arrêter ; considérer";Der Zug hält nicht in diesem Dorf.;hält;;A2;fort;;;;claude;non_verifie;halten für = considérer comme.
+lassen;lässt;ließ;gelassen;;"laisser ; faire faire";Sie ließ die Tür offen.;ließ;;A2;fort;;;;claude;non_verifie;
+fallen;fällt;fiel;gefallen*;;tomber;Das Glas ist auf den Boden gefallen.;gefallen;;A2;fort;;;;claude;non_verifie;
+fliegen;fliegt;flog;geflogen(*);"sein : se déplacer en avion ou en l'air (Wir sind nach Rom geflogen.) ; haben : piloter un appareil (Der Pilot hat die Maschine sicher geflogen.)";"voler ; aller en avion";Letzten Sommer sind wir nach Lissabon geflogen.;geflogen;;A2;fort;;;;claude;non_verifie;
+schwimmen;schwimmt;schwamm;geschwommen*;;nager;Die Kinder schwammen bis zur Insel.;schwammen;;A2;fort;;;;claude;non_verifie;Dans le sud de l'Allemagne, on entend aussi : hat geschwommen.
+singen;singt;sang;gesungen;;chanter;Auf der Hochzeit hat sie ein Lied gesungen.;gesungen;;A2;fort;;;;claude;non_verifie;
+ziehen;zieht;zog;gezogen(*);"sein : déménager, se déplacer (Wir sind nach München gezogen.) ; haben : tirer quelque chose (Ich habe an der Tür gezogen.)";"tirer ; déménager ; se déplacer";Meine Schwester ist nach Hamburg gezogen.;gezogen;;A2;fort;;;;claude;non_verifie;
+steigen;steigt;stieg;gestiegen*;;"monter ; augmenter";Die Preise sind stark gestiegen.;gestiegen;;A2;fort;;;;claude;non_verifie;
+vergessen;vergisst;vergaß;vergessen;;oublier;Er vergisst immer seinen Regenschirm.;vergisst;;A2;fort;;;;claude;non_verifie;
+verlieren;verliert;verlor;verloren;;perdre;Ich habe meinen Ausweis verloren.;verloren;;A2;fort;;;;claude;non_verifie;
+gewinnen;gewinnt;gewann;gewonnen;;gagner;Unsere Mannschaft hat das Spiel gewonnen.;gewonnen;;A2;fort;;;;claude;non_verifie;
+gefallen;gefällt;gefiel;gefallen;;plaire;Die neue Wohnung gefällt mir sehr.;gefällt;;A2;fort;fallen;ge;non;claude;non_verifie;Se construit avec le datif : Das gefällt mir = ça me plaît. Le participe gefallen est aussi celui de fallen (ist gefallen).
+an|fangen;fängt an;fing an;angefangen;;commencer;Der Film hat schon angefangen.;angefangen;;A2;fort;fangen;an;oui;claude;non_verifie;
+an|kommen;kommt an;kam an;angekommen*;;arriver;Wann bist du in Berlin angekommen?;angekommen;;A2;fort;kommen;an;oui;claude;non_verifie;Es kommt darauf an = ça dépend.
+auf|stehen;steht auf;stand auf;aufgestanden*;;se lever;Heute bin ich um sechs Uhr aufgestanden.;aufgestanden;;A2;fort;stehen;auf;oui;claude;non_verifie;
+ein|laden;lädt ein;lud ein;eingeladen;;inviter;Sie hat uns zu ihrem Geburtstag eingeladen.;eingeladen;;A2;fort;laden;ein;oui;claude;non_verifie;
+fern|sehen;sieht fern;sah fern;ferngesehen;;regarder la télévision;Gestern Abend haben wir lange ferngesehen.;ferngesehen;;A2;fort;sehen;fern;oui;claude;non_verifie;
+mit|kommen;kommt mit;kam mit;mitgekommen*;;venir (avec quelqu'un);Mein Mann ist leider nicht mitgekommen.;mitgekommen;;A2;fort;kommen;mit;oui;claude;non_verifie;
+mit|nehmen;nimmt mit;nahm mit;mitgenommen;;"emporter ; emmener";Hast du einen Regenschirm mitgenommen?;mitgenommen;;A2;fort;nehmen;mit;oui;claude;non_verifie;
+an|rufen;ruft an;rief an;angerufen;;appeler (au téléphone);Hat die Ärztin schon angerufen?;angerufen;;A2;fort;rufen;an;oui;claude;non_verifie;
+aus|sehen;sieht aus;sah aus;ausgesehen;;"avoir l'air ; ressembler à";Das Kleid hat im Laden besser ausgesehen.;ausgesehen;;A2;fort;sehen;aus;oui;claude;non_verifie;
+aus|gehen;geht aus;ging aus;ausgegangen*;;"sortir ; s'éteindre ; manquer (à quelqu'un)";Am Freitag sind wir zusammen ausgegangen.;ausgegangen;;A2;fort;gehen;aus;oui;claude;non_verifie;Mir ist das Geld ausgegangen = je n'ai plus d'argent.
+ein|steigen;steigt ein;stieg ein;eingestiegen*;;monter (dans un véhicule);Sind alle Fahrgäste eingestiegen?;eingestiegen;;A2;fort;steigen;ein;oui;claude;non_verifie;
+aus|steigen;steigt aus;stieg aus;ausgestiegen*;;descendre (d'un véhicule);Ich bin an der falschen Haltestelle ausgestiegen.;ausgestiegen;;A2;fort;steigen;aus;oui;claude;non_verifie;
+um|steigen;steigt um;stieg um;umgestiegen*;;changer (de train, de bus);In Frankfurt sind wir in den ICE umgestiegen.;umgestiegen;;A2;fort;steigen;um;oui;claude;non_verifie;
+ab|fahren;fährt ab;fuhr ab;abgefahren*;;partir (en véhicule);Der Zug ist pünktlich abgefahren.;abgefahren;;A2;fort;fahren;ab;oui;claude;non_verifie;
+zurück|kommen;kommt zurück;kam zurück;zurückgekommen*;;revenir;Sie ist erst spät in der Nacht zurückgekommen.;zurückgekommen;;A2;fort;kommen;zurück;oui;claude;non_verifie;
+bekommen;bekommt;bekam;bekommen;;"recevoir ; obtenir";Ich habe heute ein Paket bekommen.;bekommen;;A2;fort;kommen;be;non;claude;non_verifie;Faux ami : bekommen ne veut pas dire « devenir » (werden).
+verstehen;versteht;verstand;verstanden;;comprendre;Entschuldigung, ich habe Sie nicht verstanden.;verstanden;;A2;fort;stehen;ver;non;claude;non_verifie;
+an|ziehen;zieht an;zog an;angezogen;;"mettre (un vêtement) ; habiller ; attirer";Hast du dich schon angezogen?;angezogen;;A2;fort;ziehen;an;oui;claude;non_verifie;
+aus|ziehen;zieht aus;zog aus;ausgezogen(*);"sein : quitter un logement (Sie ist aus der Wohnung ausgezogen.) ; haben : enlever un vêtement (Er hat seine Schuhe ausgezogen.)";"enlever (un vêtement) ; déménager (quitter un logement)";Unsere Nachbarn sind letzte Woche ausgezogen.;ausgezogen;;A2;fort;ziehen;aus;oui;claude;non_verifie;
+um|ziehen;zieht um;zog um;umgezogen(*);"sein : déménager (Wir sind nach Leipzig umgezogen.) ; haben : changer de vêtements (Ich habe mich schnell umgezogen.)";"déménager ; se changer (sich)";Wir sind letztes Jahr umgezogen.;umgezogen;;A2;fort;ziehen;um;oui;claude;non_verifie;
+ein|schlafen;schläft ein;schlief ein;eingeschlafen*;;s'endormir;Ich bin vor dem Fernseher eingeschlafen.;eingeschlafen;;A2;fort;schlafen;ein;oui;claude;non_verifie;
+backen;backt;backte;gebacken;;"faire cuire (au four) ; faire (un gâteau, du pain)";Am Sonntag backt meine Oma einen Apfelkuchen.;backt;"pres3=bäckt ; pret3=buk";B1;irregulier;;;;claude;non_verifie;bäckt et backt sont tous deux corrects. buk est vieilli.
+bieten;bietet;bot;geboten;;"offrir ; proposer";Die Firma bot ihm eine feste Stelle.;bot;;B1;fort;;;;claude;non_verifie;
+biegen;biegt;bog;gebogen(*);"sein : tourner, changer de direction (Der Bus ist links in die Straße gebogen.) ; haben : plier quelque chose (Er hat den Draht gebogen.)";"plier ; tourner (dans une rue)";Das Auto ist zu schnell um die Ecke gebogen.;gebogen;;B1;fort;;;;claude;non_verifie;
+binden;bindet;band;gebunden;;"attacher ; nouer ; lier";Sie band ihre Haare zu einem Zopf.;band;;B1;fort;;;;claude;non_verifie;
+bitten;bittet;bat;gebeten;;"demander (une faveur) ; prier";Er hat mich um Hilfe gebeten.;gebeten;;B1;fort;;;;claude;non_verifie;"bitten um = demander quelque chose à quelqu'un ; fragen = poser une question."
+braten;brät;briet;gebraten;;"faire frire ; faire rôtir";Er brät die Kartoffeln in der Pfanne.;brät;;B1;fort;;;;claude;non_verifie;
+brechen;bricht;brach;gebrochen(*);"sein : se casser tout seul (Das Eis ist gebrochen.) ; haben : casser quelque chose (Ich habe mir den Arm gebrochen.)";"casser ; se casser ; rompre";Beim Skifahren hat er sich das Bein gebrochen.;gebrochen;;B1;fort;;;;claude;non_verifie;
+brennen;brennt;brannte;gebrannt;;brûler;Im Wohnzimmer brannte noch Licht.;brannte;;B1;mixte;;;;claude;non_verifie;
+beißen;beißt;biss;gebissen;;mordre;Der Hund hat den Briefträger gebissen.;gebissen;;B1;fort;;;;claude;non_verifie;
+empfehlen;empfiehlt;empfahl;empfohlen;;recommander;Der Arzt empfiehlt mir mehr Bewegung.;empfiehlt;;B1;fort;;;;claude;non_verifie;
+fangen;fängt;fing;gefangen;;attraper;Die Katze hat eine Maus gefangen.;gefangen;;B1;fort;;;;claude;non_verifie;
+frieren;friert;fror;gefroren(*);"sein : geler, devenir glace (Der See ist gefroren.) ; haben : avoir froid (Ich habe an den Füßen gefroren.)";"avoir froid ; geler";Ohne Mantel habe ich schrecklich gefroren.;gefroren;;B1;fort;;;;claude;non_verifie;
+genießen;genießt;genoss;genossen;;"profiter de ; savourer";Wir haben den Urlaub sehr genossen.;genossen;;B1;fort;;;;claude;non_verifie;
+geschehen;geschieht;geschah;geschehen*;;"arriver (se produire) ; se passer";Der Unfall geschah kurz nach Mitternacht.;geschah;;B1;fort;;;;claude;non_verifie;
+gelten;gilt;galt;gegolten;;"être valable ; passer pour";Das Ticket gilt nur heute.;gilt;;B1;fort;;;;claude;non_verifie;
+gießen;gießt;goss;gegossen;;"verser ; arroser";Hast du die Blumen schon gegossen?;gegossen;;B1;fort;;;;claude;non_verifie;Es gießt = il pleut à verse.
+greifen;greift;griff;gegriffen;;"saisir ; attraper";Er griff schnell nach seinem Handy.;griff;;B1;fort;;;;claude;non_verifie;
+hängen;hängt;hing;gehangen;;"être suspendu ; pendre";Das Bild hing schief an der Wand.;hing;;B1;fort;;;;claude;non_verifie;Au sens d'« accrocher quelque chose », hängen est régulier : Ich habe das Bild an die Wand gehängt.
+heben;hebt;hob;gehoben;;"lever ; soulever";Er hob den schweren Koffer ins Auto.;hob;;B1;fort;;;;claude;non_verifie;
+laden;lädt;lud;geladen;;charger;Das Handy lädt gerade.;lädt;;B1;fort;;;;claude;non_verifie;
+leiden;leidet;litt;gelitten;;souffrir;Sie litt lange unter Rückenschmerzen.;litt;;B1;fort;;;;claude;non_verifie;Ich kann ihn nicht leiden = je ne peux pas le supporter.
+leihen;leiht;lieh;geliehen;;"prêter ; emprunter (sich leihen)";Ich habe mir das Buch von einer Kollegin geliehen.;geliehen;;B1;fort;;;;claude;non_verifie;
+lügen;lügt;log;gelogen;;mentir;Er hat gelogen, das weiß ich genau.;gelogen;;B1;fort;;;;claude;non_verifie;
+messen;misst;maß;gemessen;;mesurer;Die Krankenschwester misst das Fieber.;misst;;B1;fort;;;;claude;non_verifie;
+nennen;nennt;nannte;genannt;;"nommer ; appeler";Alle nannten ihn nur Toni.;nannten;;B1;mixte;;;;claude;non_verifie;
+raten;rät;riet;geraten;;"conseiller ; deviner";Die Ärztin riet ihm, weniger zu arbeiten.;riet;;B1;fort;;;;claude;non_verifie;
+rennen;rennt;rannte;gerannt*;;courir (vite);Er rannte zum Bus, aber er war schon weg.;rannte;;B1;mixte;;;;claude;non_verifie;
+riechen;riecht;roch;gerochen;;sentir (une odeur);Die ganze Küche roch nach Zimt.;roch;;B1;fort;;;;claude;non_verifie;
+scheinen;scheint;schien;geschienen;;"briller ; sembler";Gestern schien den ganzen Tag die Sonne.;schien;;B1;fort;;;;claude;non_verifie;
+schieben;schiebt;schob;geschoben;;pousser (en faisant glisser);Sie schob den Kinderwagen durch den Park.;schob;;B1;fort;;;;claude;non_verifie;
+schießen;schießt;schoss;geschossen(*);"sein : jaillir, filer à toute vitesse (Das Auto ist um die Ecke geschossen.) ; haben : tirer (Er hat ein Tor geschossen.)";tirer (arme, ballon);Er hat das entscheidende Tor geschossen.;geschossen;;B1;fort;;;;claude;non_verifie;
+schlagen;schlägt;schlug;geschlagen;;"frapper ; battre";Die Kirchturmuhr schlug zwölf.;schlug;;B1;fort;;;;claude;non_verifie;
+schließen;schließt;schloss;geschlossen;;"fermer ; conclure";Er schloss leise die Tür.;schloss;;B1;fort;;;;claude;non_verifie;
+schneiden;schneidet;schnitt;geschnitten;;couper;Ich habe mir in den Finger geschnitten.;geschnitten;;B1;fort;;;;claude;non_verifie;
+schreien;schreit;schrie;geschrien;;crier;Das Baby schrie die ganze Nacht.;schrie;;B1;fort;;;;claude;non_verifie;
+schweigen;schweigt;schwieg;geschwiegen;;se taire;Lange schwieg er und sah aus dem Fenster.;schwieg;;B1;fort;;;;claude;non_verifie;
+senden;sendet;sandte;gesandt;;"envoyer ; diffuser";Sie sandte ihm einen Brief aus Italien.;sandte;"pret3=sendete ; part2=gesendet";B1;mixte;;;;claude;non_verifie;Au sens de « diffuser » (radio, télévision), on emploie sendete, gesendet.
+springen;springt;sprang;gesprungen*;;sauter;Der Junge ist ins Wasser gesprungen.;gesprungen;;B1;fort;;;;claude;non_verifie;
+stehlen;stiehlt;stahl;gestohlen;;voler (dérober);Man hat mir im Zug das Portemonnaie gestohlen.;gestohlen;;B1;fort;;;;claude;non_verifie;
+sterben;stirbt;starb;gestorben*;;mourir;Sein Großvater starb im letzten Winter.;starb;;B1;fort;;;;claude;non_verifie;
+streiten;streitet;stritt;gestritten;;se disputer;Die Geschwister haben sich wieder gestritten.;gestritten;;B1;fort;;;;claude;non_verifie;
+treten;tritt;trat;getreten(*);"sein : faire un pas, entrer (Sie ist ans Fenster getreten.) ; haben : donner un coup de pied (Er hat den Ball ins Tor getreten.)";"entrer ; marcher (sur) ; donner un coup de pied";Er trat ins Zimmer und grüßte freundlich.;trat;;B1;fort;;;;claude;non_verifie;
+verzeihen;verzeiht;verzieh;verziehen;;pardonner;Sie hat ihm den Fehler verziehen.;verziehen;;B1;fort;;;;claude;non_verifie;
+wachsen;wächst;wuchs;gewachsen*;;"grandir ; pousser";Der Junge ist im letzten Jahr schnell gewachsen.;gewachsen;;B1;fort;;;;claude;non_verifie;Au sens de « cirer », wachsen est régulier : Er hat die Skier gewachst.
+werfen;wirft;warf;geworfen;;"jeter ; lancer";Wirf den Müll bitte in die gelbe Tonne.;Wirf;;B1;fort;;;;claude;non_verifie;
+wiegen;wiegt;wog;gewogen;;peser;Das Paket wog fast zehn Kilo.;wog;;B1;fort;;;;claude;non_verifie;Au sens de « bercer », wiegen est régulier : Sie wiegte das Baby.
+reiten;reitet;ritt;geritten(*);"sein : se déplacer à cheval (Wir sind durch den Wald geritten.) ; haben : monter un cheval précis (Sie hat das neue Pferd geritten.)";monter à cheval;Als Kind ist sie jeden Sommer geritten.;geritten;;B1;fort;;;;claude;non_verifie;
+gelingen;gelingt;gelang;gelungen*;;réussir (à quelqu'un);Der Kuchen ist mir gut gelungen.;gelungen;;B1;fort;;;;claude;non_verifie;Construction impersonnelle : Es gelingt mir = je réussis.
+fressen;frisst;fraß;gefressen;;manger (pour un animal);Unser Hund frisst alles, was er findet.;frisst;;B1;fort;;;;claude;non_verifie;Pour une personne, fressen est très familier : bouffer.
+aus|geben;gibt aus;gab aus;ausgegeben;;"dépenser ; distribuer";Wie viel Geld hast du im Urlaub ausgegeben?;ausgegeben;;B1;fort;geben;aus;oui;claude;non_verifie;
+an|bieten;bietet an;bot an;angeboten;;"offrir ; proposer";Man hat mir eine neue Stelle angeboten.;angeboten;;B1;fort;bieten;an;oui;claude;non_verifie;
+verbieten;verbietet;verbot;verboten;;interdire;Rauchen ist hier verboten.;verboten;;B1;fort;bieten;ver;non;claude;non_verifie;
+ab|nehmen;nimmt ab;nahm ab;abgenommen;;"maigrir ; décrocher (le téléphone) ; enlever";Sie hat fünf Kilo abgenommen.;abgenommen;;B1;fort;nehmen;ab;oui;claude;non_verifie;
+zu|nehmen;nimmt zu;nahm zu;zugenommen;;"grossir ; augmenter";Im Winter habe ich etwas zugenommen.;zugenommen;;B1;fort;nehmen;zu;oui;claude;non_verifie;
+an|nehmen;nimmt an;nahm an;angenommen;;"accepter ; supposer";Er hat das Angebot sofort angenommen.;angenommen;;B1;fort;nehmen;an;oui;claude;non_verifie;
+teil|nehmen;nimmt teil;nahm teil;teilgenommen;;participer;Wie viele Leute haben am Kurs teilgenommen?;teilgenommen;;B1;fort;nehmen;teil;oui;claude;non_verifie;teilnehmen an + datif.
+vor|schlagen;schlägt vor;schlug vor;vorgeschlagen;;proposer;Sie hat ein anderes Restaurant vorgeschlagen.;vorgeschlagen;;B1;fort;schlagen;vor;oui;claude;non_verifie;
+statt|finden;findet statt;fand statt;stattgefunden;;avoir lieu;Das Konzert hat trotz des Regens stattgefunden.;stattgefunden;;B1;fort;finden;statt;oui;claude;non_verifie;
+aus|sprechen;spricht aus;sprach aus;ausgesprochen;;"prononcer ; exprimer";Er hat das Wort falsch ausgesprochen.;ausgesprochen;;B1;fort;sprechen;aus;oui;claude;non_verifie;
+versprechen;verspricht;versprach;versprochen;;promettre;Du hast es mir versprochen!;versprochen;;B1;fort;sprechen;ver;non;claude;non_verifie;sich versprechen = faire un lapsus.
+besprechen;bespricht;besprach;besprochen;;"discuter de ; parler de";Wir haben das Problem lange im Team besprochen.;besprochen;;B1;fort;sprechen;be;non;claude;non_verifie;
+beschreiben;beschreibt;beschrieb;beschrieben;;décrire;Sie hat uns den Weg genau beschrieben.;beschrieben;;B1;fort;schreiben;be;non;claude;non_verifie;
+unterschreiben;unterschreibt;unterschrieb;unterschrieben;;signer;Hast du den Mietvertrag schon unterschrieben?;unterschrieben;;B1;fort;schreiben;unter;non;claude;non_verifie;
+verbringen;verbringt;verbrachte;verbracht;;passer (du temps);Wir haben das Wochenende am See verbracht.;verbracht;;B1;mixte;bringen;ver;non;claude;non_verifie;
+mit|bringen;bringt mit;brachte mit;mitgebracht;;"apporter ; rapporter";Sie hat einen Kuchen mitgebracht.;mitgebracht;;B1;mixte;bringen;mit;oui;claude;non_verifie;
+nach|denken;denkt nach;dachte nach;nachgedacht;;réfléchir;Ich habe lange über dein Angebot nachgedacht.;nachgedacht;;B1;mixte;denken;nach;oui;claude;non_verifie;nachdenken über + accusatif.
+bestehen;besteht;bestand;bestanden;;"réussir (un examen) ; exister ; consister (aus)";Sie hat die Prüfung bestanden.;bestanden;;B1;fort;stehen;be;non;claude;non_verifie;"bestehen aus = se composer de ; bestehen auf = insister sur."
+ein|fallen;fällt ein;fiel ein;eingefallen*;;venir à l'esprit;Mir ist sein Name nicht eingefallen.;eingefallen;;B1;fort;fallen;ein;oui;claude;non_verifie;
+aus|fallen;fällt aus;fiel aus;ausgefallen*;;"être annulé ; tomber en panne ; tomber (cheveux)";Der Unterricht ist heute ausgefallen.;ausgefallen;;B1;fort;fallen;aus;oui;claude;non_verifie;
+erhalten;erhält;erhielt;erhalten;;"recevoir ; conserver";Wir haben Ihre E-Mail erhalten.;erhalten;;B1;fort;halten;er;non;claude;non_verifie;
+behalten;behält;behielt;behalten;;"garder ; retenir";Den Rest kannst du behalten.;behalten;;B1;fort;halten;be;non;claude;non_verifie;
+unterhalten;unterhält;unterhielt;unterhalten;;"divertir ; s'entretenir (sich) ; entretenir";Wir haben uns lange über Politik unterhalten.;unterhalten;;B1;fort;halten;unter;non;claude;non_verifie;
+auf|geben;gibt auf;gab auf;aufgegeben;;"abandonner ; renoncer à ; poster (un colis)";Er hat das Rauchen aufgegeben.;aufgegeben;;B1;fort;geben;auf;oui;claude;non_verifie;
+ab|geben;gibt ab;gab ab;abgegeben;;"remettre ; déposer";Ich habe den Bericht pünktlich abgegeben.;abgegeben;;B1;fort;geben;ab;oui;claude;non_verifie;
+vor|lesen;liest vor;las vor;vorgelesen;;lire à voix haute;Der Vater hat den Kindern eine Geschichte vorgelesen.;vorgelesen;;B1;fort;lesen;vor;oui;claude;non_verifie;
+entscheiden;entscheidet;entschied;entschieden;;"décider ; se décider (sich)";Wir haben uns für die kleinere Wohnung entschieden.;entschieden;;B1;fort;scheiden;ent;non;claude;non_verifie;
+ab|schließen;schließt ab;schloss ab;abgeschlossen;;"fermer à clé ; terminer ; conclure";Hast du die Haustür abgeschlossen?;abgeschlossen;;B1;fort;schließen;ab;oui;claude;non_verifie;
+verlassen;verlässt;verließ;verlassen;;quitter;Er verließ das Büro um sechs Uhr.;verließ;;B1;fort;lassen;ver;non;claude;non_verifie;sich verlassen auf = compter sur.
+ab|biegen;biegt ab;bog ab;abgebogen*;;tourner (dans une rue);An der Ampel sind wir links abgebogen.;abgebogen;;B1;fort;biegen;ab;oui;claude;non_verifie;
+verschwinden;verschwindet;verschwand;verschwunden*;;disparaître;Meine Brille ist schon wieder verschwunden.;verschwunden;;B1;fort;schwinden;ver;non;claude;non_verifie;
+bewerben;bewirbt;bewarb;beworben;;postuler (sich bewerben);Ich habe mich bei drei Firmen beworben.;beworben;;B1;fort;werben;be;non;claude;non_verifie;sich bewerben um eine Stelle = postuler à un poste.
+überweisen;überweist;überwies;überwiesen;;"virer (de l'argent) ; adresser (à un médecin)";Ich habe die Miete schon überwiesen.;überwiesen;;B1;fort;weisen;über;non;claude;non_verifie;
+vergleichen;vergleicht;verglich;verglichen;;comparer;Wir haben die Preise im Internet verglichen.;verglichen;;B1;fort;gleichen;ver;non;claude;non_verifie;
+erfahren;erfährt;erfuhr;erfahren;;"apprendre (une nouvelle) ; vivre (une expérience)";Wann hast du davon erfahren?;erfahren;;B1;fort;fahren;er;non;claude;non_verifie;L'adjectif erfahren signifie « expérimenté ».
+befinden;befindet;befand;befunden;;se trouver (sich);Die Toiletten befanden sich im Keller.;befanden;;B1;fort;finden;be;non;claude;non_verifie;
+ab|heben;hebt ab;hob ab;abgehoben(*);"sein : décoller (Das Flugzeug ist pünktlich abgehoben.) ; haben : retirer de l'argent, décrocher (Ich habe 50 Euro abgehoben.)";"retirer (de l'argent) ; décrocher ; décoller";Ich habe am Automaten Geld abgehoben.;abgehoben;;B1;fort;heben;ab;oui;claude;non_verifie;
+auf|wachsen;wächst auf;wuchs auf;aufgewachsen*;;grandir (passer son enfance);Ich bin auf dem Land aufgewachsen.;aufgewachsen;;B1;fort;wachsen;auf;oui;claude;non_verifie;
+befehlen;befiehlt;befahl;befohlen;;ordonner;Der Kapitän befahl der Mannschaft zu warten.;befahl;;B2;fort;;;;claude;non_verifie;
+dringen;dringt;drang;gedrungen(*);"sein : pénétrer, passer à travers (Wasser ist in den Keller gedrungen.) ; haben : insister sur quelque chose (Sie hat auf eine schnelle Antwort gedrungen.)";"pénétrer ; insister (auf)";Durch das offene Fenster drang kalte Luft ins Zimmer.;drang;;B2;fort;;;;claude;non_verifie;
+erschrecken;erschrickt;erschrak;erschrocken*;;"avoir peur ; sursauter";Ich bin furchtbar erschrocken, als das Telefon klingelte.;erschrocken;;B2;fort;;;;claude;non_verifie;Au sens d'« effrayer quelqu'un », erschrecken est régulier : Du hast mich erschreckt.
+fliehen;flieht;floh;geflohen*;;"fuir ; s'enfuir";Die Familie floh vor dem Krieg.;floh;;B2;fort;;;;claude;non_verifie;
+fließen;fließt;floss;geflossen*;;couler;Nach dem Gewitter floss das Wasser über die Straße.;floss;;B2;fort;;;;claude;non_verifie;
+graben;gräbt;grub;gegraben;;creuser;Der Hund gräbt ein Loch im Garten.;gräbt;;B2;fort;;;;claude;non_verifie;
+klingen;klingt;klang;geklungen;;"sonner ; avoir l'air (à entendre)";Seine Stimme klang müde.;klang;;B2;fort;;;;claude;non_verifie;
+kriechen;kriecht;kroch;gekrochen*;;ramper;Das Baby ist unter den Tisch gekrochen.;gekrochen;;B2;fort;;;;claude;non_verifie;
+pfeifen;pfeift;pfiff;gepfiffen;;siffler;Er pfiff ein Lied, während er kochte.;pfiff;;B2;fort;;;;claude;non_verifie;
+reißen;reißt;riss;gerissen(*);"sein : se déchirer, se rompre (Meine Hose ist gerissen.) ; haben : arracher (Er hat ihr die Tasche aus der Hand gerissen.)";"déchirer ; arracher ; se déchirer";Das Seil ist plötzlich gerissen.;gerissen;;B2;fort;;;;claude;non_verifie;
+scheiden;scheidet;schied;geschieden(*);"sein : quitter une fonction (Er ist aus dem Amt geschieden.) ; haben : séparer, prononcer le divorce (Das Gericht hat die Ehe geschieden.)";"séparer ; divorcer (sich scheiden lassen) ; quitter (une fonction)";Meine Eltern sind seit zehn Jahren geschieden.;geschieden;;B2;fort;;;;claude;non_verifie;
+schleichen;schleicht;schlich;geschlichen*;;"se faufiler ; marcher sans bruit";Er schlich leise aus dem Zimmer.;schlich;;B2;fort;;;;claude;non_verifie;
+schmelzen;schmilzt;schmolz;geschmolzen(*);"sein : fondre tout seul (Das Eis ist geschmolzen.) ; haben : faire fondre (Sie hat die Schokolade geschmolzen.)";"fondre ; faire fondre";In der Sonne schmilzt der Schnee schnell.;schmilzt;;B2;fort;;;;claude;non_verifie;
+schwören;schwört;schwor;geschworen;;jurer;Er schwor, die Wahrheit zu sagen.;schwor;pret3=schwur;B2;fort;;;;claude;non_verifie;schwur est vieilli.
+sinken;sinkt;sank;gesunken*;;"couler (sombrer) ; baisser";Die Temperaturen sind unter null gesunken.;gesunken;;B2;fort;;;;claude;non_verifie;
+stechen;sticht;stach;gestochen;;piquer;Mich hat eine Wespe gestochen.;gestochen;;B2;fort;;;;claude;non_verifie;
+stinken;stinkt;stank;gestunken;;puer;Der alte Käse stank fürchterlich.;stank;;B2;fort;;;;claude;non_verifie;
+stoßen;stößt;stieß;gestoßen(*);"sein : tomber sur, rencontrer (Wir sind auf ein Problem gestoßen.) ; haben : pousser, heurter (Er hat mich aus Versehen gestoßen.)";"pousser ; heurter ; tomber sur (auf)";Ich habe mir den Kopf am Schrank gestoßen.;gestoßen;;B2;fort;;;;claude;non_verifie;
+streichen;streicht;strich;gestrichen;;"peindre ; tartiner ; supprimer";Wir haben das Wohnzimmer weiß gestrichen.;gestrichen;;B2;fort;;;;claude;non_verifie;
+treiben;treibt;trieb;getrieben(*);"sein : dériver, être emporté (Das Boot ist ans Ufer getrieben.) ; haben : pousser, pratiquer (Er hat viel Sport getrieben.)";"pousser ; pratiquer (un sport) ; dériver";Er treibt jeden Tag Sport.;treibt;;B2;fort;;;;claude;non_verifie;
+verderben;verdirbt;verdarb;verdorben(*);"sein : se gâter, pourrir (Die Milch ist verdorben.) ; haben : gâcher quelque chose (Er hat uns den Abend verdorben.)";"gâcher ; se gâter";Der Regen hat uns den Ausflug verdorben.;verdorben;;B2;fort;;;;claude;non_verifie;
+wenden;wendet;wandte;gewandt;;"tourner ; s'adresser à (sich) ; retourner";Sie wandte sich mit ihrer Frage an den Chef.;wandte;"pret3=wendete ; part2=gewendet";B2;mixte;;;;claude;non_verifie;Au sens de « retourner » (une crêpe, une voiture), on emploie wendete, gewendet.
+weichen;weicht;wich;gewichen*;;"céder ; s'écarter";Der Hund wich nicht von ihrer Seite.;wich;;B2;fort;;;;claude;non_verifie;Au sens de « tremper, ramollir », weichen est régulier.
+weisen;weist;wies;gewiesen;;"indiquer ; montrer";Ein Schild wies den Weg zum Parkplatz.;wies;;B2;fort;;;;claude;non_verifie;
+werben;wirbt;warb;geworben;;"faire de la publicité ; recruter";Die Firma wirbt mit niedrigen Preisen.;wirbt;;B2;fort;;;;claude;non_verifie;
+zwingen;zwingt;zwang;gezwungen;;"forcer ; obliger";Niemand hat dich gezwungen.;gezwungen;;B2;fort;;;;claude;non_verifie;
+blasen;bläst;blies;geblasen;;souffler;Der Wind bläst kalt von Norden.;bläst;;B2;fort;;;;claude;non_verifie;
+unternehmen;unternimmt;unternahm;unternommen;;"entreprendre ; faire (une activité)";Was habt ihr am Wochenende unternommen?;unternommen;;B2;fort;nehmen;unter;non;claude;non_verifie;
+übernehmen;übernimmt;übernahm;übernommen;;"reprendre ; prendre en charge";Sie hat die Leitung des Projekts übernommen.;übernommen;;B2;fort;nehmen;über;non;claude;non_verifie;
+fest|halten;hält fest;hielt fest;festgehalten;;"tenir fermement ; retenir ; consigner";Wir haben die Ergebnisse im Protokoll festgehalten.;festgehalten;;B2;fort;halten;fest;oui;claude;non_verifie;
+an|halten;hält an;hielt an;angehalten;;"(s')arrêter ; durer";Der Bus hat plötzlich angehalten.;angehalten;;B2;fort;halten;an;oui;claude;non_verifie;
+erkennen;erkennt;erkannte;erkannt;;reconnaître;Ich habe dich mit der neuen Brille kaum erkannt.;erkannt;;B2;mixte;kennen;er;non;claude;non_verifie;
+erfinden;erfindet;erfand;erfunden;;inventer;Wer hat das Telefon erfunden?;erfunden;;B2;fort;finden;er;non;claude;non_verifie;
+empfinden;empfindet;empfand;empfunden;;"ressentir ; éprouver";Sie empfand große Dankbarkeit.;empfand;;B2;fort;finden;emp;non;claude;non_verifie;
+entstehen;entsteht;entstand;entstanden*;;"naître ; se former ; résulter";Durch den Sturm sind große Schäden entstanden.;entstanden;;B2;fort;stehen;ent;non;claude;non_verifie;
+ab|schreiben;schreibt ab;schrieb ab;abgeschrieben;;"copier ; recopier";Er hat die Hausaufgaben von seinem Freund abgeschrieben.;abgeschrieben;;B2;fort;schreiben;ab;oui;claude;non_verifie;
+an|geben;gibt an;gab an;angegeben;;"indiquer ; se vanter";Haben Sie Ihre Telefonnummer angegeben?;angegeben;;B2;fort;geben;an;oui;claude;non_verifie;
+beweisen;beweist;bewies;bewiesen;;prouver;Er hat seine Unschuld bewiesen.;bewiesen;;B2;fort;weisen;be;non;claude;non_verifie;
+verschieben;verschiebt;verschob;verschoben;;"reporter ; déplacer";Wir haben das Treffen auf Montag verschoben.;verschoben;;B2;fort;schieben;ver;non;claude;non_verifie;
+auf|treten;tritt auf;trat auf;aufgetreten*;;"se produire (sur scène) ; survenir";Bei dem Test sind keine Probleme aufgetreten.;aufgetreten;;B2;fort;treten;auf;oui;claude;non_verifie;
+vertreten;vertritt;vertrat;vertreten;;"représenter ; remplacer";Während des Urlaubs vertritt mich ein Kollege.;vertritt;;B2;fort;treten;ver;non;claude;non_verifie;
+betragen;beträgt;betrug;betragen;;s'élever à (montant);Die Miete beträgt 900 Euro im Monat.;beträgt;;B2;fort;tragen;be;non;claude;non_verifie;
+bei|tragen;trägt bei;trug bei;beigetragen;;contribuer;Jeder hat etwas zum Erfolg beigetragen.;beigetragen;;B2;fort;tragen;bei;oui;claude;non_verifie;
+unterbrechen;unterbricht;unterbrach;unterbrochen;;interrompre;Ein Anruf unterbrach die Besprechung.;unterbrach;;B2;fort;brechen;unter;non;claude;non_verifie;
+ab|brechen;bricht ab;brach ab;abgebrochen(*);"sein : se casser, se détacher (Der Ast ist abgebrochen.) ; haben : interrompre, arrêter (Wir haben das Gespräch abgebrochen.)";"interrompre ; arrêter ; se casser";Er hat sein Studium abgebrochen.;abgebrochen;;B2;fort;brechen;ab;oui;claude;non_verifie;
+verbinden;verbindet;verband;verbunden;;"relier ; mettre en communication ; panser";Der Arzt hat die Wunde verbunden.;verbunden;;B2;fort;binden;ver;non;claude;non_verifie;
+empfangen;empfängt;empfing;empfangen;;"recevoir ; accueillir";Der Chef empfing die Gäste persönlich.;empfing;;B2;fort;fangen;emp;non;claude;non_verifie;
+an|greifen;greift an;griff an;angegriffen;;attaquer;Der Hund hat ein Kind angegriffen.;angegriffen;;B2;fort;greifen;an;oui;claude;non_verifie;
+begreifen;begreift;begriff;begriffen;;"comprendre ; saisir";Ich habe endlich begriffen, wie das funktioniert.;begriffen;;B2;fort;greifen;be;non;claude;non_verifie;
+betreffen;betrifft;betraf;betroffen;;concerner;Die neue Regel betrifft alle Mitarbeiter.;betrifft;;B2;fort;treffen;be;non;claude;non_verifie;
+ab|hängen;hängt ab;hing ab;abgehangen;;dépendre (de);Alles hat von seiner Entscheidung abgehangen.;abgehangen;;B2;fort;hängen;ab;oui;claude;non_verifie;Au sens de « décrocher » ou « semer quelqu'un », abhängen est régulier : Wir haben die Verfolger abgehängt.
+entsprechen;entspricht;entsprach;entsprochen;;correspondre à;Das Ergebnis entsprach nicht unseren Erwartungen.;entsprach;;B2;fort;sprechen;ent;non;claude;non_verifie;
+widersprechen;widerspricht;widersprach;widersprochen;;contredire;Er widerspricht seinem Chef nie.;widerspricht;;B2;fort;sprechen;wider;non;claude;non_verifie;Se construit avec le datif.
+um|gehen;geht um;ging um;umgegangen*;;"s'y prendre, traiter (mit) ; circuler";Sie ist sehr geschickt mit dem Problem umgegangen.;umgegangen;;B2;fort;gehen;um;oui;claude;non_verifie;umgehen (inséparable) signifie « contourner » : Er hat das Verbot umgangen.
+auf|fallen;fällt auf;fiel auf;aufgefallen*;;"se faire remarquer ; frapper (attirer l'attention)";Mir ist sofort aufgefallen, dass er nervös war.;aufgefallen;;B2;fort;fallen;auf;oui;claude;non_verifie;
+vermeiden;vermeidet;vermied;vermieden;;éviter;Wir haben den Stau zum Glück vermieden.;vermieden;;B2;fort;meiden;ver;non;claude;non_verifie;
+beziehen;bezieht;bezog;bezogen;;"recouvrir (un lit) ; emménager dans ; se rapporter à (sich)";Ich habe das Bett frisch bezogen.;bezogen;;B2;fort;ziehen;be;non;claude;non_verifie;
+erziehen;erzieht;erzog;erzogen;;"élever ; éduquer";Sie hat ihre drei Kinder allein erzogen.;erzogen;;B2;fort;ziehen;er;non;claude;non_verifie;
+unterscheiden;unterscheidet;unterschied;unterschieden;;"distinguer ; se distinguer (sich)";Die beiden Angebote unterschieden sich nur im Preis.;unterschieden;;B2;fort;scheiden;unter;non;claude;non_verifie;
+vor|ziehen;zieht vor;zog vor;vorgezogen;;"préférer ; avancer (une date)";Wir haben den Termin um eine Woche vorgezogen.;vorgezogen;;B2;fort;ziehen;vor;oui;claude;non_verifie;
+betrügen;betrügt;betrog;betrogen;;"tromper ; escroquer";Der Verkäufer hat uns betrogen.;betrogen;;B2;fort;;;;claude;non_verifie;
+bergen;birgt;barg;geborgen;;"sauver ; récupérer ; renfermer";Die Helfer bargen die Verletzten aus dem Auto.;bargen;;C1;fort;;;;claude;non_verifie;L'adjectif geborgen signifie « en sécurité, à l'abri ».
+gebären;gebärt;gebar;geboren;;mettre au monde;Sie gebar ihr erstes Kind im Mai.;gebar;pres3=gebiert;C1;fort;;;;claude;non_verifie;gebiert est la forme soutenue. Ich bin 1980 geboren = je suis né en 1980.
+gedeihen;gedeiht;gedieh;gediehen*;;"prospérer ; bien pousser";Die Tomaten sind dieses Jahr prächtig gediehen.;gediehen;;C1;fort;;;;claude;non_verifie;
+genesen;genest;genas;genesen*;;"guérir ; se rétablir";Er ist nach langer Krankheit vollständig genesen.;genesen;;C1;fort;;;;claude;non_verifie;
+gleichen;gleicht;glich;geglichen;;ressembler à;Das alte Haus glich einer Ruine.;glich;;C1;fort;;;;claude;non_verifie;Se construit avec le datif.
+meiden;meidet;mied;gemieden;;éviter (fuir);Nach dem Streit mied er seinen Nachbarn.;mied;;C1;fort;;;;claude;non_verifie;
+saugen;saugt;sog;gesogen;;"sucer ; aspirer";Das Baby sog zufrieden an seinem Daumen.;sog;"pret3=saugte ; part2=gesaugt";C1;fort;;;;claude;non_verifie;Au sens de « passer l'aspirateur » (Staub saugen), on emploie saugte, gesaugt.
+schaffen;schafft;schuf;geschaffen;;créer;Die Firma hat 200 neue Arbeitsplätze geschaffen.;geschaffen;;C1;fort;;;;claude;non_verifie;Au sens de « réussir, arriver à faire », schaffen est régulier : Ich habe die Prüfung geschafft.
+schmeißen;schmeißt;schmiss;geschmissen;;"balancer (familier) ; jeter";Sie hat die alten Zeitschriften in den Müll geschmissen.;geschmissen;;C1;fort;;;;claude;non_verifie;
+schreiten;schreitet;schritt;geschritten*;;"marcher (à grands pas) ; avancer";Die Braut schritt langsam zum Altar.;schritt;;C1;fort;;;;claude;non_verifie;
+schwinden;schwindet;schwand;geschwunden*;;"diminuer ; disparaître peu à peu";Mit der Zeit schwand seine Hoffnung.;schwand;;C1;fort;;;;claude;non_verifie;
+schwingen;schwingt;schwang;geschwungen;;"balancer ; agiter ; osciller";Die Kinder schwangen auf der Schaukel hin und her.;schwangen;;C1;fort;;;;claude;non_verifie;
+winden;windet;wand;gewunden;;"enrouler ; serpenter (sich)";Der Weg wand sich durch die Berge.;wand;;C1;fort;;;;claude;non_verifie;
+erlöschen;erlischt;erlosch;erloschen*;;"s'éteindre ; expirer (contrat)";Plötzlich erlosch das Licht im ganzen Haus.;erlosch;;C1;fort;;;;claude;non_verifie;
+erwägen;erwägt;erwog;erwogen;;"envisager ; considérer";Wir haben erwogen, nach Kanada auszuwandern.;erwogen;;C1;fort;;;;claude;non_verifie;
+um|fahren;fährt um;fuhr um;umgefahren;;renverser (avec un véhicule);Er hat mit dem Fahrrad fast einen Fußgänger umgefahren.;umgefahren;;C1;fort;fahren;um;oui;claude;non_verifie;Ne pas confondre avec umfahren (inséparable) : contourner.
+umfahren;umfährt;umfuhr;umfahren;;contourner (en véhicule);Wir haben den Stau auf einer Landstraße umfahren.;umfahren;;C1;fort;fahren;um;non;claude;non_verifie;Ne pas confondre avec um|fahren (séparable) : renverser.
+entlassen;entlässt;entließ;entlassen;;"licencier ; laisser sortir (de l'hôpital)";Die Firma hat 50 Mitarbeiter entlassen.;entlassen;;C1;fort;lassen;ent;non;claude;non_verifie;
+zu|lassen;lässt zu;ließ zu;zugelassen;;"permettre ; autoriser ; immatriculer";Das Medikament ist in Deutschland noch nicht zugelassen.;zugelassen;;C1;fort;lassen;zu;oui;claude;non_verifie;
+unterlassen;unterlässt;unterließ;unterlassen;;"s'abstenir de ; omettre";Er unterließ es, uns zu informieren.;unterließ;;C1;fort;lassen;unter;non;claude;non_verifie;
+überlassen;überlässt;überließ;überlassen;;"laisser (à quelqu'un) ; confier";Sie überließ ihm die Wohnung.;überließ;;C1;fort;lassen;über;non;claude;non_verifie;
+hinterlassen;hinterlässt;hinterließ;hinterlassen;;"laisser (derrière soi) ; léguer";Er hat eine Nachricht auf dem Anrufbeantworter hinterlassen.;hinterlassen;;C1;fort;lassen;hinter;non;claude;non_verifie;
+entziehen;entzieht;entzog;entzogen;;"retirer (à quelqu'un) ; se soustraire (sich)";Man hat ihm den Führerschein entzogen.;entzogen;;C1;fort;ziehen;ent;non;claude;non_verifie;
+übertreffen;übertrifft;übertraf;übertroffen;;"dépasser ; surpasser";Das Ergebnis übertraf alle Erwartungen.;übertraf;;C1;fort;treffen;über;non;claude;non_verifie;
+ein|greifen;greift ein;griff ein;eingegriffen;;intervenir;Zum Glück hat der Lehrer sofort eingegriffen.;eingegriffen;;C1;fort;greifen;ein;oui;claude;non_verifie;
+verleihen;verleiht;verlieh;verliehen;;"prêter ; décerner";Der Preis wurde ihr im letzten Jahr verliehen.;verliehen;;C1;fort;leihen;ver;non;claude;non_verifie;
+begehen;begeht;beging;begangen;;"commettre ; célébrer";Er hat einen schweren Fehler begangen.;begangen;;C1;fort;gehen;be;non;claude;non_verifie;
+vergeben;vergibt;vergab;vergeben;;"pardonner ; attribuer";Die Stelle ist leider schon vergeben.;vergeben;;C1;fort;geben;ver;non;claude;non_verifie;
+beschließen;beschließt;beschloss;beschlossen;;"décider ; adopter (une loi)";Der Stadtrat beschloss den Bau einer neuen Schule.;beschloss;;C1;fort;schließen;be;non;claude;non_verifie;
+aus|schließen;schließt aus;schloss aus;ausgeschlossen;;"exclure ; enfermer dehors";Wir haben diese Möglichkeit von Anfang an ausgeschlossen.;ausgeschlossen;;C1;fort;schließen;aus;oui;claude;non_verifie;
+ab|weichen;weicht ab;wich ab;abgewichen*;;"s'écarter (de) ; différer";Die Ergebnisse sind stark vom Plan abgewichen.;abgewichen;;C1;fort;weichen;ab;oui;claude;non_verifie;
+aus|weichen;weicht aus;wich aus;ausgewichen*;;"éviter, esquiver ; se dérober";Er ist meiner Frage ausgewichen.;ausgewichen;;C1;fort;weichen;aus;oui;claude;non_verifie;Se construit avec le datif.
+vor|werfen;wirft vor;warf vor;vorgeworfen;;reprocher;Sie hat ihm Unehrlichkeit vorgeworfen.;vorgeworfen;;C1;fort;werfen;vor;oui;claude;non_verifie;
+entwerfen;entwirft;entwarf;entworfen;;"concevoir ; esquisser";Die Architektin hat das ganze Gebäude entworfen.;entworfen;;C1;fort;werfen;ent;non;claude;non_verifie;
+erwerben;erwirbt;erwarb;erworben;;acquérir;Er erwarb das Haus vor zehn Jahren.;erwarb;;C1;fort;werben;er;non;claude;non_verifie;
+widerstehen;widersteht;widerstand;widerstanden;;résister;Er widerstand der Versuchung.;widerstand;;C1;fort;stehen;wider;non;claude;non_verifie;Se construit avec le datif.
+gestehen;gesteht;gestand;gestanden;;avouer;Der Täter hat alles gestanden.;gestanden;;C1;fort;stehen;ge;non;claude;non_verifie;
+überschreiten;überschreitet;überschritt;überschritten;;"dépasser ; franchir";Der Fahrer hat die Geschwindigkeit deutlich überschritten.;überschritten;;C1;fort;schreiten;über;non;claude;non_verifie;
+verbergen;verbirgt;verbarg;verborgen;;"cacher ; dissimuler";Sie verbarg ihre Enttäuschung hinter einem Lächeln.;verbarg;;C1;fort;bergen;ver;non;claude;non_verifie;
+überwinden;überwindet;überwand;überwunden;;"surmonter ; vaincre";Er hat seine Angst vor dem Fliegen überwunden.;überwunden;;C1;fort;winden;über;non;claude;non_verifie;
