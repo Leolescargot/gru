@@ -1,13 +1,15 @@
 /* Réglages de l'app : valeurs par défaut et nettoyage de valeurs lues (localStorage, sauvegarde). */
 
+export const NOUVELLES_MAX = 20;
+export const CHOIX_NOUVELLES = [5, 10, 15, 20];
+
 export const REGLAGES_DEFAUT = Object.freeze({
   theme: "auto",                 // auto, clair, sombre
   sens: "aleatoire",             // aleatoire, de-fr, fr-de
   articleObligatoire: true,
   toleranceUmlaut: true,         // ae, oe, ue acceptés pour ä, ö, ü
   modeReponse: Object.freeze({ verbe: "clavier", trou: "clavier", mixte: "clavier" }),
-  nouvellesParJour: 10,
-  revisionsMaxParJour: 100,
+  nouvellesParJour: 10,           // 0 à 20 ; les révisions, elles, sont sans limite
   intervalles: Object.freeze([1, 2, 4, 8, 16])
 });
 
@@ -34,8 +36,7 @@ export function normaliserReglages(brut) {
       trou: CHOIX.mode.includes(mr.trou) ? mr.trou : d.modeReponse.trou,
       mixte: CHOIX.mode.includes(mr.mixte) ? mr.mixte : d.modeReponse.mixte
     },
-    nouvellesParJour: entier(b.nouvellesParJour, 0, 200) ? b.nouvellesParJour : d.nouvellesParJour,
-    revisionsMaxParJour: entier(b.revisionsMaxParJour, 1, 2000) ? b.revisionsMaxParJour : d.revisionsMaxParJour,
+    nouvellesParJour: entier(b.nouvellesParJour, 0, 200) ? Math.min(b.nouvellesParJour, NOUVELLES_MAX) : d.nouvellesParJour,
     intervalles: intervallesValides ? [...b.intervalles] : [...d.intervalles]
   };
 }

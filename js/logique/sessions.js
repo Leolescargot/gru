@@ -1,7 +1,8 @@
-/* Contenu d'une session (cartes, verbes, phrases à trous) et quotas du jour.
-   Une session propose les fiches échues (dans la limite « révisions maximum par jour »), puis les
-   nouvelles fiches (dans la limite « nouvelles fiches par jour »), par niveau croissant puis dans l'ordre
-   du fichier. Les quotas sont des totaux par jour et par mode, toutes sessions confondues. */
+/* Contenu d'une session (cartes, verbes, phrases à trous) et quota du jour.
+   Une session propose toutes les fiches échues (sans limite), puis les nouvelles fiches (dans la limite
+   « nouvelles fiches par jour », 20 au plus), par niveau croissant puis dans l'ordre du fichier.
+   Le quota est un total par jour et par mode, toutes sessions confondues.
+   La révision libre repropose à volonté les fiches déjà vues, sans changer leurs boîtes. */
 import { NIVEAUX } from "./verbes.js";
 
 /* Quotas déjà utilisés aujourd'hui, d'après le journal des réponses du jour pour ce mode.
@@ -25,10 +26,9 @@ export function ordonnerParNiveau(fiches) {
 
 /* fiches : fiches du mode, dans l'ordre du fichier ; cleDe(fiche) : clé de progression ;
    progressions : Map clé → progression. Renvoie les fiches échues et nouvelles à proposer,
-   et ce qui empêche d'aller plus loin (quotas atteints). */
+   et ce qui empêche d'aller plus loin (quota de nouvelles atteint). */
 export function contenuSession({ fiches, cleDe, progressions, reponsesDuJour, jour, reglages }) {
   const quotas = quotasUtilises(reponsesDuJour);
-  const resteRevisions = Math.max(0, reglages.revisionsMaxParJour - quotas.revisions);
   const resteNouvelles = Math.max(0, reglages.nouvellesParJour - quotas.nouvelles);
 
   const toutesEchues = fiches
@@ -39,9 +39,8 @@ export function contenuSession({ fiches, cleDe, progressions, reponsesDuJour, jo
   const toutesNouvelles = ordonnerParNiveau(fiches.filter((f) => !progressions.has(cleDe(f))));
 
   return {
-    echues: toutesEchues.slice(0, resteRevisions),
+    echues: toutesEchues,
     nouvelles: toutesNouvelles.slice(0, resteNouvelles),
-    quotaRevisionsAtteint: resteRevisions === 0 && toutesEchues.length > 0,
     quotaNouvellesAtteint: resteNouvelles === 0 && toutesNouvelles.length > 0,
     restantes: { echues: toutesEchues.length, nouvelles: toutesNouvelles.length },
     quotas
@@ -53,4 +52,17 @@ export function contenuSession({ fiches, cleDe, progressions, reponsesDuJour, jo
 export function remettreDansLaFile(file, element) {
   const position = Math.min(3, file.length);
   return [...file.slice(0, position), element, ...file.slice(position)];
+}
+
+/* Révision libre : les fiches déjà vues (base de la progression), mélangées, les boîtes les plus basses
+   d'abord (les moins bien sues). taille : nombre de fiches par tour. Renvoie { fiches, total }. */
+export function fichesLibres({ fiches, cleDe, progressions, taille = 20, hasard = Math.random }) {
+  const vues = fiches.filter((f) => progressions.has(cleDe(f)));
+  for (let i = vues.length - 1; i > 0; i--) {
+    const j = Math.floor(hasard() * (i + 1));
+    [vues[i], vues[j]] = [vues[j], vues[i]];
+  }
+  const boite = (f) => progressions.get(cleDe(f)).boite || 1;
+  const triees = vues.map((f, i) => ({ f, i })).sort((a, b) => boite(a.f) - boite(b.f) || a.i - b.i).map((x) => x.f);
+  return { fiches: triees.slice(0, taille), total: vues.length };
 }

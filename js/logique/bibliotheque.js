@@ -44,6 +44,7 @@ export function entreesBibliotheque({ mots = [], verbes = [], progressions = new
       categorie: type === "verbe" ? "irr" : fiche.pos,
       statut: etat.statut || fiche.status,
       javaisJuste: etat.javaisJuste || 0,
+      remarque: etat.remarque || "",
       progression,
       difficile: Object.values(progression).some((p) => estDifficile(p)),
       tri: normaliserRecherche(tri),

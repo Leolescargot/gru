@@ -116,3 +116,15 @@ export function exporterListes(fichesPerso, date = new Date()) {
   }
   return fichiers;
 }
+
+/* Règle M4 : fiches jouables d'un type. Une fiche perso de même id remplace la fiche base (remplaceBase),
+   les autres fiches perso s'ajoutent à la fin ; la fiche base reste intacte. */
+export function fusionnerFiches(fichesBase, persoDuType, nature) {
+  if (persoDuType.length === 0) return fichesBase;
+  const idDe = (f) => f.id || (nature === "verbe" ? idVerbe(f.inf) : f.id);
+  const parId = new Map(persoDuType.map((f) => [idDe(f), { ...f, id: idDe(f), pack: "perso" }]));
+  const resultat = fichesBase.map((f) => (parId.has(f.id) ? { ...parId.get(f.id), remplaceBase: true } : f));
+  const ids = new Set(fichesBase.map((f) => f.id));
+  for (const [id, f] of parId) if (!ids.has(id)) resultat.push(f);
+  return resultat;
+}
