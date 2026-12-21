@@ -31,8 +31,8 @@ export function etatSignale(etat, cle, remarque = "", maintenant = Date.now()) {
 /* Champs proposés à la correction, dans l'ordre d'affichage. L'id ne change jamais : l'infinitif d'un verbe
    n'est pas modifiable, et le mot d'un nom doit garder son article (sinon c'est une autre fiche). */
 export const CHAMPS_CORRIGEABLES = {
-  mot: ["de", "plural", "fr", "example_de", "cloze", "alt", "note"],
-  verbe: ["pres3", "pret3", "part2", "aux_info", "fr", "example_de", "cloze", "alt", "note"]
+  mot: ["de", "plural", "fr", "example_de", "example_fr", "cloze", "alt", "note"],
+  verbe: ["pres3", "pret3", "part2", "aux_info", "fr", "example_de", "example_fr", "cloze", "alt", "note"]
 };
 
 /* Fiche corrigée, prête à être enregistrée comme fiche perso. modifs : champs modifiés (texte).

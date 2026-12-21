@@ -1,8 +1,9 @@
 /* Fiches de verbes irréguliers : lecture d'une ligne CSV, contrôle, et contrôle du pack base.
    Format (cahier des charges, section « Verbe irrégulier ») :
-   inf;pres3;pret3;part2;aux_info;fr;example_de;cloze;alt;level;type;root;prefix;separable;source;status;note */
+   inf;pres3;pret3;part2;aux_info;fr;example_de;example_fr;cloze;alt;level;type;root;prefix;separable;source;status;note
+   (example_fr : traduction française de la phrase d'exemple, facultative) */
 
-export const CHAMPS_VERBE = ["inf", "pres3", "pret3", "part2", "aux_info", "fr", "example_de", "cloze", "alt",
+export const CHAMPS_VERBE = ["inf", "pres3", "pret3", "part2", "aux_info", "fr", "example_de", "example_fr", "cloze", "alt",
   "level", "type", "root", "prefix", "separable", "source", "status", "note"];
 export const OBLIGATOIRES_VERBE = ["inf", "pres3", "pret3", "part2", "fr", "level", "type", "source", "status"];
 export const NIVEAUX = ["A2", "B1", "B2", "C1"];

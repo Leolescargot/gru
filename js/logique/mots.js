@@ -1,9 +1,10 @@
 /* Fiches de vocabulaire (mots) : lecture d'une ligne CSV et contrôle.
    Format (cahier des charges, section « Fiche vocabulaire ») :
-   id;de;pos;plural;fr;example_de;cloze;alt;level;theme;source;status;note */
+   id;de;pos;plural;fr;example_de;example_fr;cloze;alt;level;theme;source;status;note
+   (example_fr : traduction française de la phrase d'exemple, facultative) */
 import { NIVEAUX, STATUTS, MAX_SENS, sens } from "./verbes.js";
 
-export const CHAMPS_MOT = ["id", "de", "pos", "plural", "fr", "example_de", "cloze", "alt",
+export const CHAMPS_MOT = ["id", "de", "pos", "plural", "fr", "example_de", "example_fr", "cloze", "alt",
   "level", "theme", "source", "status", "note"];
 export const OBLIGATOIRES_MOT = ["id", "de", "pos", "fr", "level", "source", "status"];
 export const POS = ["n", "v", "adj", "adv", "prep", "conj", "expr"];
