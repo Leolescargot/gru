@@ -1,0 +1,14 @@
+﻿id;de;pos;plural;fr;example_de;cloze;alt;level;theme;source;status;note
+feierabend|n|der;der Feierabend;n;-e;fin de la journée de travail;Nach dem Feierabend gehe ich joggen.;Feierabend;;B1;travail;manuel;ok;
+bank|n|die;die Bank;n;;"banque ; banc";Ich muss noch zur Bank.;Bank;;A2;vie courante;manuel;ok;"Pluriel : Banken (banque), Bänke (banc)."
+see|n|der;der See;n;-n;lac;Im Sommer schwimmen wir im See.;See;;A2;vie courante;manuel;ok;
+see|n|die;die See;n;;mer;Die See war heute sehr ruhig.;See;;B1;vie courante;manuel;ok;Surtout la mer du Nord et la Baltique.
+tisch|n|der;Tisch;n;-e;table;;;;A2;vie courante;manuel;ok;
+pünktlich|adj;pünktlich;adj;;"à l'heure ; ponctuel";Der Zug war heute pünktlich.;pünktlich;;A2;travail;manuel;ok;
+bescheid sagen|expr;Bescheid sagen;expr;;"prévenir ; informer";Sag mir bitte Bescheid, wenn du ankommst.;Bescheid;;B1;vie courante;manuel;non_verifie;
+obwohl|conj;obwohl;conj;;bien que;;;;B1;;manuel;ok;
+kündigung|n|die;die Kündigung;n;-en;;Er hat seine Kündigung bekommen.;Kündigung;;B2;travail;manuel;ok;
+eilig|adj;eilig;adjectif;;pressé;;;;B1;;manuel;ok;
+umzug|n|der;der Umzug;n;-züge;"déménagement ; défilé ; changement ; cortège";Der Umzug war anstrengend.;Umzüge;;B1;vie courante;manuel;ok;
+gleich|adv;gleich;adv;;tout de suite;Ich komme gleich!;gleich;;A1;vie courante;manuel;ok;
+feierabend|n|der;der Feierabend;n;-e;"fin de la journée de travail ; soirée libre";Nach dem Feierabend gehe ich joggen.;Feierabend;;B1;travail;manuel;ok;

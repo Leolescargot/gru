@@ -1,0 +1,13 @@
+inf,pres3,pret3,part2,aux_info,fr,example_de,cloze,alt,level,type,root,prefix,separable,source,status,note
+flechten,flicht,flocht,geflochten,,tresser,Sie flicht ihrer Tochter die Haare.,flicht,,C1,fort,,,,manuel,ok,
+schelten,schilt,schalt,gescholten,,gronder ; réprimander,"Der Vater schalt die Kinder, weil sie zu spät kamen.",schalt,,C1,fort,,,,manuel,non_verifie,Plutôt littéraire.
+dreschen,drischt,drosch,gedroschen,,battre (le blé),,,,C1,fort,,,,manuel,ok,
+quellen,quillt,quoll,gequollen*,,jaillir ; gonfler,Wasser quoll aus dem Boden.,quoll,,C1,fort,,,,manuel,ok,
+bersten,birst,barst,geborsten(*),,éclater,,,,C1,fort,,,,manuel,ok,
+aus|quellen,quillt aus,quoll aus,ausgequollen*,,déborder (en gonflant),,,,C1,fort,quellen,aus,oui,manuel,ok,
+erklimmen,erklimmt,erklomm,erklommen,,gravir,Wir erklommen den Gipfel am Morgen.,erklommen,,C1,fort,klimmen,er,non,manuel,ok,
+melken,melkt,,gemolken,,traire,,,,C1,fort,,,,manuel,ok,"Prétérit régulier ""melkte"" aussi."
+speien,speit,spie,gespien,,cracher,,,,C1,régulier,,,,manuel,ok,
+gären,gärt,gor,gegoren(*),,fermenter,,,,C3,fort,,,,manuel,ok,
+fahren,fährt,fuhr,gefahren(*),"sein : se déplacer (Wir sind nach Köln gefahren.) ; haben : conduire un véhicule (Sie hat den Bus gefahren.)",aller (en véhicule) ; conduire,Morgen fahren wir ans Meer.,fahren,,A2,fort,,,,manuel,ok,Ma propre version de la fiche du pack base.
+flechten,flicht,flocht,geflochten,,tresser ; entrelacer,Sie flicht ihrer Tochter die Haare.,flicht,,C1,fort,,,,manuel,ok,
