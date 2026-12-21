@@ -287,6 +287,25 @@ def main():
         verifier(r["reglages"], "hors ligne : l'écran Réglages s'affiche")
         verifier(r["theme"] == "sombre", "hors ligne : le thème choisi est appliqué")
         verifier(r["icone"] == 200, "hors ligne : les icônes sont servies par le cache")
+        v = nav.js("""
+          location.hash = '#verbes';
+          for (let i = 0; i < 30 && !document.querySelector('.infinitif'); i++) await new Promise((ok) => setTimeout(ok, 100));
+          const inf = document.querySelector('.infinitif').textContent;
+          const val = { sein: ['ist', 'war', 'gewesen*'] }[inf] || ['?', '?', '?'];
+          ['pres3', 'pret3', 'part2'].forEach((f, i) => { document.getElementById('f-' + f).value = val[i]; });
+          document.getElementById('verifier').click();
+          await new Promise((ok) => setTimeout(ok, 200));
+          const bien = document.querySelector('[data-note="bien"]');
+          if (bien) bien.click();
+          await new Promise((ok) => setTimeout(ok, 400));
+          const db = await new Promise((ok) => { const q = indexedDB.open('gru'); q.onsuccess = () => ok(q.result); });
+          const p = await new Promise((ok) => { const q = db.transaction('progression').objectStore('progression').get('verbe:verbe:sein'); q.onsuccess = () => ok(q.result); });
+          db.close();
+          location.hash = '#accueil';
+          await new Promise((ok) => setTimeout(ok, 300));
+          return { inf, juste: !!bien, boite: p ? p.boite : null };""")
+        verifier(v["inf"] == "sein" and v["juste"] and v["boite"] == 2,
+                 "hors ligne : l'entraîneur de verbes charge data/verbes.csv, corrige et enregistre (sein en boîte 2)")
 
         # 3. Version 2 publiée : 1er lancement en ligne = bandeau, 2e lancement = version 2
         changer_version(copie, 2)
