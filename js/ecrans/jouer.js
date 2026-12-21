@@ -1,10 +1,10 @@
-/* Jouer : accès à chaque mode. Étape 4 : cartes et entraîneur de verbes ; les autres modes arrivent ensuite. */
+/* Jouer : accès à chaque mode. Étape 5 : cartes, entraîneur de verbes et phrases à trous ; les autres modes arrivent ensuite. */
 import { definirEntete } from "../ui/entete.js";
 import { compterVerbesDuJour } from "./verbes.js";
 import { compterCartesDuJour } from "./cartes.js";
+import { compterTrousDuJour } from "./trous.js";
 
 const A_VENIR = [
-  ["Phrases à trous", "Retrouver le mot manquant d'une phrase."],
   ["Familles de verbes", "Les verbes préfixés d'une même racine."],
   ["Mode mixte", "20 questions de tous les types, avec score."]
 ];
@@ -12,7 +12,8 @@ const A_VENIR = [
 /* Modes jouables : titre, sous-titre, lien, compteur du jour, mot pour « nouveaux ». */
 export const MODES = [
   { titre: "Cartes", detail: "Mots et verbes, dans les deux sens", lien: "#cartes", compter: compterCartesDuJour, nouveau: "nouvelles", indispo: "Cartes indisponibles" },
-  { titre: "Verbes irréguliers", detail: "Présent, prétérit, participe II", lien: "#verbes", compter: compterVerbesDuJour, nouveau: "nouveaux", indispo: "Verbes indisponibles" }
+  { titre: "Verbes irréguliers", detail: "Présent, prétérit, participe II", lien: "#verbes", compter: compterVerbesDuJour, nouveau: "nouveaux", indispo: "Verbes indisponibles" },
+  { titre: "Phrases à trous", detail: "Retrouver le mot manquant d'une phrase", lien: "#trous", compter: compterTrousDuJour, nouveau: "nouvelles", indispo: "Phrases indisponibles" }
 ];
 
 /* Texte « N à réviser · M nouveaux » d'un mode. */

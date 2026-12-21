@@ -66,6 +66,12 @@ export async function afficherReglages(ecran) {
           ${MODES.map(([v, l]) => `<input type="radio" name="mode-verbe" id="mode-verbe-${v}" value="${v}"${r.modeReponse.verbe === v ? " checked" : ""}><label for="mode-verbe-${v}">${l}</label>`).join("")}
         </div>
       </div>
+      <div class="ligne">
+        <span class="ligne-texte" id="libelle-mode-trou">Phrases à trous<small>Saisie au clavier ou 4 propositions</small></span>
+        <div class="segments" role="radiogroup" aria-labelledby="libelle-mode-trou">
+          ${MODES.map(([v, l]) => `<input type="radio" name="mode-trou" id="mode-trou-${v}" value="${v}"${r.modeReponse.trou === v ? " checked" : ""}><label for="mode-trou-${v}">${l}</label>`).join("")}
+        </div>
+      </div>
     </div>
     <p class="discret petit">Après les révisions du jour, « Révision libre » repropose autant que tu veux les fiches déjà vues, sans changer leurs boîtes. Les autres réglages (intervalles des boîtes, tolérance ae/oe/ue…) arriveront à l'étape 8. Boîtes actuelles : ${r.intervalles.join(", ")} jours.</p>
 
@@ -96,6 +102,9 @@ export async function afficherReglages(ecran) {
   });
   colonne.querySelectorAll('input[name="sens"]').forEach((el) => {
     el.addEventListener("change", () => modifierReglages({ sens: el.value }));
+  });
+  colonne.querySelectorAll('input[name="mode-trou"]').forEach((el) => {
+    el.addEventListener("change", () => modifierReglages({ modeReponse: { ...lireReglages().modeReponse, trou: el.value } }));
   });
   colonne.querySelectorAll('input[name="mode-verbe"]').forEach((el) => {
     el.addEventListener("change", () => modifierReglages({ modeReponse: { ...lireReglages().modeReponse, verbe: el.value } }));

@@ -3,6 +3,7 @@
 import { definirEntete } from "../ui/entete.js";
 import { brancherTouches } from "../ui/touches.js";
 import { afficherMessage } from "../ui/message.js";
+import { echapper, jours, retourJouer, carteVide, boutonLibre, rienAProposer, marqueStatut } from "./session-commune.js";
 import { debutSession, finSession } from "../mise-a-jour.js";
 import { lireReglages } from "../stockage/reglages.js";
 import { chargerVerbes } from "../stockage/fiches.js";
@@ -27,8 +28,6 @@ export async function compterVerbesDuJour() {
   return contenuSession({ fiches: verbes, cleDe: cleVerbe, progressions, reponsesDuJour, jour, reglages: lireReglages() });
 }
 
-const echapper = (t) => String(t ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
-const jours = (n) => (n === 1 ? "demain" : "dans " + n + " j");
 
 export async function afficherVerbes(ecran) {
   const reglages = lireReglages();
@@ -58,7 +57,7 @@ export async function afficherVerbes(ecran) {
       : contenu.echues.map((v) => ({ verbe: v, nouvelle: false })).concat(contenu.nouvelles.map((v) => ({ verbe: v, nouvelle: true })));
     if (file.length === 0) {
       definirEntete({ titre: "Verbes", gauche: retourJouer() });
-      ecran.replaceChildren(rienAProposer(contenu, libres().total, () => lancer(true)));
+      ecran.replaceChildren(rienAProposer(contenu, libres().total, () => lancer(true), TEXTES));
       return;
     }
     terminerCourant = session(file, libre);
@@ -105,7 +104,7 @@ export async function afficherVerbes(ecran) {
           ${!libre && restants > 0 ? `<p class="discret">${restants} verbe${restants > 1 ? "s" : ""} restai${restants > 1 ? "ent" : "t"} dans la session : ils reviendront à la prochaine.</p>` : ""}
           ${bilan.erreurs.length ? `<h3>À revoir</h3><ul class="liste-erreurs">${[...new Set(bilan.erreurs)].map((t) => `<li lang="de">${echapper(t)}</li>`).join("")}</ul>` : ""}
         </div>
-        ${boutonLibre(libres().total, libre)}
+        ${boutonLibre(libres().total, libre, TEXTES.unite)}
         <div class="boutons-fin">
           <a class="bouton bouton-principal" href="#accueil">Accueil</a>
           <a class="bouton" href="#jouer">Jouer</a>
@@ -305,47 +304,9 @@ export async function afficherVerbes(ecran) {
   return () => terminerCourant(); // appelé si le joueur quitte l'écran en cours de session
 }
 
-/* Bouton de révision libre (fin de session, rien à réviser). */
-function boutonLibre(total, dejaLibre) {
-  if (total === 0) return "";
-  return `<button type="button" class="bouton bouton-large${dejaLibre ? "" : " bouton-principal"}" id="revision-libre">${dejaLibre ? "Encore un tour" : "Révision libre"}<small>${total} verbe${total > 1 ? "s" : ""} déjà vu${total > 1 ? "s" : ""}, sans changer les boîtes</small></button>`;
-}
-
-/* « ? » : fiche non vérifiée ; « ! » : fiche signalée. OK et Faux se trouvent sur la fiche, dans la bibliothèque. */
-function marqueStatut(statut) {
-  if (statut === "non_verifie") return '<span class="marque-verif" title="Fiche non vérifiée : à vérifier depuis la Bibliothèque" aria-label="non vérifiée">?</span>';
-  if (statut === "signale") return '<span class="marque-signale" title="Fiche signalée" aria-label="signalée">!</span>';
-  return "";
-}
-
-function retourJouer() {
-  return { icone: "retour", libelle: "Retour à Jouer", texte: "Jouer", action: () => { location.hash = "#jouer"; } };
-}
-
-function carteVide(titre, texte) {
-  const colonne = document.createElement("div");
-  colonne.className = "colonne";
-  colonne.innerHTML = '<div class="carte vide"><p><strong></strong></p><p></p></div><div class="boutons-fin"><a class="bouton bouton-principal" href="#accueil">Accueil</a></div>';
-  colonne.querySelector("strong").textContent = titre;
-  colonne.querySelectorAll("p")[1].textContent = texte;
-  return colonne;
-}
-
-function rienAProposer(contenu, total, lancerLibre) {
-  const { quotaNouvellesAtteint, restantes } = contenu;
-  let texte;
-  if (quotaNouvellesAtteint) {
-    texte = "Tu as vu tes nouveaux verbes du jour, et aucun n'est à réviser. Les suivants arrivent demain.";
-  } else if (restantes.nouvelles === 0 && restantes.echues === 0) {
-    texte = "Aucun verbe n'est à réviser pour l'instant. Les prochains reviendront à leur date.";
-  } else {
-    texte = "Aucun verbe à proposer pour l'instant. Reviens demain.";
-  }
-  const colonne = carteVide("Rien à réviser pour l'instant", texte);
-  if (total > 0) {
-    colonne.querySelector(".boutons-fin").insertAdjacentHTML("beforebegin", boutonLibre(total, false));
-    colonne.querySelector("#revision-libre").addEventListener("click", lancerLibre);
-    colonne.querySelector(".boutons-fin .bouton-principal").classList.remove("bouton-principal");
-  }
-  return colonne;
-}
+const TEXTES = {
+  quota: "Tu as vu tes nouveaux verbes du jour, et aucun n'est à réviser. Les suivants arrivent demain.",
+  aucune: "Aucun verbe n'est à réviser pour l'instant. Les prochains reviendront à leur date.",
+  autre: "Aucun verbe à proposer pour l'instant. Reviens demain.",
+  unite: ["verbe déjà vu", "verbes déjà vus"]
+};

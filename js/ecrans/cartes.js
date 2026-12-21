@@ -3,11 +3,12 @@
    Ensuite, la révision libre repropose à volonté les cartes déjà vues, sans changer leurs boîtes. */
 import { definirEntete } from "../ui/entete.js";
 import { afficherMessage } from "../ui/message.js";
+import { echapper, jours, retourJouer, carteVide, boutonLibre, rienAProposer, marqueStatut, brancherVerification } from "./session-commune.js";
 import { debutSession, finSession } from "../mise-a-jour.js";
 import { lireReglages } from "../stockage/reglages.js";
 import { chargerMots, chargerVerbes, lireFichesPerso } from "../stockage/fiches.js";
 import { lireProgressions, lireReponsesDuJour, enregistrerReponse, enregistrerSession, nouvelleSession } from "../stockage/progression.js";
-import { lireEtats, marquerVerifiee, signalerFiche } from "../stockage/verification.js";
+import { lireEtats } from "../stockage/verification.js";
 import { jourLocal } from "../logique/dates.js";
 import { noter, delaisParNote } from "../logique/leitner.js";
 import { contenuSession, remettreDansLaFile, fichesLibres } from "../logique/sessions.js";
@@ -17,8 +18,6 @@ import {
 import { statutEffectif } from "../logique/verification.js";
 import { sens as lesSens, FORMES } from "../logique/verbes.js";
 
-const echapper = (t) => String(t ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
-const jours = (n) => (n === 1 ? "demain" : "dans " + n + " j");
 
 async function chargerCartes() {
   const perso = await lireFichesPerso();
@@ -59,7 +58,7 @@ export async function afficherCartes(ecran) {
       : contenu.echues.map((c) => ({ carte: c, nouvelle: false })).concat(contenu.nouvelles.map((c) => ({ carte: c, nouvelle: true })));
     if (file.length === 0) {
       definirEntete({ titre: "Cartes", gauche: retourJouer() });
-      ecran.replaceChildren(rienAProposer(contenu, libres().total, () => lancer(true)));
+      ecran.replaceChildren(rienAProposer(contenu, libres().total, () => lancer(true), TEXTES));
       return;
     }
     terminerCourant = session(file, libre);
@@ -119,7 +118,7 @@ export async function afficherCartes(ecran) {
           ${!libre && restantes > 0 ? `<p class="discret">${restantes} carte${restantes > 1 ? "s" : ""} restai${restantes > 1 ? "ent" : "t"} dans la session : elle${restantes > 1 ? "s" : ""} reviendr${restantes > 1 ? "ont" : "a"} à la prochaine.</p>` : ""}
           ${bilan.aRevoir.length ? `<h3>À revoir</h3><ul class="liste-erreurs">${[...new Set(bilan.aRevoir)].map((t) => `<li>${t}</li>`).join("")}</ul>` : ""}
         </div>
-        ${boutonLibre(libres().total, libre)}
+        ${boutonLibre(libres().total, libre, TEXTES.unite)}
         <div class="boutons-fin">
           <a class="bouton bouton-principal" href="#accueil">Accueil</a>
           <a class="bouton" href="#jouer">Jouer</a>
@@ -136,13 +135,6 @@ export async function afficherCartes(ecran) {
       const [element, ...reste] = file;
       file = reste;
       afficherRecto(element);
-    }
-
-    function marques(carte) {
-      const statut = statutEffectif(carte.fiche, etats.get(carte.type + ":" + carte.fiche.id));
-      if (statut === "non_verifie") return '<span class="marque-verif" title="Fiche non vérifiée" aria-label="non vérifiée">?</span>';
-      if (statut === "signale") return '<span class="marque-signale" title="Fiche signalée" aria-label="signalée">!</span>';
-      return "";
     }
 
     function afficherRecto(element) {
@@ -162,7 +154,7 @@ export async function afficherCartes(ecran) {
             ${libre ? '<span class="etiquette">libre</span>' : ""}
             ${carte.fiche.pack === "perso" ? '<span class="etiquette">perso</span>' : ""}
             <span class="sens-carte discret petit">${SENS[element.sens]}</span>
-            ${marques(carte)}
+            ${marqueStatut(statutEffectif(carte.fiche, etats.get(carte.type + ":" + carte.fiche.id)))}
           </div>
           ${versAllemand
             ? `<p class="carte-mot carte-francais">${echapper(lesSens(carte.fiche.fr).join(" ; "))}</p>
@@ -202,7 +194,9 @@ export async function afficherCartes(ecran) {
         ${autres.length ? `<p class="petit">Autres mots pour ce sens : <span lang="de">${autres.map(echapper).join(", ")}</span></p>` : ""}
         <div class="verif-carte"></div>`;
       colonne.append(verso);
-      brancherVerification(verso.querySelector(".verif-carte"), carte);
+      brancherVerification(verso.querySelector(".verif-carte"), carte.type, carte.fiche, etats, () => {
+        for (const m of ecran.querySelectorAll(".carte-recto .marque-verif")) m.remove();
+      });
 
       const p = progressions.get(carte.cle) || null;
       const d = delaisParNote(p, reglages.intervalles);
@@ -230,36 +224,6 @@ export async function afficherCartes(ecran) {
       const defaut = notation.querySelector('[data-note="bien"]');
       defaut.focus({ preventScroll: true });
       verso.scrollIntoView({ block: "start", behavior: "smooth" });
-    }
-
-    /* Fiche non vérifiée : « OK » ou « Signaler », sans quitter la session. La correction se fait dans la bibliothèque. */
-    function brancherVerification(zone, carte) {
-      const cle = carte.type + ":" + carte.fiche.id;
-      const statut = statutEffectif(carte.fiche, etats.get(cle));
-      if (statut === "ok") return;
-      if (statut === "signale") {
-        zone.innerHTML = '<p class="discret petit"><span class="marque-signale" aria-hidden="true">!</span> Fiche signalée : corrige-la depuis Bibliothèque › À vérifier.</p>';
-        return;
-      }
-      zone.innerHTML = `
-        <p class="discret petit"><span class="marque-verif" aria-hidden="true">?</span> Fiche non vérifiée. Elle est juste ?</p>
-        <div class="boutons-verif">
-          <button type="button" class="bouton bouton-petit" data-verif="ok">OK</button>
-          <button type="button" class="bouton bouton-petit" data-verif="faux">Faux</button>
-        </div>`;
-      zone.querySelector('[data-verif="ok"]').addEventListener("click", async () => {
-        try {
-          etats.set(cle, await marquerVerifiee(carte.type, carte.fiche));
-          zone.innerHTML = '<p class="discret petit">✓ Fiche vérifiée.</p>';
-          for (const m of ecran.querySelectorAll(".carte-recto .marque-verif")) m.remove();
-        } catch (e) { afficherMessage("Statut non enregistré : stockage indisponible."); }
-      });
-      zone.querySelector('[data-verif="faux"]').addEventListener("click", async () => {
-        try {
-          etats.set(cle, await signalerFiche(carte.type, carte.fiche));
-          zone.innerHTML = '<p class="discret petit"><span class="marque-signale" aria-hidden="true">!</span> Fiche signalée. Tu pourras la corriger depuis Bibliothèque › À vérifier.</p>';
-        } catch (e) { afficherMessage("Signalement non enregistré : stockage indisponible."); }
-      });
     }
 
     async function valider(element, note) {
@@ -294,40 +258,9 @@ export async function afficherCartes(ecran) {
   return () => terminerCourant(); // appelé si le joueur quitte l'écran en cours de session
 }
 
-/* Bouton de révision libre (fin de session, rien à réviser). */
-function boutonLibre(total, dejaLibre) {
-  if (total === 0) return "";
-  return `<button type="button" class="bouton bouton-large${dejaLibre ? "" : " bouton-principal"}" id="revision-libre">${dejaLibre ? "Encore un tour" : "Révision libre"}<small>${total} carte${total > 1 ? "s" : ""} déjà vue${total > 1 ? "s" : ""}, sans changer les boîtes</small></button>`;
-}
-
-function retourJouer() {
-  return { icone: "retour", libelle: "Retour à Jouer", texte: "Jouer", action: () => { location.hash = "#jouer"; } };
-}
-
-function carteVide(titre, texte) {
-  const colonne = document.createElement("div");
-  colonne.className = "colonne";
-  colonne.innerHTML = '<div class="carte vide"><p><strong></strong></p><p></p></div><div class="boutons-fin"><a class="bouton bouton-principal" href="#accueil">Accueil</a></div>';
-  colonne.querySelector("strong").textContent = titre;
-  colonne.querySelectorAll("p")[1].textContent = texte;
-  return colonne;
-}
-
-function rienAProposer(contenu, total, lancerLibre) {
-  const { quotaNouvellesAtteint, restantes } = contenu;
-  let texte;
-  if (quotaNouvellesAtteint) {
-    texte = "Tu as vu tes nouvelles cartes du jour, et aucune n'est à réviser. Les suivantes arrivent demain.";
-  } else if (restantes.nouvelles === 0 && restantes.echues === 0) {
-    texte = "Aucune carte n'est à réviser pour l'instant. Les prochaines reviendront à leur date.";
-  } else {
-    texte = "Aucune carte à proposer pour l'instant. Reviens demain.";
-  }
-  const colonne = carteVide("Rien à réviser pour l'instant", texte);
-  if (total > 0) {
-    colonne.querySelector(".boutons-fin").insertAdjacentHTML("beforebegin", boutonLibre(total, false));
-    colonne.querySelector("#revision-libre").addEventListener("click", lancerLibre);
-    colonne.querySelector(".boutons-fin .bouton-principal").classList.remove("bouton-principal");
-  }
-  return colonne;
-}
+const TEXTES = {
+  quota: "Tu as vu tes nouvelles cartes du jour, et aucune n'est à réviser. Les suivantes arrivent demain.",
+  aucune: "Aucune carte n'est à réviser pour l'instant. Les prochaines reviendront à leur date.",
+  autre: "Aucune carte à proposer pour l'instant. Reviens demain.",
+  unite: ["carte déjà vue", "cartes déjà vues"]
+};

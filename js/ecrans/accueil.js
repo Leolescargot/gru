@@ -1,4 +1,4 @@
-/* F1. Accueil : fiches à réviser aujourd'hui par mode (étape 4 : cartes et verbes), rappel de sauvegarde. */
+/* F1. Accueil : fiches à réviser aujourd'hui par mode (cartes, verbes, phrases à trous), rappel de sauvegarde. */
 import { definirEntete } from "../ui/entete.js";
 import { lireDivers } from "../stockage/db.js";
 import { jourLocal } from "../logique/dates.js";
@@ -40,7 +40,7 @@ export async function afficherAccueil(ecran) {
 
   const suite = document.createElement("p");
   suite.className = "discret petit";
-  suite.textContent = "Vos listes de mots et de verbes s'importent depuis la Bibliothèque. Les phrases à trous, le mode mixte et la série de jours arriveront aux prochaines étapes.";
+  suite.textContent = "Vos listes de mots et de verbes s'importent depuis la Bibliothèque. Le mode mixte, les familles de verbes et la série de jours arriveront aux prochaines étapes.";
   colonne.append(suite);
 
   ecran.replaceChildren(colonne);
