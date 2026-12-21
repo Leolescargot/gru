@@ -654,3 +654,50 @@ button, .bouton, .onglet {
   *, *::before, *::after { animation: none !important; transition: none !important; }
   .bouton:active { transform: none; }
 }
+
+/* ---------- Cartes (F2) et vérification des fiches (F6) ---------- */
+
+.carte-recto { min-height: 150px; display: flex; flex-direction: column; justify-content: center; gap: 6px; }
+.carte-recto .etiquettes { align-items: center; }
+.sens-carte { margin-left: 4px; }
+.carte-mot { font-size: 30px; font-weight: 700; margin: 6px 0 2px; overflow-wrap: anywhere; }
+.carte-francais { font-size: 24px; font-weight: 600; }
+.carte-recto + .bouton-large { margin-top: 16px; }
+.centre { text-align: center; }
+.carte-verso { margin-top: 12px; display: flex; flex-direction: column; gap: 8px; }
+.carte-verso .carte-mot { margin: 0; font-size: 26px; }
+.carte-verso p { margin: 0; }
+.carte-verso .exemple strong { font-style: normal; color: var(--texte); }
+.formes-verbe { color: var(--texte-2); font-size: 17px; }
+.notation-4 { grid-template-columns: repeat(4, 1fr); }
+@media (max-width: 360px) { .notation-4 { grid-template-columns: repeat(2, 1fr); } }
+.verif-carte:empty { display: none; }
+.verif-carte { border-top: 1px solid var(--bordure); padding-top: 8px; }
+.boutons-verif { display: flex; gap: 8px; margin-top: 6px; }
+.boutons-verif .bouton-petit { margin-left: 0; }
+.correction-champ { display: flex; flex-direction: column; gap: 4px; padding: 10px 14px; border-bottom: 1px solid var(--bordure); }
+.correction-champ:last-child { border-bottom: 0; }
+.correction-champ label { font-size: 15px; font-weight: 600; color: var(--texte-2); }
+.correction-champ input, .correction-champ textarea {
+  width: 100%;
+  font: inherit;
+  font-size: 17px;
+  padding: 8px 10px;
+  border-radius: 10px;
+  border: 1px solid var(--bordure);
+  background: var(--fond);
+  color: var(--texte);
+}
+.correction-champ textarea { min-height: 64px; resize: vertical; }
+.correction-champ input:focus, .correction-champ textarea:focus { outline: 3px solid var(--or); border-color: transparent; }
+.erreurs-correction { color: var(--danger); margin: 8px 0; }
+.boutons-ligne { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
+.boutons-ligne .bouton { flex: 1; }
+.remarque { font-style: italic; color: var(--texte-2); font-size: 15px; }
+.sens-unique { font-size: 18px; }
+.segments label { white-space: nowrap; }
+.ligne:has(> .segments) { flex-wrap: wrap; }
+.ligne > .segments { margin-left: auto; }
+.notation-2 { grid-template-columns: repeat(2, 1fr); }
+#revision-libre { flex-direction: column; gap: 0; margin-top: 12px; }
+#revision-libre small { font-weight: 400; font-size: 13px; opacity: .85; }
