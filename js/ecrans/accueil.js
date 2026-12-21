@@ -1,9 +1,11 @@
-/* F1. Accueil (étape 1 : écran vide, rappel de sauvegarde). Les compteurs arriveront avec les modes de jeu. */
+/* F1. Accueil : fiches à réviser aujourd'hui par mode (étape 2 : verbes), rappel de sauvegarde. */
 import { definirEntete } from "../ui/entete.js";
 import { lireDivers } from "../stockage/db.js";
 import { jourLocal } from "../logique/dates.js";
 import { doitRappelerSauvegarde } from "../logique/sauvegarde.js";
 import { exporterSauvegarde } from "../ui/sauvegarde.js";
+import { compterVerbesDuJour } from "./verbes.js";
+import { resumeDuJour } from "./jouer.js";
 
 export async function afficherAccueil(ecran) {
   definirEntete({
@@ -28,13 +30,33 @@ export async function afficherAccueil(ecran) {
     colonne.append(carte);
   }
 
-  const vide = document.createElement("div");
-  vide.className = "carte vide";
-  vide.innerHTML =
-    '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h4v18H4zM10 3h4v18h-4zM16.2 3.6l3.8-1 4 17.4-3.9 1z"/></svg>' +
-    '<p><strong lang="de">Willkommen!</strong></p>' +
-    "<p>Les révisions arriveront ici au fil des prochaines étapes : fiches à réviser aujourd'hui, série de jours et accès direct à chaque mode.</p>";
-  colonne.append(vide);
+  const titre = document.createElement("h2");
+  titre.className = "titre-accueil";
+  titre.innerHTML = '<span lang="de">Willkommen!</span>';
+  colonne.append(titre);
+
+  const verbes = document.createElement("a");
+  verbes.className = "carte mode";
+  verbes.href = "#verbes";
+  verbes.innerHTML = `
+    <span class="mode-texte">
+      <strong>Verbes irréguliers</strong>
+      <span class="mode-compteur" aria-live="polite">…</span>
+    </span>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.6 4.6 16 12l-7.4 7.4 1.4 1.4L18.8 12 10 3.2z"/></svg>`;
+  colonne.append(verbes);
+  try {
+    const contenu = await compterVerbesDuJour();
+    verbes.querySelector(".mode-compteur").textContent = resumeDuJour(contenu);
+    if (contenu.echues.length + contenu.nouvelles.length === 0) verbes.classList.add("mode-calme");
+  } catch (e) {
+    verbes.querySelector(".mode-compteur").textContent = "Verbes indisponibles";
+  }
+
+  const suite = document.createElement("p");
+  suite.className = "discret petit";
+  suite.textContent = "Les cartes de vocabulaire, les phrases à trous, le mode mixte et la série de jours arriveront aux prochaines étapes.";
+  colonne.append(suite);
 
   ecran.replaceChildren(colonne);
 }

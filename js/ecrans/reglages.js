@@ -1,4 +1,4 @@
-/* F8. Réglages (étape 1 : thème, sauvegarde, numéro de version). */
+/* F8. Réglages (étape 2 : thème, mode de réponse des verbes, sauvegarde, numéro de version). */
 import { definirEntete } from "../ui/entete.js";
 import { lireReglages, modifierReglages } from "../stockage/reglages.js";
 import { lireDivers } from "../stockage/db.js";
@@ -6,6 +6,7 @@ import { exporterSauvegarde, brancherImport } from "../ui/sauvegarde.js";
 import { VERSION } from "../version.js";
 
 const THEMES = [["auto", "Automatique"], ["clair", "Clair"], ["sombre", "Sombre"]];
+const MODES = [["clavier", "Clavier"], ["qcm", "QCM"]];
 
 function dateLisible(jour) {
   if (!jour) return "jamais";
@@ -38,6 +39,17 @@ export async function afficherReglages(ecran) {
       </div>
     </div>
 
+    <h3>Révisions</h3>
+    <div class="groupe">
+      <div class="ligne">
+        <span class="ligne-texte" id="libelle-mode-verbe">Verbes irréguliers<small>Saisie au clavier ou 4 propositions</small></span>
+        <div class="segments" role="radiogroup" aria-labelledby="libelle-mode-verbe">
+          ${MODES.map(([v, l]) => `<input type="radio" name="mode-verbe" id="mode-verbe-${v}" value="${v}"${r.modeReponse.verbe === v ? " checked" : ""}><label for="mode-verbe-${v}">${l}</label>`).join("")}
+        </div>
+      </div>
+    </div>
+    <p class="discret petit">Les autres réglages (quotas par jour, intervalles des boîtes, tolérance ae/oe/ue…) arriveront à l'étape 8. Valeurs actuelles : ${r.nouvellesParJour} nouvelles fiches et ${r.revisionsMaxParJour} révisions au plus par jour et par mode ; boîtes à ${r.intervalles.join(", ")} jours.</p>
+
     <h3>Sauvegarde</h3>
     <div class="groupe">
       <div class="ligne">
@@ -59,6 +71,9 @@ export async function afficherReglages(ecran) {
 
   colonne.querySelectorAll('input[name="theme"]').forEach((el) => {
     el.addEventListener("change", () => modifierReglages({ theme: el.value }));
+  });
+  colonne.querySelectorAll('input[name="mode-verbe"]').forEach((el) => {
+    el.addEventListener("change", () => modifierReglages({ modeReponse: { ...lireReglages().modeReponse, verbe: el.value } }));
   });
   colonne.querySelector("#exporter").addEventListener("click", async () => {
     if (await exporterSauvegarde()) afficherReglages(ecran);
