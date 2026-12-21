@@ -6,7 +6,7 @@ Usage privé, dans un cercle familial. Pas de compte, pas de publicité, pas d'a
 
 Adresse : https://leolescargot.github.io/gru/
 
-> État : étape 5 (verbes irréguliers, entraîneur de verbes, bibliothèque, import et export CSV, 800 mots du pack base, cartes dans les deux sens, vérification des fiches, phrases à trous). Les autres modes de révision arrivent aux étapes suivantes ; les sections marquées « à venir » seront complétées au fil des étapes.
+> État : étape 6 (verbes irréguliers, entraîneur de verbes, bibliothèque, import et export CSV, 800 mots du pack base, cartes dans les deux sens, vérification des fiches, phrases à trous, mode mixte et score). Les autres modes de révision arrivent aux étapes suivantes ; les sections marquées « à venir » seront complétées au fil des étapes.
 
 ## Installation sur iPhone et iPad
 
@@ -88,12 +88,13 @@ Les listes perso s'importent depuis l'app : **Bibliothèque → Importer un CSV*
 - Un champ qui contient le séparateur, un guillemet ou un retour à la ligne est entouré de guillemets doubles (`"banque ; banc"`) ; un guillemet s'écrit `""` à l'intérieur.
 - Plusieurs sens en français : séparés par « ; », 3 au plus, du plus courant au moins courant.
 
-**Mots.** Colonnes : `id;de;pos;plural;fr;example_de;cloze;alt;level;theme;source;status;note`. Obligatoires : id, de, pos, fr, level, source, status.
+**Mots.** Colonnes : `id;de;pos;plural;fr;example_de;example_fr;cloze;alt;level;theme;source;status;note`. Obligatoires : id, de, pos, fr, level, source, status.
 
 - `id` en minuscules : `lemme|n|article` pour un nom (`hund|n|der`), `lemme|catégorie` sinon (`schnell|adj`).
 - `de` : avec l'article pour un nom (`der Hund`). `pos` : n, v, adj, adv, prep, conj ou expr.
 - `level` : A2, B1, B2 ou C1. `status` : ok, non_verifie ou signale. `source` : manuel, web ou un nom libre.
 - `cloze` : le mot exactement tel qu'il apparaît dans `example_de` (sans lui, pas de phrase à trous).
+- `example_fr` (facultatif, mots et verbes) : traduction française de la phrase d'exemple, affichée sous la phrase à trous. Un fichier sans cette colonne s'importe quand même.
 
 ```
 id;de;pos;plural;fr;example_de;cloze;alt;level;theme;source;status;note
@@ -101,7 +102,7 @@ hund|n|der;der Hund;n;-e;chien;Der Hund schläft.;Hund;;A2;vie courante;manuel;o
 bank|n|die;die Bank;n;;"banque ; banc";Ich muss noch zur Bank.;Bank;;A2;vie courante;manuel;ok;Banken, Bänke
 ```
 
-**Verbes irréguliers.** Colonnes : `inf;pres3;pret3;part2;aux_info;fr;example_de;cloze;alt;level;type;root;prefix;separable;source;status;note`. Obligatoires : inf, pres3, pret3, part2, fr, level, type, source, status.
+**Verbes irréguliers.** Colonnes : `inf;pres3;pret3;part2;aux_info;fr;example_de;example_fr;cloze;alt;level;type;root;prefix;separable;source;status;note`. Obligatoires : inf, pres3, pret3, part2, fr, level, type, source, status.
 
 - `inf` : préfixe séparable marqué par « | » (`ab|fahren`) ; c'est aussi l'id du verbe.
 - `pres3`, `pret3` : 3e personne du singulier, particule comprise (`fährt ab`, `fuhr ab`).
@@ -131,9 +132,19 @@ Deux fichiers d'essai, avec des lignes volontairement invalides, sont dans `exem
 ## Phrases à trous
 
 - Seules les fiches (mots et verbes) qui ont une phrase d'exemple (`example_de`) et un mot à trouver (`cloze`, écrit exactement comme dans la phrase) sont proposées : 1 014 dans le pack base.
+- La traduction française de la phrase s'affiche dessous (colonne `example_fr`), pour savoir quel mot mettre. Une fiche perso sans traduction propose à la place un bouton « Indice » (le sens du mot).
 - Réponse au clavier (rangée ä ö ü ß) ou parmi 4 propositions (Réglages → Phrases à trous). Les fausses propositions sont les mots à trouver d'autres fiches de la même catégorie et du même niveau ; pour un nom, de même article d'abord.
 - Le bouton « Indice » affiche la traduction. Les variantes du champ `alt` sont acceptées (« Burnout » pour « Burn-out », « buk » pour « backte »).
 - Réponse fausse : la phrase revient dans la session (boîte 1) ; réponse juste : Dur, Bien ou Facile. Les phrases à trous ont leur propre progression, distincte de celle des cartes.
+
+## Mode mixte
+
+- On coche les types de questions (allemand → français, français → allemand, verbe, phrase à trous), puis on joue une série de 20 questions. Un type sans fiche disponible est grisé.
+- Les fiches viennent d'abord des révisions du jour, puis des nouvelles (dans le quota du jour), puis des fiches déjà vues. La même fiche ne revient jamais deux fois de suite.
+- Pas d'autoévaluation : une fiche à réviser ou nouvelle passe en « Bien » si la réponse est juste, en « Encore » sinon ; une fiche déjà vue et pas encore à réviser ne bouge pas si la réponse est juste. Chaque réponse compte pour le mode d'origine (cartes, verbes ou phrases à trous).
+- Score : 10 points par bonne réponse, plus un bonus à partir de 3 bonnes réponses d'affilée (+2, +4… jusqu'à +10). Le meilleur score est gardé (et repris dans la sauvegarde).
+- Réglages → Mode mixte : clavier ou 4 propositions, pour toutes les questions du mode. Réglages → Article obligatoire : en français → allemand, « der Schlüssel » et pas « Schlüssel ».
+- Toujours disponible, même quand les nouveautés du jour sont vues.
 
 ## Vérifier et corriger les fiches
 

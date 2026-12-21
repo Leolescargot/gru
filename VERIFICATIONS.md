@@ -118,4 +118,14 @@ Préparer les fichiers d'essai : ouvrir `exemples/mots-exemple.csv` dans **Numbe
 - [ ] Réglages → Phrases à trous → QCM : 4 propositions faciles à toucher, la bonne en vert après le choix.
 - [ ] En **mode avion**, les phrases à trous fonctionnent.
 
+## Étape 6 : mode mixte et score
+
+- [ ] Jouer et l'accueil affichent « Mode mixte » ; après une série, le record s'affiche.
+- [ ] Les 4 cases se cochent facilement au doigt ; tout décocher désactive « Lancer la série ».
+- [ ] Pendant la série, le numéro de question, le score et la série en cours restent lisibles au-dessus du clavier.
+- [ ] Français → allemand : le clavier propose la rangée ä ö ü ß ; allemand → français : pas de rangée.
+- [ ] « Je ne sais pas », « J'avais juste » et « Question suivante » fonctionnent ; l'écran de fin liste les erreurs.
+- [ ] Réglages → Mode mixte → QCM : 4 propositions pour chaque question (3 groupes pour un verbe).
+- [ ] En **mode avion**, une série se joue jusqu'au bout.
+
 ## Étapes suivantes (à compléter)
