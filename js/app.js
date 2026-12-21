@@ -10,6 +10,7 @@ import { afficherJouer } from "./ecrans/jouer.js";
 import { afficherVerbes } from "./ecrans/verbes.js";
 import { afficherCartes } from "./ecrans/cartes.js";
 import { afficherTrous } from "./ecrans/trous.js";
+import { afficherMixte } from "./ecrans/mixte.js";
 import { afficherBibliotheque } from "./ecrans/bibliotheque.js";
 import { purgerJournal } from "./stockage/progression.js";
 
@@ -19,6 +20,7 @@ const ECRANS = {
   verbes: { onglet: "jouer", afficher: afficherVerbes },
   cartes: { onglet: "jouer", afficher: afficherCartes },
   trous: { onglet: "jouer", afficher: afficherTrous },
+  mixte: { onglet: "jouer", afficher: afficherMixte },
   bibliotheque: { onglet: "bibliotheque", afficher: afficherBibliotheque },
   stats: { onglet: "stats", afficher: (e) => afficherAVenir(e, "stats") },
   reglages: { onglet: "accueil", afficher: afficherReglages }
