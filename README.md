@@ -6,7 +6,7 @@ Usage privé, dans un cercle familial. Pas de compte, pas de publicité, pas d'a
 
 Adresse : https://leolescargot.github.io/gru/
 
-> État : étape 3 (verbes irréguliers, entraîneur de verbes, bibliothèque, import et export CSV). Les autres modes de révision arrivent aux étapes suivantes ; les sections marquées « à venir » seront complétées au fil des étapes.
+> État : étape 4a (verbes irréguliers, entraîneur de verbes, bibliothèque, import et export CSV, 800 mots du pack base). Les autres modes de révision arrivent aux étapes suivantes ; les sections marquées « à venir » seront complétées au fil des étapes.
 
 ## Installation sur iPhone et iPad
 
@@ -134,7 +134,7 @@ Deux fichiers d'essai, avec des lignes volontairement invalides, sont dans `exem
 - `js/logique/` : règles pures, sans accès à la page, testées automatiquement.
 - `js/stockage/` : IndexedDB (progression, fiches perso, journal) et localStorage (réglages).
 - `js/ecrans/`, `js/ui/` : écrans et éléments d'interface.
-- `data/` : pack base. `verbes.csv` (260 verbes irréguliers, étape 2) ; `mots.csv` à venir (étape 4).
+- `data/` : pack base. `verbes.csv` (260 verbes irréguliers, étape 2) ; `mots.csv` (800 mots, 200 par niveau, étape 4a). Les niveaux suivent `GRILLE-NIVEAUX.md` ; les fiches vérifiées et leurs corrections sont dans `VERIFIER-SUR-LEO.md`.
 - `tests/` : tests automatiques ; `outils/` : serveur local, icônes, vérification hors ligne.
 - `exemples/` : fichiers CSV d'essai pour l'import.
 - `prive/` : fichiers personnels, jamais publiés (exclu par `.gitignore`).
