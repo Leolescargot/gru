@@ -1,11 +1,10 @@
-/* F1. Accueil : fiches à réviser aujourd'hui par mode (étape 2 : verbes), rappel de sauvegarde. */
+/* F1. Accueil : fiches à réviser aujourd'hui par mode (étape 4 : cartes et verbes), rappel de sauvegarde. */
 import { definirEntete } from "../ui/entete.js";
 import { lireDivers } from "../stockage/db.js";
 import { jourLocal } from "../logique/dates.js";
 import { doitRappelerSauvegarde } from "../logique/sauvegarde.js";
 import { exporterSauvegarde } from "../ui/sauvegarde.js";
-import { compterVerbesDuJour } from "./verbes.js";
-import { resumeDuJour } from "./jouer.js";
+import { MODES, carteMode } from "./jouer.js";
 
 export async function afficherAccueil(ecran) {
   definirEntete({
@@ -35,27 +34,13 @@ export async function afficherAccueil(ecran) {
   titre.innerHTML = '<span lang="de">Willkommen!</span>';
   colonne.append(titre);
 
-  const verbes = document.createElement("a");
-  verbes.className = "carte mode";
-  verbes.href = "#verbes";
-  verbes.innerHTML = `
-    <span class="mode-texte">
-      <strong>Verbes irréguliers</strong>
-      <span class="mode-compteur" aria-live="polite">…</span>
-    </span>
-    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.6 4.6 16 12l-7.4 7.4 1.4 1.4L18.8 12 10 3.2z"/></svg>`;
-  colonne.append(verbes);
-  try {
-    const contenu = await compterVerbesDuJour();
-    verbes.querySelector(".mode-compteur").textContent = resumeDuJour(contenu);
-    if (contenu.echues.length + contenu.nouvelles.length === 0) verbes.classList.add("mode-calme");
-  } catch (e) {
-    verbes.querySelector(".mode-compteur").textContent = "Verbes indisponibles";
-  }
+  const modes = MODES.map((m) => carteMode(m, { detail: false }));
+  colonne.append(...modes.map((m) => m.element));
+  await Promise.all(modes.map((m) => m.pret));
 
   const suite = document.createElement("p");
   suite.className = "discret petit";
-  suite.textContent = "Vos listes de mots et de verbes s'importent depuis la Bibliothèque. Les cartes de vocabulaire, les phrases à trous, le mode mixte et la série de jours arriveront aux prochaines étapes.";
+  suite.textContent = "Vos listes de mots et de verbes s'importent depuis la Bibliothèque. Les phrases à trous, le mode mixte et la série de jours arriveront aux prochaines étapes.";
   colonne.append(suite);
 
   ecran.replaceChildren(colonne);

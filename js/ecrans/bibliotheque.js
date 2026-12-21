@@ -1,5 +1,6 @@
 /* Bibliothèque : toutes les fiches (base et perso), recherche, filtres de consultation,
-   fiche détaillée, import CSV avec rapport (M1 à M4) et export de mes listes (M5).
+   fiche détaillée, import CSV avec rapport (M1 à M4), export de mes listes (M5),
+   vérification des fiches (F6) : OK, Faux (signalement ou correction), écran « À vérifier », export des signalées.
    iPhone : la liste, puis la fiche en plein écran. iPad (768 px et plus) : liste à gauche, fiche à droite. */
 import { definirEntete } from "../ui/entete.js";
 import { demander, informer } from "../ui/dialogue.js";
@@ -12,6 +13,9 @@ import {
   CATEGORIES, LIBELLES_STATUT, LIBELLES_MODE, MODES_DU_TYPE
 } from "../logique/bibliotheque.js";
 import { analyserImport, exporterListes } from "../logique/import.js";
+import { aVerifier, exporterSignalees, corrigerFiche, CHAMPS_CORRIGEABLES } from "../logique/verification.js";
+import { marquerVerifiee, signalerFiche, enregistrerCorrection } from "../stockage/verification.js";
+import { brancherTouches } from "../ui/touches.js";
 import { idVerbe, infinitifAffiche, marqueAuxiliaire, sens, lireVariantes } from "../logique/verbes.js";
 import { NIVEAUX } from "../logique/verbes.js";
 import { LIBELLES_FORMES } from "../logique/entraineur.js";
@@ -21,11 +25,13 @@ const TAILLE_MAX = 5e6;       // 5 Mo : au-delà, ce n'est pas une liste de fich
 const grandEcran = window.matchMedia("(min-width: 768px)");
 
 /* L'état survit au changement d'onglet (recherche et filtres conservés pendant l'utilisation). */
-const etat = { filtres: { ...FILTRES_VIDES }, selection: null, limite: PAS, filtresOuverts: false, rapport: null };
+const etat = { filtres: { ...FILTRES_VIDES }, selection: null, limite: PAS, filtresOuverts: false, rapport: null, aVerifier: false, edition: null };
 let entrees = [];
 let fichesPerso = [];
 let ecranCourant = null;
+let retirerTouches = () => {}; // rangée ä ö ü ß du formulaire de correction
 
+const pluriel = (n, mot) => n + " " + mot + (n > 1 ? "s" : "");
 const echapper = (t) => String(t ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 
 function dateLisible(jour) {
@@ -54,6 +60,8 @@ export async function afficherBibliotheque(ecran) {
   ecranCourant = ecran;
   etat.selection = null;
   etat.rapport = null;
+  etat.edition = null;
+  etat.aVerifier = false;
   try {
     await charger();
   } catch (e) {
@@ -68,7 +76,7 @@ export async function afficherBibliotheque(ecran) {
   dessiner();
   const surChangement = () => { if (ecranCourant === ecran && document.body.contains(ecran.firstChild)) entete(); };
   grandEcran.addEventListener("change", surChangement);
-  return () => grandEcran.removeEventListener("change", surChangement);
+  return () => { grandEcran.removeEventListener("change", surChangement); retirerTouches(); };
 }
 
 function entete() {
@@ -80,7 +88,12 @@ function entete() {
   } else if (etat.selection && !grandEcran.matches) {
     definirEntete({
       titre: "Fiche",
-      gauche: { icone: "retour", libelle: "Retour à la liste", texte: "Bibliothèque", action: () => choisir(null) }
+      gauche: { icone: "retour", libelle: "Retour à la liste", texte: etat.aVerifier ? "À vérifier" : "Bibliothèque", action: () => choisir(null) }
+    });
+  } else if (etat.aVerifier) {
+    definirEntete({
+      titre: "À vérifier",
+      gauche: { icone: "retour", libelle: "Retour à la bibliothèque", texte: "Bibliothèque", action: () => ouvrirAVerifier(false) }
     });
   } else {
     definirEntete({ titre: "Bibliothèque" });
@@ -89,9 +102,68 @@ function entete() {
 
 /* ---------- Écran principal : liste et fiche ---------- */
 
+function aVerifierResume() {
+  const signalees = entrees.filter((e) => e.statut === "signale").length;
+  const nonVerifiees = entrees.filter((e) => e.statut === "non_verifie").length;
+  if (signalees + nonVerifiees === 0) return "Toutes les fiches sont vérifiées";
+  return [signalees ? pluriel(signalees, "signalée") : "", nonVerifiees ? pluriel(nonVerifiees, "non vérifiée") : ""].filter(Boolean).join(" · ");
+}
+
+function ouvrirAVerifier(ouvrir) {
+  etat.aVerifier = ouvrir;
+  etat.selection = null;
+  etat.edition = null;
+  etat.limite = PAS;
+  dessiner();
+  window.scrollTo(0, 0);
+}
+
+/* Écran « À vérifier » : signalées puis non vérifiées, par niveau puis par nombre de révisions décroissant. */
+function dessinerAVerifier() {
+  const signalees = entrees.filter((e) => e.statut === "signale").length;
+  const conteneur = document.createElement("div");
+  conteneur.className = "biblio deux-colonnes" + (etat.selection ? " vue-detail" : "");
+  conteneur.innerHTML = `
+    <section class="biblio-liste" aria-label="Fiches à vérifier">
+      <div class="carte mes-listes">
+        <div class="ligne-texte">
+          <strong>${aVerifierResume()}</strong>
+          <small>Signalées d'abord, puis par niveau et par nombre de révisions. Ouvre une fiche pour la marquer OK ou Faux.</small>
+        </div>
+        <div class="boutons-listes">
+          <button type="button" class="bouton bouton-principal" id="exporter-signalees"${signalees ? "" : " disabled"}>Exporter les fiches signalées (CSV)</button>
+        </div>
+      </div>
+      <p class="compte discret petit" id="compte" aria-live="polite"></p>
+      <ul class="liste-fiches" id="liste-fiches"></ul>
+      <button type="button" class="bouton bouton-large" id="plus" hidden>Afficher plus</button>
+    </section>
+    <section class="biblio-detail" id="detail" aria-label="Fiche détaillée"></section>`;
+  ecranCourant.replaceChildren(conteneur);
+  conteneur.querySelector("#exporter-signalees").addEventListener("click", exporterLesSignalees);
+  conteneur.querySelector("#plus").addEventListener("click", () => { etat.limite += PAS; dessinerListe(); });
+  conteneur.querySelector("#liste-fiches").addEventListener("click", (e) => {
+    const b = e.target.closest("[data-cle]");
+    if (b) choisir(b.dataset.cle);
+  });
+  dessinerListe();
+  dessinerDetail();
+}
+
+async function exporterLesSignalees() {
+  const fichiers = exporterSignalees(entrees);
+  if (fichiers.length === 0) {
+    await informer("Rien à exporter", "Aucune fiche n'est signalée.");
+    return;
+  }
+  const ok = await partagerFichiers(fichiers.map((f) => ({ nom: f.nom, texte: f.texte, type: "text/csv" })), "Fiches signalées Gru");
+  if (ok) afficherMessage(fichiers.map((f) => f.nombre + " " + (f.type === "mot" ? "mot(s)" : "verbe(s)")).join(" et ") + " exporté(s).");
+}
+
 function dessiner() {
   entete();
   if (etat.rapport) return dessinerRapport();
+  if (etat.aVerifier) return dessinerAVerifier();
   const nbPerso = fichesPerso.length;
   const presentes = valeursPresentes(entrees);
   const option = (valeur, libelle, choisie) => `<option value="${echapper(valeur)}"${choisie === valeur ? " selected" : ""}>${echapper(libelle)}</option>`;
@@ -109,6 +181,16 @@ function dessiner() {
         <div class="boutons-listes">
           <label for="choix-fichier" class="bouton bouton-principal" id="importer-csv" role="button" tabindex="0">Importer un CSV</label>
           <button type="button" class="bouton" id="exporter-listes"${nbPerso === 0 ? " disabled" : ""}>Exporter mes listes</button>
+        </div>
+      </div>
+
+      <div class="carte mes-listes">
+        <div class="ligne-texte">
+          <strong>À vérifier</strong>
+          <small>${aVerifierResume()}</small>
+        </div>
+        <div class="boutons-listes">
+          <button type="button" class="bouton" id="ouvrir-a-verifier">Voir les fiches à vérifier</button>
         </div>
       </div>
 
@@ -199,6 +281,7 @@ function brancherListe(conteneur) {
     if (b) choisir(b.dataset.cle);
   });
   conteneur.querySelector("#exporter-listes").addEventListener("click", exporterMesListes);
+  conteneur.querySelector("#ouvrir-a-verifier").addEventListener("click", () => ouvrirAVerifier(true));
   conteneur.querySelector("#importer-csv").addEventListener("keydown", (e) => {
     if (e.key === "Enter" || e.key === " ") { e.preventDefault(); document.getElementById("choix-fichier").click(); }
   });
@@ -228,13 +311,16 @@ function marquesStatut(entree) {
 function dessinerListe() {
   const liste = document.getElementById("liste-fiches");
   if (!liste) return;
-  const resultats = filtrer(entrees, etat.filtres);
+  const resultats = etat.aVerifier ? aVerifier(entrees) : filtrer(entrees, etat.filtres);
   const visibles = resultats.slice(0, etat.limite);
-  const nb = filtresActifs(etat.filtres);
-  document.getElementById("nb-filtres").textContent = nb ? String(nb) : "";
-  document.getElementById("nb-filtres").setAttribute("aria-label", nb ? nb + " filtre(s) actif(s)" : "");
+  const pastille = document.getElementById("nb-filtres");
+  if (pastille) {
+    const nb = filtresActifs(etat.filtres);
+    pastille.textContent = nb ? String(nb) : "";
+    pastille.setAttribute("aria-label", nb ? nb + " filtre(s) actif(s)" : "");
+  }
 
-  const total = entrees.length;
+  const total = etat.aVerifier ? resultats.length : entrees.length;
   document.getElementById("compte").textContent = resultats.length === total
     ? total + " fiche" + (total > 1 ? "s" : "")
     : resultats.length + " fiche" + (resultats.length > 1 ? "s" : "") + " sur " + total;
@@ -254,7 +340,7 @@ function dessinerListe() {
     </button></li>`;
   }).join("");
   if (resultats.length === 0) {
-    liste.innerHTML = `<li class="carte vide"><p>${total === 0 ? "Aucune fiche." : "Aucune fiche ne correspond à la recherche ou aux filtres."}</p></li>`;
+    liste.innerHTML = `<li class="carte vide"><p>${etat.aVerifier ? "Aucune fiche à vérifier." : total === 0 ? "Aucune fiche." : "Aucune fiche ne correspond à la recherche ou aux filtres."}</p></li>`;
   }
   const plus = document.getElementById("plus");
   plus.hidden = resultats.length <= visibles.length;
@@ -263,6 +349,8 @@ function dessinerListe() {
 
 function choisir(cle) {
   etat.selection = cle;
+  etat.edition = null;
+  retirerTouches();
   const conteneur = ecranCourant.querySelector(".biblio");
   if (!conteneur) return;
   conteneur.classList.toggle("vue-detail", Boolean(cle));
@@ -357,6 +445,8 @@ function dessinerDetail() {
       <ol class="sens">${sens(f.fr).map((s) => `<li>${echapper(s)}</li>`).join("")}</ol>
       ${f.example_de ? "<h3>Exemple</h3>" + exempleHtml(f) : ""}
       ${f.note ? `<h3>Note</h3><p>${echapper(f.note)}</p>` : ""}
+      <h3>Vérification</h3>
+      <div id="verification"></div>
       <h3>Progression</h3>
       <div class="groupe">${detailProgression(e)}</div>
       ${e.javaisJuste ? `<p class="petit discret">« J'avais juste » : ${e.javaisJuste} fois. Les sens de cette fiche sont peut-être incomplets.</p>` : ""}
@@ -366,6 +456,120 @@ function dessinerDetail() {
     </article>`;
   const supprimer = zone.querySelector("#supprimer-fiche");
   if (supprimer) supprimer.addEventListener("click", () => retirer(e));
+  dessinerVerification(zone.querySelector("#verification"), e);
+}
+
+/* ---------- Vérification d'une fiche (F6) ---------- */
+
+const LIBELLES_CHAMPS = {
+  de: "Mot allemand (avec l'article pour un nom)", plural: "Pluriel (ex. -e, ¨e, -n, -)", fr: "Sens français (séparés par « ; »)",
+  example_de: "Phrase d'exemple", cloze: "Mot à trouver dans la phrase (cloze)", alt: "Autres graphies ou variantes acceptées",
+  note: "Note", pres3: "Présent (3e pers.)", pret3: "Prétérit (3e pers.)", part2: "Participe II (* si sein)", aux_info: "haben ou sein selon le sens"
+};
+
+function dessinerVerification(zone, e) {
+  if (!zone) return;
+  if (etat.edition === e.cle) return dessinerCorrection(zone, e);
+  const textes = {
+    ok: "Fiche vérifiée.",
+    non_verifie: "Cette fiche n'a pas encore été vérifiée. Si tout est juste, touche OK ; sinon, Faux.",
+    signale: "Fiche signalée comme fausse."
+  };
+  zone.innerHTML = `
+    <p class="petit">${echapper(textes[e.statut] || "")}</p>
+    ${e.statut === "signale" && e.remarque ? `<p class="remarque">« ${echapper(e.remarque)} »</p>` : ""}
+    <div class="boutons-ligne">
+      ${e.statut !== "ok" ? '<button type="button" class="bouton bouton-principal" id="verif-ok">OK</button>' : ""}
+      <button type="button" class="bouton" id="verif-faux">${e.statut === "ok" ? "Signaler une erreur" : e.statut === "signale" ? "Corriger" : "Faux"}</button>
+    </div>`;
+  const ok = zone.querySelector("#verif-ok");
+  if (ok) ok.addEventListener("click", async () => {
+    try {
+      await marquerVerifiee(e.type, e.fiche);
+    } catch (err) {
+      await informer("Statut non enregistré", String(err && err.message || err));
+      return;
+    }
+    afficherMessage("« " + e.allemand + " » : fiche vérifiée.");
+    await rafraichir(e.cle);
+  });
+  zone.querySelector("#verif-faux").addEventListener("click", () => {
+    etat.edition = e.cle;
+    dessinerCorrection(zone, e);
+  });
+}
+
+/* « Faux » : une remarque facultative et les champs de la fiche, modifiables.
+   Sans modification, la fiche est signalée ; avec, la correction devient une fiche de mes listes (même id). */
+function dessinerCorrection(zone, e) {
+  const champs = CHAMPS_CORRIGEABLES[e.type].filter((c) => !(e.type === "mot" && c === "plural" && e.fiche.pos !== "n"));
+  const allemand = (c) => !["fr", "note"].includes(c);
+  zone.innerHTML = `
+    <form class="correction" novalidate>
+      <p class="petit">Corrige les champs faux, ou décris simplement l'erreur. Sans correction, la fiche est signalée et apparaît dans « À vérifier ».</p>
+      <div class="groupe">
+        <div class="correction-champ">
+          <label for="remarque">Remarque (facultative)</label>
+          <textarea id="remarque" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false">${echapper(e.remarque || "")}</textarea>
+        </div>
+      </div>
+      <h3>Correction (facultative)</h3>
+      <div class="groupe">
+        ${champs.map((c) => `<div class="correction-champ">
+          <label for="champ-${c}">${echapper(LIBELLES_CHAMPS[c] || c)}</label>
+          ${c === "example_de" || c === "fr" || c === "note"
+            ? `<textarea id="champ-${c}" data-champ="${c}"${allemand(c) ? ' lang="de"' : ""} autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false">${echapper(e.fiche[c] || "")}</textarea>`
+            : `<input id="champ-${c}" data-champ="${c}" type="text"${allemand(c) ? ' lang="de"' : ""} autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" value="${echapper(e.fiche[c] || "")}">`}
+        </div>`).join("")}
+      </div>
+      <div class="erreurs-correction" id="erreurs-correction" role="alert"></div>
+      <div class="boutons-ligne">
+        <button type="submit" class="bouton bouton-principal">Enregistrer</button>
+        <button type="button" class="bouton" id="annuler-correction">Annuler</button>
+      </div>
+    </form>`;
+  const form = zone.querySelector("form");
+  retirerTouches();
+  retirerTouches = brancherTouches([...form.querySelectorAll('[lang="de"]')]);
+  const fermer = () => { retirerTouches(); etat.edition = null; dessinerVerification(zone, e); };
+  form.querySelector("#annuler-correction").addEventListener("click", fermer);
+  form.addEventListener("submit", async (ev) => {
+    ev.preventDefault();
+    const modifs = {};
+    for (const el of form.querySelectorAll("[data-champ]")) modifs[el.dataset.champ] = el.value;
+    const remarque = form.querySelector("#remarque").value;
+    const r = corrigerFiche({ type: e.type, fiche: e.fiche, modifs });
+    try {
+      if (!r.modifiee) {
+        await signalerFiche(e.type, e.fiche, remarque);
+        retirerTouches();
+        etat.edition = null;
+        afficherMessage("« " + e.allemand + " » : fiche signalée.");
+      } else {
+        if (r.erreurs.length) {
+          form.querySelector("#erreurs-correction").innerHTML = "<p>Correction impossible :</p><ul>" + r.erreurs.map((x) => `<li>${echapper(x)}</li>`).join("") + "</ul>";
+          return;
+        }
+        await enregistrerCorrection(r.fiche);
+        retirerTouches();
+        etat.edition = null;
+        afficherMessage("« " + e.allemand + " » : correction enregistrée" + (e.pack === "base" ? " dans mes listes." : "."));
+      }
+    } catch (err) {
+      await informer("Enregistrement impossible", String(err && err.message || err));
+      return;
+    }
+    await rafraichir(e.cle);
+  });
+  const premier = form.querySelector("#remarque");
+  if (premier && grandEcran.matches) premier.focus({ preventScroll: true });
+}
+
+/* Recharge les fiches et garde la fiche ouverte (en « À vérifier », une fiche vérifiée reste affichée). */
+async function rafraichir(cle) {
+  await charger();
+  etat.selection = cle;
+  dessiner();
 }
 
 async function retirer(entree) {

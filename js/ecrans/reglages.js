@@ -1,12 +1,19 @@
-/* F8. Réglages (étape 2 : thème, mode de réponse des verbes, sauvegarde, numéro de version). */
+/* F8. Réglages (thème, sens des cartes, mode de réponse des verbes, sauvegarde, numéro de version). */
 import { definirEntete } from "../ui/entete.js";
 import { lireReglages, modifierReglages } from "../stockage/reglages.js";
 import { lireDivers } from "../stockage/db.js";
 import { exporterSauvegarde, brancherImport } from "../ui/sauvegarde.js";
 import { VERSION } from "../version.js";
+import { CHOIX_NOUVELLES } from "../logique/reglages.js";
 
 const THEMES = [["auto", "Automatique"], ["clair", "Clair"], ["sombre", "Sombre"]];
 const MODES = [["clavier", "Clavier"], ["qcm", "QCM"]];
+const SENS = [["aleatoire", "Aléatoire"], ["de-fr", "DE → FR"], ["fr-de", "FR → DE"]];
+
+/* 5, 10, 15 ou 20 ; une autre valeur venue d'une sauvegarde (par exemple 12) est ajoutée à sa place. */
+function choixNouvelles(actuelle) {
+  return [...new Set([...CHOIX_NOUVELLES, actuelle])].sort((a, b) => a - b);
+}
 
 function dateLisible(jour) {
   if (!jour) return "jamais";
@@ -42,13 +49,25 @@ export async function afficherReglages(ecran) {
     <h3>Révisions</h3>
     <div class="groupe">
       <div class="ligne">
+        <span class="ligne-texte" id="libelle-sens">Sens des cartes<small>Aléatoire : tiré au sort pour chaque carte</small></span>
+        <div class="segments" role="radiogroup" aria-labelledby="libelle-sens">
+          ${SENS.map(([v, l]) => `<input type="radio" name="sens" id="sens-${v}" value="${v}"${r.sens === v ? " checked" : ""}><label for="sens-${v}">${l}</label>`).join("")}
+        </div>
+      </div>
+      <div class="ligne">
+        <span class="ligne-texte" id="libelle-nouvelles">Nouvelles fiches par jour<small>Par mode (cartes, verbes). Les révisions sont sans limite.</small></span>
+        <div class="segments" role="radiogroup" aria-labelledby="libelle-nouvelles">
+          ${choixNouvelles(r.nouvellesParJour).map((n) => `<input type="radio" name="nouvelles" id="nouvelles-${n}" value="${n}"${r.nouvellesParJour === n ? " checked" : ""}><label for="nouvelles-${n}">${n}</label>`).join("")}
+        </div>
+      </div>
+      <div class="ligne">
         <span class="ligne-texte" id="libelle-mode-verbe">Verbes irréguliers<small>Saisie au clavier ou 4 propositions</small></span>
         <div class="segments" role="radiogroup" aria-labelledby="libelle-mode-verbe">
           ${MODES.map(([v, l]) => `<input type="radio" name="mode-verbe" id="mode-verbe-${v}" value="${v}"${r.modeReponse.verbe === v ? " checked" : ""}><label for="mode-verbe-${v}">${l}</label>`).join("")}
         </div>
       </div>
     </div>
-    <p class="discret petit">Les autres réglages (quotas par jour, intervalles des boîtes, tolérance ae/oe/ue…) arriveront à l'étape 8. Valeurs actuelles : ${r.nouvellesParJour} nouvelles fiches et ${r.revisionsMaxParJour} révisions au plus par jour et par mode ; boîtes à ${r.intervalles.join(", ")} jours.</p>
+    <p class="discret petit">Après les révisions du jour, « Révision libre » repropose autant que tu veux les fiches déjà vues, sans changer leurs boîtes. Les autres réglages (intervalles des boîtes, tolérance ae/oe/ue…) arriveront à l'étape 8. Boîtes actuelles : ${r.intervalles.join(", ")} jours.</p>
 
     <h3>Sauvegarde</h3>
     <div class="groupe">
@@ -71,6 +90,12 @@ export async function afficherReglages(ecran) {
 
   colonne.querySelectorAll('input[name="theme"]').forEach((el) => {
     el.addEventListener("change", () => modifierReglages({ theme: el.value }));
+  });
+  colonne.querySelectorAll('input[name="nouvelles"]').forEach((el) => {
+    el.addEventListener("change", () => modifierReglages({ nouvellesParJour: Number(el.value) }));
+  });
+  colonne.querySelectorAll('input[name="sens"]').forEach((el) => {
+    el.addEventListener("change", () => modifierReglages({ sens: el.value }));
   });
   colonne.querySelectorAll('input[name="mode-verbe"]').forEach((el) => {
     el.addEventListener("change", () => modifierReglages({ modeReponse: { ...lireReglages().modeReponse, verbe: el.value } }));
