@@ -1,0 +1,373 @@
+/* Gru : feuille de style. Polices système, thèmes clair et sombre, iPhone d'abord, iPad ensuite. */
+
+:root {
+  --fond: #f5f4f1;
+  --surface: #ffffff;
+  --surface-2: #ecebe7;
+  --texte: #1a1a1d;
+  --texte-2: #55555c;
+  --bordure: #d9d7d0;
+  --accent: #b3261e;          /* rouge de l'icône : liens, éléments actifs */
+  --bouton-fond: #b3261e;
+  --bouton-texte: #ffffff;
+  --or: #d99a0b;              /* décoratif seulement */
+  --or-texte: #7a4f00;        /* or lisible sur fond clair */
+  --entete-fond: #111113;
+  --entete-texte: #ffffff;
+  --danger: #a51d16;
+  --succes: #1d6b38;
+  --ombre: 0 1px 2px rgba(0, 0, 0, .06), 0 4px 14px rgba(0, 0, 0, .06);
+  --rayon: 14px;
+  --largeur-jeu: 560px;
+  --largeur-max: 1100px;
+  --haut-onglets: 56px;
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="clair"]) {
+    --fond: #121214;
+    --surface: #1e1e22;
+    --surface-2: #2a2a2f;
+    --texte: #f2f1ee;
+    --texte-2: #b4b3ad;
+    --bordure: #3a3a41;
+    --accent: #ff8a7f;
+    --bouton-fond: #c62828;
+    --bouton-texte: #ffffff;
+    --or-texte: #f6c643;
+    --entete-fond: #000000;
+    --danger: #ff8a7f;
+    --succes: #7ad49a;
+    --ombre: none;
+    color-scheme: dark;
+  }
+}
+
+:root[data-theme="sombre"] {
+  --fond: #121214;
+  --surface: #1e1e22;
+  --surface-2: #2a2a2f;
+  --texte: #f2f1ee;
+  --texte-2: #b4b3ad;
+  --bordure: #3a3a41;
+  --accent: #ff8a7f;
+  --bouton-fond: #c62828;
+  --bouton-texte: #ffffff;
+  --or-texte: #f6c643;
+  --entete-fond: #000000;
+  --danger: #ff8a7f;
+  --succes: #7ad49a;
+  --ombre: none;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: -apple-system, system-ui, sans-serif;
+  font-size: 17px;
+  line-height: 1.45;
+  background: var(--fond);
+  color: var(--texte);
+  -webkit-tap-highlight-color: transparent;
+  padding-left: env(safe-area-inset-left);
+  padding-right: env(safe-area-inset-right);
+}
+
+a { color: var(--accent); }
+
+button, a, input, select, label, summary { touch-action: manipulation; }
+
+button, .bouton, .onglet {
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+:focus-visible { outline: 3px solid var(--or); outline-offset: 2px; }
+
+/* ---------- En-tête ---------- */
+
+.entete {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: var(--entete-fond);
+  color: var(--entete-texte);
+  padding-top: env(safe-area-inset-top);
+  margin-left: calc(-1 * env(safe-area-inset-left));
+  margin-right: calc(-1 * env(safe-area-inset-right));
+}
+
+.entete-barre {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  min-height: 52px;
+  padding: 0 calc(8px + env(safe-area-inset-right)) 0 calc(8px + env(safe-area-inset-left));
+  max-width: var(--largeur-max);
+  margin: 0 auto;
+}
+
+.entete-titre {
+  margin: 0;
+  font-size: 19px;
+  font-weight: 700;
+  letter-spacing: .2px;
+  text-align: center;
+}
+
+.entete-droite { display: flex; justify-content: flex-end; }
+.entete-gauche { display: flex; justify-content: flex-start; }
+
+.bouton-entete {
+  min-width: 44px;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  padding: 0 8px;
+  border: 0;
+  border-radius: 10px;
+  background: transparent;
+  color: var(--entete-texte);
+  font: inherit;
+  cursor: pointer;
+}
+.bouton-entete svg { width: 24px; height: 24px; fill: currentColor; }
+.bouton-entete:active { background: rgba(255, 255, 255, .12); }
+
+.lisere { display: flex; height: 4px; }
+.lisere span { flex: 1; }
+.lisere span:nth-child(1) { background: #2b2b2f; }
+.lisere span:nth-child(2) { background: #c8352b; }
+.lisere span:nth-child(3) { background: #e9b021; }
+
+/* ---------- Écran ---------- */
+
+.ecran {
+  display: block;
+  max-width: var(--largeur-max);
+  margin: 0 auto;
+  padding: 20px 16px calc(var(--haut-onglets) + env(safe-area-inset-bottom) + 96px);
+  outline: none;
+}
+
+.colonne { max-width: var(--largeur-jeu); margin: 0 auto; }
+
+.ecran h2 { font-size: 22px; margin: 0 0 12px; }
+.ecran h3 { font-size: 15px; text-transform: uppercase; letter-spacing: .6px; color: var(--texte-2); margin: 28px 0 8px; font-weight: 600; }
+
+.carte {
+  background: var(--surface);
+  border: 1px solid var(--bordure);
+  border-radius: var(--rayon);
+  box-shadow: var(--ombre);
+  padding: 16px;
+}
+.carte + .carte { margin-top: 12px; }
+
+.discret { color: var(--texte-2); }
+.petit { font-size: 15px; }
+
+.vide {
+  text-align: center;
+  padding: 40px 16px;
+  color: var(--texte-2);
+}
+.vide svg { width: 48px; height: 48px; fill: var(--or); margin-bottom: 8px; }
+
+.rappel {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  border-left: 5px solid var(--or);
+}
+
+/* ---------- Boutons ---------- */
+
+.bouton {
+  min-height: 44px;
+  padding: 10px 18px;
+  border-radius: 12px;
+  border: 1px solid var(--bordure);
+  background: var(--surface);
+  color: var(--texte);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  text-decoration: none;
+}
+.bouton:active { transform: scale(.98); }
+.bouton-principal { background: var(--bouton-fond); border-color: var(--bouton-fond); color: var(--bouton-texte); }
+.bouton-danger { background: var(--surface); border-color: var(--danger); color: var(--danger); }
+.bouton-large { width: 100%; }
+.bouton[disabled] { opacity: .45; cursor: default; }
+
+/* Sélecteur de fichier invisible mais présent (un champ display:none n'ouvre pas le choix de fichier sur Safari).
+   Le bouton visible est une étiquette <label for="choix-fichier">. */
+.champ-fichier {
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* ---------- Listes de réglages ---------- */
+
+.groupe {
+  background: var(--surface);
+  border: 1px solid var(--bordure);
+  border-radius: var(--rayon);
+  overflow: hidden;
+}
+
+.ligne {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 52px;
+  padding: 10px 16px;
+}
+.ligne + .ligne { border-top: 1px solid var(--bordure); }
+.ligne-texte { display: flex; flex-direction: column; }
+.ligne-texte small { color: var(--texte-2); font-size: 14px; }
+.ligne .bouton { flex-shrink: 0; }
+
+/* Choix segmenté (radio) */
+.segments {
+  display: inline-flex;
+  background: var(--surface-2);
+  border-radius: 11px;
+  padding: 3px;
+  gap: 2px;
+}
+.segments input { position: absolute; opacity: 0; pointer-events: none; }
+.segments label {
+  min-height: 40px;
+  min-width: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 12px;
+  border-radius: 9px;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--texte-2);
+  cursor: pointer;
+  -webkit-user-select: none;
+  user-select: none;
+}
+.segments input:checked + label { background: var(--surface); color: var(--texte); box-shadow: 0 1px 3px rgba(0, 0, 0, .15); }
+.segments input:focus-visible + label { outline: 3px solid var(--or); }
+
+/* ---------- Onglets (barre du bas) ---------- */
+
+.onglets {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 10;
+  display: flex;
+  justify-content: center;
+  background: var(--surface);
+  border-top: 1px solid var(--bordure);
+  padding: 0 env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+}
+
+.onglet {
+  flex: 1;
+  max-width: 180px;
+  min-height: var(--haut-onglets);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  color: var(--texte-2);
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 600;
+}
+.onglet svg { width: 26px; height: 26px; fill: currentColor; }
+.onglet[aria-current="page"] { color: var(--accent); }
+
+/* ---------- Bandeau de mise à jour et messages ---------- */
+
+.bandeau, .message {
+  position: fixed;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: calc(var(--haut-onglets) + env(safe-area-inset-bottom) + 12px);
+  z-index: 20;
+  width: min(520px, calc(100% - 24px));
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 10px 10px 16px;
+  border-radius: 14px;
+  background: var(--entete-fond);
+  color: #fff;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, .3);
+  border: 1px solid #3a3a41;
+  border-left: 5px solid var(--or);
+}
+.bandeau[hidden], .message[hidden] { display: none; }
+.message { padding: 14px 16px; }
+.bandeau ~ .message:not([hidden]) { bottom: calc(var(--haut-onglets) + env(safe-area-inset-bottom) + 84px); }
+
+/* ---------- Dialogue de confirmation (dans l'app) ---------- */
+
+.dialogue {
+  width: min(440px, calc(100% - 32px));
+  border: 0;
+  border-radius: 18px;
+  padding: 22px 20px 16px;
+  background: var(--surface);
+  color: var(--texte);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, .35);
+}
+.dialogue::backdrop { background: rgba(0, 0, 0, .45); }
+.dialogue h2 { margin: 0 0 8px; font-size: 20px; }
+.dialogue-texte { color: var(--texte-2); }
+.dialogue-texte p { margin: 0 0 10px; }
+.dialogue-texte ul { margin: 0 0 10px; padding-left: 20px; }
+.dialogue-boutons { display: flex; flex-direction: column; gap: 8px; margin-top: 16px; }
+
+/* ---------- iPad et grands écrans ---------- */
+
+@media (min-width: 768px) {
+  .ecran { padding-left: 24px; padding-right: 24px; }
+  .dialogue-boutons { flex-direction: row-reverse; flex-wrap: wrap; }
+  .dialogue-boutons .bouton { flex: 1; }
+  .deux-colonnes { display: grid; grid-template-columns: minmax(280px, 380px) 1fr; gap: 20px; align-items: start; }
+}
+
+/* ---------- Animations discrètes ---------- */
+
+.bandeau:not([hidden]), .message:not([hidden]) { animation: apparition .18s ease-out; }
+@keyframes apparition { from { opacity: 0; transform: translate(-50%, 8px); } to { opacity: 1; transform: translate(-50%, 0); } }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .bouton:active { transform: none; }
+}
