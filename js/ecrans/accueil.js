@@ -55,7 +55,7 @@ export async function afficherAccueil(ecran) {
 
   const suite = document.createElement("p");
   suite.className = "discret petit";
-  suite.textContent = "Les cartes de vocabulaire, les phrases à trous, le mode mixte et la série de jours arriveront aux prochaines étapes.";
+  suite.textContent = "Vos listes de mots et de verbes s'importent depuis la Bibliothèque. Les cartes de vocabulaire, les phrases à trous, le mode mixte et la série de jours arriveront aux prochaines étapes.";
   colonne.append(suite);
 
   ecran.replaceChildren(colonne);
