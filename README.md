@@ -6,7 +6,7 @@ Usage privé, dans un cercle familial. Pas de compte, pas de publicité, pas d'a
 
 Adresse : https://leolescargot.github.io/gru/
 
-> État : étape 6 (verbes irréguliers, entraîneur de verbes, bibliothèque, import et export CSV, 800 mots du pack base, cartes dans les deux sens, vérification des fiches, phrases à trous, mode mixte et score). Les autres modes de révision arrivent aux étapes suivantes ; les sections marquées « à venir » seront complétées au fil des étapes.
+> État : étape 7 (verbes irréguliers, entraîneur de verbes, bibliothèque, import et export CSV, 800 mots du pack base, cartes dans les deux sens, vérification des fiches, phrases à trous, mode mixte et score, familles de verbes). Les autres modes de révision arrivent aux étapes suivantes ; les sections marquées « à venir » seront complétées au fil des étapes.
 
 ## Installation sur iPhone et iPad
 
@@ -145,6 +145,12 @@ Deux fichiers d'essai, avec des lignes volontairement invalides, sont dans `exem
 - Score : 10 points par bonne réponse, plus un bonus à partir de 3 bonnes réponses d'affilée (+2, +4… jusqu'à +10). Le meilleur score est gardé (et repris dans la sauvegarde).
 - Réglages → Mode mixte : clavier ou 4 propositions, pour toutes les questions du mode. Réglages → Article obligatoire : en français → allemand, « der Schlüssel » et pas « Schlüssel ».
 - Toujours disponible, même quand les nouveautés du jour sont vues.
+
+## Familles de verbes
+
+- Jouer → Familles de verbes : la liste des racines (fahren, kommen…) ; une famille montre chaque verbe préfixé avec son préfixe, la mention séparable ou inséparable, son participe II avec haben ou sein, et ses sens. Depuis la Bibliothèque, la fiche d'un verbe mène à sa famille.
+- Le rattachement vient uniquement des colonnes `root`, `prefix` et `separable` du CSV. Un verbe perso dont la racine est inconnue est importé avec un avertissement et n'apparaît dans aucune famille.
+- Exercice : à partir du participe II de la racine (kommen → ist gekommen), écrire celui du verbe préfixé (ankommen → ist angekommen). On peut écrire « ist angekommen » ou « angekommen* ». C'est un entraînement libre : aucune boîte ne change ; un exercice terminé compte pour la série de jours.
 
 ## Vérifier et corriger les fiches
 

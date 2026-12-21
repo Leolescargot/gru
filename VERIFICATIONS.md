@@ -128,4 +128,14 @@ Préparer les fichiers d'essai : ouvrir `exemples/mots-exemple.csv` dans **Numbe
 - [ ] Réglages → Mode mixte → QCM : 4 propositions pour chaque question (3 groupes pour un verbe).
 - [ ] En **mode avion**, une série se joue jusqu'au bout.
 
+## Étape 7 : familles de verbes
+
+- [ ] Jouer affiche « Familles de verbes » ; la liste des familles se fait défiler facilement.
+- [ ] Une famille montre ses verbes préfixés, le préfixe en couleur, « séparable » ou « inséparable », et le participe avec ist ou hat.
+- [ ] Bibliothèque → fiche d'un verbe préfixé → « Famille de … » ; le bouton retour ramène à la même fiche.
+- [ ] L'exercice : « ist angekommen » et « angekommen* » sont acceptés ; « angekommen » est refusé avec « L'auxiliaire est sein ».
+- [ ] Le clavier propose la rangée ä ö ü ß * ; la fin d'exercice liste les verbes à revoir.
+- [ ] iPad : liste des familles à gauche, famille choisie à droite.
+- [ ] En **mode avion**, l'exercice se joue jusqu'au bout.
+
 ## Étapes suivantes (à compléter)
