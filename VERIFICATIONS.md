@@ -83,4 +83,29 @@ Préparer les fichiers d'essai : ouvrir `exemples/mots-exemple.csv` dans **Numbe
 - [ ] « Exporter mes listes » : la feuille de partage propose deux fichiers (mots et verbes) ; les enregistrer dans Fichiers et les ouvrir dans Numbers : accents corrects, mêmes colonnes.
 - [ ] Ouvrir la fiche fahren (perso) puis « Retirer de mes listes » : après confirmation, la fiche du pack base reprend sa place.
 
+## Étape 4 : 800 mots, cartes et vérification des fiches
+
+### Cartes (Jouer → Cartes)
+- [ ] L'accueil et Jouer affichent « Cartes : N à réviser · M nouvelles » ; la première session propose des mots et des verbes de niveau A2.
+- [ ] Le recto est lisible (mot allemand ou sens français) ; « Voir la réponse » montre le verso : article et pluriel des noms, formes des verbes, sens, exemple avec le mot en gras.
+- [ ] Les 4 boutons Encore / Dur / Bien / Facile tiennent sur une ligne sur iPad et en paysage, sur deux lignes sur un petit iPhone, et sont faciles à toucher.
+- [ ] Une carte notée « Encore » revient après 3 autres dans la même session.
+- [ ] « Terminer » (après une réponse) affiche le bilan ; les cartes notées « Encore » sont dans « À revoir ».
+- [ ] Réglages → Sens des cartes : « FR → DE » montre le français au recto ; « Aléatoire » mélange les deux sens.
+- [ ] Un verbe révisé en carte garde sa propre boîte dans l'entraîneur de verbes (fiche du verbe → Progression).
+- [ ] En **mode avion**, les cartes fonctionnent.
+
+### Nouvelles fiches et révision libre
+- [ ] Réglages → Nouvelles fiches par jour → 20 : l'accueil propose 10 nouvelles fiches de plus dans chaque mode.
+- [ ] Quand il n'y a plus rien à réviser, « Révision libre » repropose les fiches déjà vues ; « Encore un tour » en fin de tour en relance un autre.
+- [ ] Après une révision libre, la fiche garde sa boîte et sa date (Bibliothèque → fiche → Progression).
+
+### Vérification des fiches
+- [ ] Un « ? » marque les fiches non vérifiées, dans les cartes, dans l'entraîneur et dans la bibliothèque.
+- [ ] Au verso d'une carte non vérifiée, « OK » retire le « ? » ; « Faux » la signale (« ! »).
+- [ ] Bibliothèque → « Voir les fiches à vérifier » : les fiches signalées d'abord, puis les non vérifiées par niveau.
+- [ ] Sur une fiche, « Faux » ouvre la remarque et les champs ; la rangée ä ö ü ß apparaît dans les champs allemands ; le clavier n'ajoute ni majuscule ni correction.
+- [ ] Une correction enregistrée met la fiche dans « Mes listes », statut vérifiée, avec la même progression ; « Retirer de mes listes » rend la fiche d'origine.
+- [ ] « Exporter les fiches signalées (CSV) » ouvre la feuille de partage ; le fichier s'ouvre dans Numbers avec la colonne « remarque ».
+
 ## Étapes suivantes (à compléter)

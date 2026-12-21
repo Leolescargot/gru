@@ -6,7 +6,7 @@ Usage privé, dans un cercle familial. Pas de compte, pas de publicité, pas d'a
 
 Adresse : https://leolescargot.github.io/gru/
 
-> État : étape 4a (verbes irréguliers, entraîneur de verbes, bibliothèque, import et export CSV, 800 mots du pack base). Les autres modes de révision arrivent aux étapes suivantes ; les sections marquées « à venir » seront complétées au fil des étapes.
+> État : étape 4b (verbes irréguliers, entraîneur de verbes, bibliothèque, import et export CSV, 800 mots du pack base, cartes dans les deux sens, vérification des fiches). Les autres modes de révision arrivent aux étapes suivantes ; les sections marquées « à venir » seront complétées au fil des étapes.
 
 ## Installation sur iPhone et iPad
 
@@ -122,6 +122,20 @@ flechten;flicht;flocht;geflochten;;tresser;Sie flicht ihr die Haare.;flicht;;C1;
 - **Exporter mes listes** produit un fichier par type, avec les mêmes colonnes : il se réimporte tel quel, sur le même appareil ou sur un autre.
 
 Deux fichiers d'essai, avec des lignes volontairement invalides, sont dans `exemples/` : `mots-exemple.csv` (point-virgule, BOM) et `verbes-exemple.csv` (virgules). Résultat attendu à l'import : 8 fiches chacun ; lignes 6, 10, 11 et 13 rejetées pour les mots, lignes 9, 10 et 11 pour les verbes.
+
+## Rythme des révisions
+
+- Chaque jour et pour chaque mode (cartes, verbes), une session propose **toutes les fiches à réviser** (sans limite), puis des **nouvelles fiches** : 10 par défaut, réglable à 5, 10, 15 ou 20 (Réglages → Nouvelles fiches par jour).
+- Une fois ces fiches faites, **Révision libre** repropose les fiches déjà vues (les moins bien sues d'abord, 20 par tour, autant de tours que voulu). Elle ne change ni les boîtes ni les dates de révision.
+
+## Vérifier et corriger les fiches
+
+Les fiches écrites pour l'app portent le statut « non vérifiée » (« ? »). Sur une fiche de la bibliothèque :
+
+- **OK** : la fiche est juste ; le « ? » disparaît. La progression ne change pas.
+- **Faux** : une remarque facultative et les champs de la fiche, modifiables. Sans modification, la fiche est **signalée** (« ! »). Avec une modification, la fiche corrigée est enregistrée dans **Mes listes** (même id, source « manuel », statut vérifiée) : elle remplace la fiche du pack base, qui reste intacte, et la progression est conservée. Rien n'est jamais validé automatiquement.
+- Au verso d'une carte non vérifiée, **OK** et **Faux** sont aussi proposés ; là, « Faux » signale la fiche sans quitter la session, et la correction se fait ensuite depuis la bibliothèque.
+- **Bibliothèque → Voir les fiches à vérifier** : les fiches signalées, puis les non vérifiées, par niveau et par nombre de révisions. **Exporter les fiches signalées (CSV)** produit un fichier par type, aux colonnes de l'import plus une colonne `remarque` : il sert à corriger le pack base.
 
 ## Verser des fiches perso dans le pack base
 
