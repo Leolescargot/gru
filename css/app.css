@@ -751,3 +751,49 @@ button, .bouton, .onglet {
 /* Traduction française d'une phrase d'exemple */
 .traduction-phrase { margin: 4px 0 0; color: var(--texte-2); font-size: 16px; font-style: italic; }
 .phrase-trou + .traduction-phrase { font-size: 17px; margin-bottom: 4px; }
+
+/* ---------- Familles de verbes (F5) ---------- */
+
+.intro-familles { display: flex; flex-direction: column; gap: 10px; margin-bottom: 12px; }
+.intro-familles p { margin: 0; }
+.familles .fiche-ligne { text-decoration: none; }
+.racine-participe { margin: 2px 0 12px; color: var(--texte-2); }
+.membres-famille { list-style: none; margin: 0; padding: 0; }
+.membres-famille li { display: flex; flex-direction: column; gap: 2px; padding: 10px 0; }
+.membres-famille li + li { border-top: 1px solid var(--bordure); }
+.membre-haut { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+.membre-inf { font-size: 19px; }
+.membre-inf strong { color: var(--accent); }
+.membre-participe { font-weight: 600; }
+.membre-sens { color: var(--texte-2); font-size: 15px; }
+.etiquette-separable { color: var(--succes); }
+.etiquette-inseparable { color: var(--or-texte); }
+.familles-detail .bouton-large { margin-top: 12px; }
+.lien-famille { margin-top: 12px; }
+.question-famille .modele-famille { font-size: 18px; color: var(--texte-2); margin: 12px 0 6px; }
+.question-famille .modele-famille strong { color: var(--texte); }
+.cible-famille { font-size: 26px; margin: 4px 0; overflow-wrap: anywhere; }
+.cible-famille strong { color: var(--accent); }
+.reponse-famille { margin-top: 16px; display: flex; flex-direction: column; gap: 12px; }
+.reponse-famille .forme input[type="text"] { text-align: center; }
+.reponse-famille .aide { margin-top: 6px; }
+.explication-famille p { margin: 0 0 6px; }
+.explication-famille p:last-child { margin-bottom: 0; }
+#resultat > .bouton-large { margin-top: 12px; }
+
+/* iPhone : la liste, ou la famille en plein écran ; iPad : la famille reste visible à droite */
+@media (max-width: 767px) {
+  .familles.vue-detail .familles-liste { display: none; }
+  .familles:not(.vue-detail) .familles-detail { display: none; }
+}
+@media (min-width: 768px) {
+  .familles-detail {
+    position: sticky;
+    top: calc(env(safe-area-inset-top) + 76px);
+    max-height: calc(100vh - env(safe-area-inset-top) - 76px - var(--haut-onglets) - env(safe-area-inset-bottom) - 16px);
+    overflow-y: auto;
+  }
+  .deux-colonnes.familles { grid-template-columns: minmax(300px, 420px) 1fr; }
+}
+.intro-familles .bouton, .familles-detail .bouton, .lien-famille { flex-direction: column; gap: 0; text-align: center; }
+.intro-familles .bouton small, .familles-detail .bouton small, .lien-famille small { font-weight: 400; font-size: 13px; opacity: .85; }
