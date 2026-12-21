@@ -40,3 +40,19 @@ export function normaliserReglages(brut) {
     intervalles: intervallesValides ? [...b.intervalles] : [...d.intervalles]
   };
 }
+
+/* Intervalles des 5 boîtes saisis dans les réglages (textes) : entiers de 1 à 365 jours, sans diminuer
+   d'une boîte à la suivante. Renvoie { intervalles } ou { erreur }. */
+export function lireIntervalles(textes) {
+  const valeurs = textes.map((t) => String(t ?? "").trim());
+  if (valeurs.length !== 5) return { erreur: "Il faut 5 intervalles." };
+  const nombres = [];
+  for (let i = 0; i < 5; i++) {
+    if (!/^\d+$/.test(valeurs[i])) return { erreur: "Boîte " + (i + 1) + " : un nombre entier de jours." };
+    const n = Number(valeurs[i]);
+    if (n < 1 || n > 365) return { erreur: "Boîte " + (i + 1) + " : entre 1 et 365 jours." };
+    if (i > 0 && n < nombres[i - 1]) return { erreur: "Boîte " + (i + 1) + " : pas moins que la boîte " + i + "." };
+    nombres.push(n);
+  }
+  return { intervalles: nombres };
+}
