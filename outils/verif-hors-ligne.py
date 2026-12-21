@@ -306,6 +306,24 @@ def main():
           return { inf, juste: !!bien, boite: p ? p.boite : null };""")
         verifier(v["inf"] == "sein" and v["juste"] and v["boite"] == 2,
                  "hors ligne : l'entraîneur de verbes charge data/verbes.csv, corrige et enregistre (sein en boîte 2)")
+        c = nav.js("""
+          location.hash = '#cartes';
+          for (let i = 0; i < 30 && !document.getElementById('retourner'); i++) await new Promise((ok) => setTimeout(ok, 100));
+          const recto = document.querySelector('.carte-recto') ? document.querySelector('.carte-recto .carte-mot').textContent : null;
+          document.getElementById('retourner').click();
+          await new Promise((ok) => setTimeout(ok, 200));
+          const verso = document.querySelector('.carte-verso .carte-mot') ? document.querySelector('.carte-verso .carte-mot').textContent : null;
+          document.querySelector('[data-note="facile"]').click();
+          await new Promise((ok) => setTimeout(ok, 400));
+          const db = await new Promise((ok) => { const q = indexedDB.open('gru'); q.onsuccess = () => ok(q.result); });
+          const ps = await new Promise((ok) => { const q = db.transaction('progression').objectStore('progression').getAll(); q.onsuccess = () => ok(q.result); });
+          db.close();
+          location.hash = '#accueil';
+          await new Promise((ok) => setTimeout(ok, 300));
+          const p = ps.find((x) => x.cle === 'carte:mot:schlüssel|n|der');
+          return { recto, verso, boites: p ? [p.boite] : [] };""")
+        verifier(c["recto"] and c["verso"] and c["boites"] == [3],
+                 "hors ligne : une carte se retourne et « Facile » l'envoie en boîte 3 (%s → %s, boîte %s)" % (c["recto"], c["verso"], c["boites"]))
         b = nav.js("""
           location.hash = '#bibliotheque';
           for (let i = 0; i < 30 && !document.getElementById('compte'); i++) await new Promise((ok) => setTimeout(ok, 100));
