@@ -6,10 +6,14 @@ import { initialiserMiseAJour, signalerNouvelleVersion } from "./mise-a-jour.js"
 import { afficherAccueil } from "./ecrans/accueil.js";
 import { afficherReglages } from "./ecrans/reglages.js";
 import { afficherAVenir } from "./ecrans/a-venir.js";
+import { afficherJouer } from "./ecrans/jouer.js";
+import { afficherVerbes } from "./ecrans/verbes.js";
+import { purgerJournal } from "./stockage/progression.js";
 
 const ECRANS = {
   accueil: { onglet: "accueil", afficher: afficherAccueil },
-  jouer: { onglet: "jouer", afficher: (e) => afficherAVenir(e, "jouer") },
+  jouer: { onglet: "jouer", afficher: afficherJouer },
+  verbes: { onglet: "jouer", afficher: afficherVerbes },
   bibliotheque: { onglet: "bibliotheque", afficher: (e) => afficherAVenir(e, "bibliotheque") },
   stats: { onglet: "stats", afficher: (e) => afficherAVenir(e, "stats") },
   reglages: { onglet: "accueil", afficher: afficherReglages }
@@ -22,6 +26,7 @@ function appliquerTheme({ theme }) {
 }
 
 let ecranAffiche = null;
+let quitterEcran = null; // fonction rendue par un écran de jeu, appelée quand on le quitte
 
 async function naviguer() {
   const nom = location.hash.replace(/^#/, "");
@@ -33,7 +38,9 @@ async function naviguer() {
   }
   const change = ecranAffiche !== cible;
   ecranAffiche = cible;
-  await ECRANS[cible].afficher(ecran);
+  if (quitterEcran) { const q = quitterEcran; quitterEcran = null; q(); }
+  const resultat = await ECRANS[cible].afficher(ecran);
+  if (typeof resultat === "function") quitterEcran = resultat;
   if (change) {
     window.scrollTo(0, 0);
     ecran.focus({ preventScroll: true });
@@ -57,6 +64,7 @@ async function demarrer() {
   try {
     await ouvrirBase();
     await premierLancement();
+    purgerJournal(jourLocal()).catch(() => {});
   } catch (e) {
     console.warn("Stockage indisponible :", e);
   }
