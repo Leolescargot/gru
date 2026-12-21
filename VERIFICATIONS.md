@@ -138,4 +138,14 @@ Préparer les fichiers d'essai : ouvrir `exemples/mots-exemple.csv` dans **Numbe
 - [ ] iPad : liste des familles à gauche, famille choisie à droite.
 - [ ] En **mode avion**, l'exercice se joue jusqu'au bout.
 
+## Étape 8 : série, statistiques et réglages
+
+- [ ] L'accueil affiche « Série : 1 jour » après une session terminée ; toucher la ligne ouvre Stats.
+- [ ] Stats : le gros chiffre de série, les 7 ronds des derniers jours (aujourd'hui coché), la meilleure série.
+- [ ] Stats : pour chaque mode, fiches vues, à réviser, réussite sur 7 jours et barres par boîte, lisibles en mode clair et sombre.
+- [ ] Réglages → Tolérance ae, oe, ue → Non : « Schluessel » est refusé en phrase à trous ; Oui : accepté.
+- [ ] Réglages → Intervalles : taper 1 dans la boîte 3 affiche un message rouge et n'enregistre rien ; 5 enregistre ; « Rétablir » remet 1, 2, 4, 8, 16.
+- [ ] Les 5 cases des intervalles tiennent sur la largeur de l'iPhone, avec le pavé numérique.
+- [ ] Le lendemain, la série passe à 2 après une session (à vérifier sur deux jours).
+
 ## Étapes suivantes (à compléter)

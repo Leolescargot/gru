@@ -6,7 +6,7 @@ Usage privé, dans un cercle familial. Pas de compte, pas de publicité, pas d'a
 
 Adresse : https://leolescargot.github.io/gru/
 
-> État : étape 7 (verbes irréguliers, entraîneur de verbes, bibliothèque, import et export CSV, 800 mots du pack base, cartes dans les deux sens, vérification des fiches, phrases à trous, mode mixte et score, familles de verbes). Les autres modes de révision arrivent aux étapes suivantes ; les sections marquées « à venir » seront complétées au fil des étapes.
+> État : étape 8, toutes les étapes du cahier des charges (verbes irréguliers, entraîneur de verbes, bibliothèque, import et export CSV, 800 mots du pack base, cartes dans les deux sens, vérification des fiches, phrases à trous, mode mixte et score, familles de verbes, série de jours, statistiques, réglages complets).
 
 ## Installation sur iPhone et iPad
 
@@ -128,6 +128,15 @@ Deux fichiers d'essai, avec des lignes volontairement invalides, sont dans `exem
 
 - Chaque jour et pour chaque mode (cartes, verbes), une session propose **toutes les fiches à réviser** (sans limite), puis des **nouvelles fiches** : 10 par défaut, réglable à 5, 10, 15 ou 20 (Réglages → Nouvelles fiches par jour).
 - Une fois ces fiches faites, **Révision libre** repropose les fiches déjà vues (les moins bien sues d'abord, 20 par tour, autant de tours que voulu). Elle ne change ni les boîtes ni les dates de révision.
+- Réglages → Intervalles des boîtes : nombre de jours avant le retour d'une fiche, pour chacune des 5 boîtes (1, 2, 4, 8 et 16 par défaut ; de 1 à 365, sans diminuer d'une boîte à la suivante). Un changement s'applique aux réponses suivantes, pas aux dates déjà prévues.
+- Réglages → Tolérance ae, oe, ue : « Schluessel » accepté pour « Schlüssel » (activée par défaut). « ss » pour « ß » est toujours accepté.
+
+## Série et statistiques
+
+- Une journée compte dans la série dès qu'une session y est terminée, dans n'importe quel mode (révision libre, mode mixte et familles compris). C'est l'heure de fin qui compte : une session finie à 23 h 59 et une autre à 0 h 01 font deux jours.
+- La série compte les jours consécutifs jusqu'à aujourd'hui ; tant qu'aucune session n'est faite aujourd'hui, la série d'hier est gardée jusqu'à minuit. Elle s'affiche sur l'accueil et dans Stats, avec les 7 derniers jours et la meilleure série.
+- Stats, pour les cartes, les verbes et les phrases à trous : fiches vues, fiches à réviser aujourd'hui, taux de réussite des 7 derniers jours (toute note sauf « Encore » est une réussite) et répartition des fiches par boîte. Le mode mixte et les familles, sans boîtes, ont un bilan de leurs séries et exercices sur 7 jours.
+- Tout cela est calculé à partir des sessions et des réponses, qui sont dans la sauvegarde.
 
 ## Phrases à trous
 
