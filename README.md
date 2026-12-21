@@ -6,7 +6,7 @@ Usage privé, dans un cercle familial. Pas de compte, pas de publicité, pas d'a
 
 Adresse : https://leolescargot.github.io/gru/
 
-> État : étape 4b (verbes irréguliers, entraîneur de verbes, bibliothèque, import et export CSV, 800 mots du pack base, cartes dans les deux sens, vérification des fiches). Les autres modes de révision arrivent aux étapes suivantes ; les sections marquées « à venir » seront complétées au fil des étapes.
+> État : étape 5 (verbes irréguliers, entraîneur de verbes, bibliothèque, import et export CSV, 800 mots du pack base, cartes dans les deux sens, vérification des fiches, phrases à trous). Les autres modes de révision arrivent aux étapes suivantes ; les sections marquées « à venir » seront complétées au fil des étapes.
 
 ## Installation sur iPhone et iPad
 
@@ -127,6 +127,13 @@ Deux fichiers d'essai, avec des lignes volontairement invalides, sont dans `exem
 
 - Chaque jour et pour chaque mode (cartes, verbes), une session propose **toutes les fiches à réviser** (sans limite), puis des **nouvelles fiches** : 10 par défaut, réglable à 5, 10, 15 ou 20 (Réglages → Nouvelles fiches par jour).
 - Une fois ces fiches faites, **Révision libre** repropose les fiches déjà vues (les moins bien sues d'abord, 20 par tour, autant de tours que voulu). Elle ne change ni les boîtes ni les dates de révision.
+
+## Phrases à trous
+
+- Seules les fiches (mots et verbes) qui ont une phrase d'exemple (`example_de`) et un mot à trouver (`cloze`, écrit exactement comme dans la phrase) sont proposées : 1 014 dans le pack base.
+- Réponse au clavier (rangée ä ö ü ß) ou parmi 4 propositions (Réglages → Phrases à trous). Les fausses propositions sont les mots à trouver d'autres fiches de la même catégorie et du même niveau ; pour un nom, de même article d'abord.
+- Le bouton « Indice » affiche la traduction. Les variantes du champ `alt` sont acceptées (« Burnout » pour « Burn-out », « buk » pour « backte »).
+- Réponse fausse : la phrase revient dans la session (boîte 1) ; réponse juste : Dur, Bien ou Facile. Les phrases à trous ont leur propre progression, distincte de celle des cartes.
 
 ## Vérifier et corriger les fiches
 

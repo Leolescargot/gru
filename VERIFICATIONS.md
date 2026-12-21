@@ -108,4 +108,14 @@ Préparer les fichiers d'essai : ouvrir `exemples/mots-exemple.csv` dans **Numbe
 - [ ] Une correction enregistrée met la fiche dans « Mes listes », statut vérifiée, avec la même progression ; « Retirer de mes listes » rend la fiche d'origine.
 - [ ] « Exporter les fiches signalées (CSV) » ouvre la feuille de partage ; le fichier s'ouvre dans Numbers avec la colonne « remarque ».
 
+## Étape 5 : phrases à trous
+
+- [ ] L'accueil et Jouer affichent « Phrases à trous : N à réviser · M nouvelles ».
+- [ ] La phrase est lisible, le trou bien visible ; en paysage, la phrase et le champ restent visibles au-dessus du clavier et de la rangée ä ö ü ß.
+- [ ] Le clavier iOS n'ajoute ni majuscule ni correction ; « OK » du clavier vérifie la réponse.
+- [ ] « Indice » affiche la traduction.
+- [ ] Réponse fausse : la bonne réponse s'affiche dans la phrase ; « J'avais juste » la transforme en juste ; « Continuer » fait revenir la phrase plus loin.
+- [ ] Réglages → Phrases à trous → QCM : 4 propositions faciles à toucher, la bonne en vert après le choix.
+- [ ] En **mode avion**, les phrases à trous fonctionnent.
+
 ## Étapes suivantes (à compléter)
