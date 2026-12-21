@@ -69,4 +69,12 @@ test("Chaque verbe a une phrase d'exemple avec cloze, sans le « | » de l'infin
   }
 });
 
+test("Chaque phrase d'exemple a sa traduction française (example_fr), ponctuée", () => {
+  for (const f of fiches) {
+    verifier(f.example_fr, f.inf + " sans traduction de l'exemple");
+    verifier(/[.!?]$/.test(f.example_fr), f.inf + " : ponctuation finale de la traduction");
+    verifier(!/[\u00C4\u00D6\u00DC\u00E4\u00F6\u00FC\u00DF]/.test(f.example_fr), f.inf + " : traduction en allemand ?");
+  }
+});
+
 lancer("Données : verbes (data/verbes.csv)");

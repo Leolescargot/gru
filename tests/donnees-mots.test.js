@@ -18,6 +18,16 @@ test("Aucun problème : champs, listes, articles, id, cloze, 3 sens, doublons, t
   egal(problemes.length, 0, "\n        " + liste + "\n       ");
 });
 
+test("Chaque phrase d'exemple a sa traduction française (example_fr), ponctuée ; pas de traduction sans exemple", () => {
+  for (const f of fiches) {
+    if (f.example_de) {
+      verifier(f.example_fr, f.id + " sans traduction de l'exemple");
+      verifier(/[.!?]$/.test(f.example_fr), f.id + " : ponctuation finale de la traduction");
+      verifier(!/[\u00C4\u00D6\u00DC\u00E4\u00F6\u00FC\u00DF]/.test(f.example_fr), f.id + " : traduction en allemand ?");
+    } else egal(f.example_fr, "", f.id);
+  }
+});
+
 test("800 mots, 200 par niveau, sur les deux thèmes", () => {
   egal(fiches.length, 800);
   for (const n of NIVEAUX) egal(fiches.filter((f) => f.level === n).length, 200, "niveau " + n);

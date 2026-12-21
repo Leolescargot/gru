@@ -181,8 +181,10 @@ test("Export de mes listes : un fichier par type, mêmes colonnes que l'import, 
   appliquer(stock, analyserImport(ENTETE_VERBES + "\nschwimmen;schwimmt;schwamm;geschwommen(*);\"sein : se déplacer ; haben : activité\";nager;;;;A2;fort;;;;manuel;ok;\n"));
   const fichiers = exporterListes([...stock.perso.values()], new Date(2026, 11, 21));
   egalProfond(fichiers.map((f) => f.nom), ["gru-mes-mots-2026-12-21.csv", "gru-mes-verbes-2026-12-21.csv"]);
-  verifier(fichiers[0].texte.startsWith("\ufeff" + ENTETE_MOTS + "\n"), "BOM et en-tête des mots");
-  verifier(fichiers[1].texte.startsWith("\ufeff" + ENTETE_VERBES + "\n"), "BOM et en-tête des verbes");
+  // L'export ajoute la colonne example_fr (traduction de l'exemple) ; les fichiers sans elle restent importables.
+  const avecTraduction = (entete) => entete.replace("example_de;", "example_de;example_fr;");
+  verifier(fichiers[0].texte.startsWith("\ufeff" + avecTraduction(ENTETE_MOTS) + "\n"), "BOM et en-tête des mots");
+  verifier(fichiers[1].texte.startsWith("\ufeff" + avecTraduction(ENTETE_VERBES) + "\n"), "BOM et en-tête des verbes");
   for (const f of fichiers) {
     const r = analyserImport(f.texte, { persoExistants: stock.perso });
     egal(r.identiques, 1, "réimport de " + f.nom);
