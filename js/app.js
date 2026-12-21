@@ -11,6 +11,7 @@ import { afficherVerbes } from "./ecrans/verbes.js";
 import { afficherCartes } from "./ecrans/cartes.js";
 import { afficherTrous } from "./ecrans/trous.js";
 import { afficherMixte } from "./ecrans/mixte.js";
+import { afficherFamilles, noterEcranPrecedent } from "./ecrans/familles.js";
 import { afficherBibliotheque } from "./ecrans/bibliotheque.js";
 import { purgerJournal } from "./stockage/progression.js";
 
@@ -21,6 +22,7 @@ const ECRANS = {
   cartes: { onglet: "jouer", afficher: afficherCartes },
   trous: { onglet: "jouer", afficher: afficherTrous },
   mixte: { onglet: "jouer", afficher: afficherMixte },
+  familles: { onglet: "jouer", afficher: afficherFamilles },
   bibliotheque: { onglet: "bibliotheque", afficher: afficherBibliotheque },
   stats: { onglet: "stats", afficher: (e) => afficherAVenir(e, "stats") },
   reglages: { onglet: "accueil", afficher: afficherReglages }
@@ -33,20 +35,29 @@ function appliquerTheme({ theme }) {
 }
 
 let ecranAffiche = null;
+let familleDepuisBiblio = false;
 let quitterEcran = null; // fonction rendue par un écran de jeu, appelée quand on le quitte
 
 async function naviguer() {
-  const nom = location.hash.replace(/^#/, "");
+  // Adresse « #ecran/paramètre » (ex. #familles/fahren) : le paramètre est passé à l'écran.
+  const [nom, ...reste] = location.hash.replace(/^#/, "").split("/");
+  const parametre = reste.join("/");
   const cible = ECRANS[nom] ? nom : "accueil";
   const ecran = document.getElementById("ecran");
+  // Écran d'où l'on arrive aux familles : depuis la Bibliothèque, le bouton retour et l'onglet y renvoient.
+  if (cible === "familles" && ecranAffiche !== "familles") {
+    familleDepuisBiblio = ecranAffiche === "bibliotheque";
+    noterEcranPrecedent(ecranAffiche || "");
+  }
+  const onglet = cible === "familles" && familleDepuisBiblio ? "bibliotheque" : ECRANS[cible].onglet;
   for (const o of document.querySelectorAll(".onglet")) {
-    if (o.dataset.onglet === ECRANS[cible].onglet) o.setAttribute("aria-current", "page");
+    if (o.dataset.onglet === onglet) o.setAttribute("aria-current", "page");
     else o.removeAttribute("aria-current");
   }
   const change = ecranAffiche !== cible;
   ecranAffiche = cible;
   if (quitterEcran) { const q = quitterEcran; quitterEcran = null; q(); }
-  const resultat = await ECRANS[cible].afficher(ecran);
+  const resultat = await ECRANS[cible].afficher(ecran, parametre);
   if (typeof resultat === "function") quitterEcran = resultat;
   if (change) {
     window.scrollTo(0, 0);
