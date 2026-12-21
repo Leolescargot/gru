@@ -1,0 +1,801 @@
+﻿id;de;pos;plural;fr;example_de;cloze;alt;level;theme;source;status;note
+schlüssel|n|der;der Schlüssel;n;-;clé;Ich habe meinen Schlüssel im Büro vergessen.;Schlüssel;;A2;vie courante;claude;non_verifie;
+erkältung|n|die;die Erkältung;n;-en;rhume;Ich habe eine starke Erkältung.;Erkältung;;A2;vie courante;claude;non_verifie;
+feierabend|n|der;der Feierabend;n;-e;fin de la journée de travail;Um fünf Uhr habe ich Feierabend.;Feierabend;;A2;travail;claude;non_verifie;« Schönen Feierabend ! » : bonne soirée (en quittant le travail)
+beruf|n|der;der Beruf;n;-e;"métier ; profession";Was sind Sie von Beruf?;Beruf;;A2;travail;claude;non_verifie;
+rechnung|n|die;die Rechnung;n;-en;"facture ; addition";Kann ich bitte die Rechnung haben?;Rechnung;;A2;vie courante;claude;non_verifie;
+fieber|n|das;das Fieber;n;;fièvre;Das Kind hat seit gestern Fieber.;Fieber;;A2;vie courante;claude;non_verifie;sans pluriel
+kollege|n|der;der Kollege;n;-n;collègue;Mein Kollege fährt jeden Tag mit dem Rad ins Büro.;Kollege;;A2;travail;claude;non_verifie;"masculin faible : den Kollegen ; féminin : die Kollegin"
+stelle|n|die;die Stelle;n;-n;"poste ; emploi ; endroit";Ich suche eine neue Stelle.;Stelle;;A2;travail;claude;non_verifie;
+kühlschrank|n|der;der Kühlschrank;n;¨-e;réfrigérateur;Die Milch steht im Kühlschrank.;Kühlschrank;;A2;vie courante;claude;non_verifie;
+husten|n|der;der Husten;n;;toux;Gegen den Husten trinke ich heißen Tee.;Husten;;A2;vie courante;claude;non_verifie;sans pluriel
+chef|n|der;der Chef;n;-s;"chef ; patron";Der Chef ist heute nicht im Haus.;Chef;;A2;travail;claude;non_verifie;féminin : die Chefin
+job|n|der;der Job;n;-s;"job ; boulot";Im Sommer hat er einen Job im Hotel.;Job;;A2;travail;claude;non_verifie;
+kasse|n|die;die Kasse;n;-n;caisse;Bitte zahlen Sie vorne an der Kasse.;Kasse;;A2;vie courante;claude;non_verifie;
+schmerz|n|der;der Schmerz;n;-en;"douleur ; mal";Ich habe seit Tagen Schmerzen im Rücken.;Schmerzen;;A2;vie courante;claude;non_verifie;
+büro|n|das;das Büro;n;-s;bureau (pièce, lieu de travail);Ich bin bis 17 Uhr im Büro.;Büro;;A2;travail;claude;non_verifie;
+ausbildung|n|die;die Ausbildung;n;-en;"formation professionnelle ; apprentissage";Sie macht eine Ausbildung als Köchin.;Ausbildung;;A2;travail;claude;non_verifie;
+angebot|n|das;das Angebot;n;-e;"offre ; promotion";Diese Woche sind die Äpfel im Angebot.;Angebot;;A2;vie courante;claude;non_verifie;
+apotheke|n|die;die Apotheke;n;-n;pharmacie;Die Apotheke am Bahnhof hat auch sonntags offen.;Apotheke;;A2;vie courante;claude;non_verifie;
+schreibtisch|n|der;der Schreibtisch;n;-e;bureau (meuble);Auf meinem Schreibtisch liegen viele Papiere.;Schreibtisch;;A2;travail;claude;non_verifie;
+kurs|n|der;der Kurs;n;-e;"cours ; stage";Ich besuche am Abend einen Kurs in Deutsch.;Kurs;;A2;travail;claude;non_verifie;
+tüte|n|die;die Tüte;n;-n;"sac (plastique ou papier) ; sachet";Brauchen Sie eine Tüte?;Tüte;;A2;vie courante;claude;non_verifie;
+tablette|n|die;die Tablette;n;-n;"comprimé ; cachet";Nehmen Sie eine Tablette nach dem Essen.;Tablette;;A2;vie courante;claude;non_verifie;
+besprechung|n|die;die Besprechung;n;-en;réunion;Die Besprechung beginnt um zehn Uhr.;Besprechung;;A2;travail;claude;non_verifie;
+prüfung|n|die;die Prüfung;n;-en;examen;Morgen habe ich eine wichtige Prüfung.;Prüfung;;A2;travail;claude;non_verifie;
+einkaufswagen|n|der;der Einkaufswagen;n;-;"chariot ; caddie";;;;A2;vie courante;claude;non_verifie;
+praxis|n|die;die Praxis;n;Praxen;cabinet médical;Die Praxis ist am Mittwochnachmittag geschlossen.;Praxis;;A2;vie courante;claude;ok;
+termin|n|der;der Termin;n;-e;"rendez-vous (officiel, professionnel) ; date";Ich habe morgen um neun einen Termin beim Arzt.;Termin;;A2;travail;claude;non_verifie;
+zeugnis|n|das;das Zeugnis;n;-se;"bulletin scolaire ; certificat ; attestation";Für die Bewerbung brauche ich meine Zeugnisse.;Zeugnisse;;A2;travail;claude;non_verifie;
+quittung|n|die;die Quittung;n;-en;"reçu ; ticket de caisse";Heben Sie die Quittung bitte gut auf.;Quittung;;A2;vie courante;claude;non_verifie;
+krankenkasse|n|die;die Krankenkasse;n;-n;caisse d'assurance maladie;;;;A2;vie courante;claude;non_verifie;
+pause|n|die;die Pause;n;-n;pause;Lass uns kurz eine Pause machen.;Pause;;A2;travail;claude;non_verifie;
+lebenslauf|n|der;der Lebenslauf;n;¨-e;"CV ; curriculum vitae";Schicken Sie uns bitte Ihren Lebenslauf.;Lebenslauf;;A2;travail;claude;non_verifie;
+geschirr|n|das;das Geschirr;n;;vaisselle;Wer spült heute das Geschirr?;Geschirr;;A2;vie courante;claude;non_verifie;sans pluriel
+wartezimmer|n|das;das Wartezimmer;n;-;salle d'attente;;;;A2;vie courante;claude;non_verifie;
+kantine|n|die;die Kantine;n;-n;cantine (d'entreprise);Mittags essen wir meistens in der Kantine.;Kantine;;A2;travail;claude;non_verifie;
+erfahrung|n|die;die Erfahrung;n;-en;expérience;Haben Sie Erfahrung im Verkauf?;Erfahrung;;A2;travail;claude;non_verifie;
+spülmaschine|n|die;die Spülmaschine;n;-n;lave-vaisselle;;;;A2;vie courante;claude;non_verifie;
+rücken|n|der;der Rücken;n;-;dos;Nach der Gartenarbeit tut mir der Rücken weh.;Rücken;;A2;vie courante;claude;non_verifie;
+arbeitszeit|n|die;die Arbeitszeit;n;-en;"horaires de travail ; temps de travail";Meine Arbeitszeit ist von acht bis vier.;Arbeitszeit;;A2;travail;claude;non_verifie;
+lohn|n|der;der Lohn;n;¨-e;"salaire (horaire, d'ouvrier) ; paie";Der Lohn kommt immer am Ende des Monats.;Lohn;;A2;travail;claude;non_verifie;
+waschmaschine|n|die;die Waschmaschine;n;-n;machine à laver;Die Waschmaschine ist schon wieder kaputt.;Waschmaschine;;A2;vie courante;claude;non_verifie;
+zahn|n|der;der Zahn;n;¨-e;dent;;;;A2;vie courante;claude;non_verifie;
+überstunde|n|die;die Überstunde;n;-n;heure supplémentaire;Diese Woche habe ich viele Überstunden gemacht.;Überstunden;;A2;travail;claude;non_verifie;
+gehalt|n|das;das Gehalt;n;¨-er;salaire (mensuel, d'employé);Mit diesem Gehalt kann ich gut leben.;Gehalt;;A2;travail;claude;non_verifie;
+müll|n|der;der Müll;n;;"ordures ; déchets";Kannst du bitte den Müll rausbringen?;Müll;;A2;vie courante;claude;non_verifie;sans pluriel
+haltestelle|n|die;die Haltestelle;n;-n;arrêt (de bus, de tram);Wir steigen an der nächsten Haltestelle aus.;Haltestelle;;A2;vie courante;claude;non_verifie;
+urlaubstag|n|der;der Urlaubstag;n;-e;jour de congé;;;;A2;travail;claude;non_verifie;
+konto|n|das;das Konto;n;Konten;compte (bancaire);Das Geld ist schon auf meinem Konto.;Konto;;A2;travail;claude;non_verifie;
+heizung|n|die;die Heizung;n;-en;chauffage;Im Winter läuft die Heizung den ganzen Tag.;Heizung;;A2;vie courante;claude;non_verifie;
+fahrkarte|n|die;die Fahrkarte;n;-n;"billet ; ticket";Die Fahrkarte kann man auch am Automaten kaufen.;Fahrkarte;;A2;vie courante;claude;non_verifie;
+firma|n|die;die Firma;n;Firmen;"entreprise ; société";Meine Firma hat zweihundert Mitarbeiter.;Firma;;A2;travail;claude;non_verifie;
+steuer|n|die;die Steuer;n;-n;"impôt ; taxe";Wie viel Steuern zahlst du im Jahr?;Steuern;;A2;travail;claude;non_verifie;"die Steuer (impôt) ; das Steuer (volant)"
+vermieter|n|der;der Vermieter;n;-;"propriétaire (qui loue) ; bailleur";Der Vermieter will die Miete erhöhen.;Vermieter;;A2;vie courante;claude;non_verifie;féminin : die Vermieterin
+fahrplan|n|der;der Fahrplan;n;¨-e;horaires (des transports);Laut Fahrplan kommt der Bus um acht.;Fahrplan;;A2;vie courante;claude;non_verifie;
+mitarbeiter|n|der;der Mitarbeiter;n;-;"employé ; collaborateur";Alle Mitarbeiter bekommen ein neues Handy.;Mitarbeiter;;A2;travail;claude;non_verifie;féminin : die Mitarbeiterin
+formular|n|das;das Formular;n;-e;formulaire;Füllen Sie bitte dieses Formular aus.;Formular;;A2;travail;claude;non_verifie;
+miete|n|die;die Miete;n;-n;loyer;Die Miete zahle ich immer am Monatsanfang.;Miete;;A2;vie courante;claude;non_verifie;
+gleis|n|das;das Gleis;n;-e;"voie ; quai";Der Zug nach Köln fährt heute von Gleis 5.;Gleis;;A2;vie courante;claude;non_verifie;
+kunde|n|der;der Kunde;n;-n;client;Der Kunde möchte mit Ihnen sprechen.;Kunde;;A2;travail;claude;non_verifie;"masculin faible : den Kunden ; féminin : die Kundin"
+unterschrift|n|die;die Unterschrift;n;-en;signature;Hier fehlt noch Ihre Unterschrift.;Unterschrift;;A2;travail;claude;non_verifie;
+nachbar|n|der;der Nachbar;n;-n;voisin;Unser Nachbar hilft uns oft im Garten.;Nachbar;;A2;vie courante;claude;non_verifie;"masculin faible : den Nachbarn ; féminin : die Nachbarin"
+verspätung|n|die;die Verspätung;n;-en;retard;Der Zug hat zehn Minuten Verspätung.;Verspätung;;A2;vie courante;claude;non_verifie;
+nachricht|n|die;die Nachricht;n;-en;"message ; nouvelle";Ich schicke dir gleich eine Nachricht.;Nachricht;;A2;travail;claude;non_verifie;
+ausweis|n|der;der Ausweis;n;-e;"pièce d'identité ; carte";Zeigen Sie bitte Ihren Ausweis.;Ausweis;;A2;travail;claude;non_verifie;
+treppenhaus|n|das;das Treppenhaus;n;¨-er;cage d'escalier;;;;A2;vie courante;claude;non_verifie;
+stau|n|der;der Stau;n;-s;embouteillage;Auf der Autobahn war ein langer Stau.;Stau;;A2;vie courante;claude;non_verifie;
+e-mail|n|die;die E-Mail;n;-s;"e-mail ; courriel";Hast du meine E-Mail schon gelesen?;E-Mail;;A2;travail;claude;non_verifie;
+adresse|n|die;die Adresse;n;-n;adresse;;;;A2;travail;claude;non_verifie;
+aufzug|n|der;der Aufzug;n;¨-e;ascenseur;Der Aufzug funktioniert heute nicht.;Aufzug;;A2;vie courante;claude;non_verifie;
+ampel|n|die;die Ampel;n;-n;feu (de circulation);Wir warten, bis die Ampel grün wird.;Ampel;;A2;vie courante;claude;non_verifie;
+anhang|n|der;der Anhang;n;¨-e;"pièce jointe ; annexe";Die Datei finden Sie im Anhang.;Anhang;;A2;travail;claude;non_verifie;
+telefonnummer|n|die;die Telefonnummer;n;-n;numéro de téléphone;;;;A2;travail;claude;non_verifie;
+steckdose|n|die;die Steckdose;n;-n;prise de courant;Gibt es hier eine Steckdose für mein Handy?;Steckdose;;A2;vie courante;claude;non_verifie;
+kreuzung|n|die;die Kreuzung;n;-en;carrefour;;;;A2;vie courante;claude;non_verifie;
+drucker|n|der;der Drucker;n;-;imprimante;Der Drucker hat kein Papier mehr.;Drucker;;A2;travail;claude;non_verifie;
+vertrag|n|der;der Vertrag;n;¨-e;contrat;Ich habe den Vertrag schon unterschrieben.;Vertrag;;A2;travail;claude;non_verifie;
+glühbirne|n|die;die Glühbirne;n;-n;ampoule;;;;A2;vie courante;claude;non_verifie;
+parkplatz|n|der;der Parkplatz;n;¨-e;"place de parking ; parking";Hier findet man abends kaum einen Parkplatz.;Parkplatz;;A2;vie courante;claude;non_verifie;
+bildschirm|n|der;der Bildschirm;n;-e;écran;;;;A2;travail;claude;non_verifie;
+hilfe|n|die;die Hilfe;n;-n;"aide ; secours";Danke für deine Hilfe!;Hilfe;;A2;travail;claude;non_verifie;
+herd|n|der;der Herd;n;-e;cuisinière (appareil);Die Suppe steht noch auf dem Herd.;Herd;;A2;vie courante;claude;non_verifie;
+tankstelle|n|die;die Tankstelle;n;-n;station-service;;;;A2;vie courante;claude;non_verifie;
+tastatur|n|die;die Tastatur;n;-en;clavier;;;;A2;travail;claude;non_verifie;
+problem|n|das;das Problem;n;-e;problème;Kein Problem, das mache ich gern.;Problem;;A2;travail;claude;non_verifie;
+brötchen|n|das;das Brötchen;n;-;petit pain;Ich hole morgens frische Brötchen vom Bäcker.;Brötchen;;A2;vie courante;claude;non_verifie;
+führerschein|n|der;der Führerschein;n;-e;permis de conduire;Meine Tochter macht gerade den Führerschein.;Führerschein;;A2;vie courante;claude;non_verifie;
+passwort|n|das;das Passwort;n;¨-er;mot de passe;Ich habe mein Passwort schon wieder vergessen.;Passwort;;A2;travail;claude;non_verifie;
+lösung|n|die;die Lösung;n;-en;solution;Wir finden sicher eine Lösung.;Lösung;;A2;travail;claude;non_verifie;
+bäckerei|n|die;die Bäckerei;n;-en;boulangerie;;;;A2;vie courante;claude;non_verifie;
+umleitung|n|die;die Umleitung;n;-en;déviation;;;;A2;vie courante;claude;non_verifie;
+datei|n|die;die Datei;n;-en;fichier;Speichern Sie die Datei bitte auf dem Server.;Datei;;A2;travail;claude;non_verifie;
+aufgabe|n|die;die Aufgabe;n;-n;"tâche ; mission ; exercice";Das ist eine interessante Aufgabe.;Aufgabe;;A2;travail;claude;non_verifie;
+lebensmittel|n|das;das Lebensmittel;n;-;"aliment ; denrée";Lebensmittel sind teurer geworden.;Lebensmittel;;A2;vie courante;claude;non_verifie;surtout au pluriel
+richtung|n|die;die Richtung;n;-en;"direction ; sens";In welche Richtung muss ich gehen?;Richtung;;A2;vie courante;claude;non_verifie;
+ordner|n|der;der Ordner;n;-;"classeur ; dossier (informatique)";;;;A2;travail;claude;non_verifie;
+fehler|n|der;der Fehler;n;-;"erreur ; faute";Im Text sind noch drei Fehler.;Fehler;;A2;travail;claude;non_verifie;
+packung|n|die;die Packung;n;-en;"paquet ; boîte";Ich nehme eine Packung Kaffee.;Packung;;A2;vie courante;claude;non_verifie;
+ecke|n|die;die Ecke;n;-n;"coin ; angle";Die Bank ist gleich um die Ecke.;Ecke;;A2;vie courante;claude;non_verifie;
+liste|n|die;die Liste;n;-n;liste;;;;A2;travail;claude;non_verifie;
+frage|n|die;die Frage;n;-n;question;;;;A2;travail;claude;non_verifie;
+flasche|n|die;die Flasche;n;-n;bouteille;Kauf bitte zwei Flaschen Wasser.;Flaschen;;A2;vie courante;claude;non_verifie;
+regenschirm|n|der;der Regenschirm;n;-e;parapluie;Vergiss deinen Regenschirm nicht!;Regenschirm;;A2;vie courante;claude;non_verifie;
+zettel|n|der;der Zettel;n;-;"bout de papier ; petit mot";Ich habe dir einen Zettel auf den Tisch gelegt.;Zettel;;A2;travail;claude;non_verifie;
+plan|n|der;der Plan;n;¨-e;"plan ; programme";Hast du schon Pläne für das Wochenende?;Pläne;;A2;travail;claude;non_verifie;
+gewürz|n|das;das Gewürz;n;-e;épice;;;;A2;vie courante;claude;non_verifie;
+wetter|n|das;das Wetter;n;;temps (météo);Bei diesem Wetter bleibe ich lieber zu Hause.;Wetter;;A2;vie courante;claude;non_verifie;sans pluriel
+telefonat|n|das;das Telefonat;n;-e;"appel ; coup de téléphone";;;;A2;travail;claude;non_verifie;
+verdienen|v;verdienen;v;;"gagner (de l'argent) ; mériter";Wie viel verdient man als Krankenpfleger?;verdient;;A2;travail;claude;non_verifie;
+rezept|n|das;das Rezept;n;-e;"recette ; ordonnance";Kannst du mir das Rezept für den Kuchen geben?;Rezept;;A2;vie courante;claude;non_verifie;
+jacke|n|die;die Jacke;n;-n;"veste ; blouson";;;;A2;vie courante;claude;non_verifie;
+anrufbeantworter|n|der;der Anrufbeantworter;n;-;répondeur;;;;A2;travail;claude;non_verifie;
+suchen|v;suchen;v;;chercher;Unsere Firma sucht neue Mitarbeiter.;sucht;;A2;travail;claude;non_verifie;
+mahlzeit|n|die;die Mahlzeit;n;-en;repas;Das Frühstück ist meine wichtigste Mahlzeit.;Mahlzeit;;A2;vie courante;claude;non_verifie;« Mahlzeit ! » : salutation de midi au travail
+größe|n|die;die Größe;n;-n;"taille ; pointure ; grandeur";Haben Sie diese Schuhe auch in Größe 40?;Größe;;A2;vie courante;claude;non_verifie;
+arbeiten|v;arbeiten;v;;travailler;Meine Frau arbeitet in einem Krankenhaus.;arbeitet;;A2;travail;claude;non_verifie;
+lernen|v;lernen;v;;"apprendre ; étudier";Ich lerne seit einem Jahr Deutsch.;lerne;;A2;travail;claude;non_verifie;
+trinkgeld|n|das;das Trinkgeld;n;-er;pourboire;Wie viel Trinkgeld gibt man in Deutschland?;Trinkgeld;;A2;vie courante;claude;non_verifie;
+umkleidekabine|n|die;die Umkleidekabine;n;-n;cabine d'essayage;;;;A2;vie courante;claude;non_verifie;
+drucken|v;drucken;v;;imprimer;Kannst du mir die Liste drucken?;drucken;;A2;travail;claude;non_verifie;
+üben|v;üben;v;;"s'exercer ; pratiquer";Du musst jeden Tag ein bisschen üben.;üben;;A2;travail;claude;non_verifie;
+freizeit|n|die;die Freizeit;n;;"temps libre ; loisirs";In meiner Freizeit gehe ich gern wandern.;Freizeit;;A2;vie courante;claude;non_verifie;sans pluriel
+wochenende|n|das;das Wochenende;n;-n;week-end;Was machst du am Wochenende?;Wochenende;;A2;vie courante;claude;non_verifie;
+speichern|v;speichern;v;;"enregistrer ; sauvegarder";Vergiss nicht, das Dokument zu speichern!;speichern;;A2;travail;claude;non_verifie;
+ausfüllen|v;ausfüllen;v;;remplir (un formulaire);Ich habe den Antrag schon ausgefüllt.;ausgefüllt;;A2;travail;claude;non_verifie;
+ausflug|n|der;der Ausflug;n;¨-e;"excursion ; sortie";Am Sonntag machen wir einen Ausflug an den See.;Ausflug;;A2;vie courante;claude;non_verifie;
+feiertag|n|der;der Feiertag;n;-e;jour férié;Am Montag ist Feiertag, die Geschäfte sind zu.;Feiertag;;A2;vie courante;claude;non_verifie;
+schicken|v;schicken;v;;envoyer;Ich schicke Ihnen die Unterlagen per E-Mail.;schicke;;A2;travail;claude;non_verifie;
+abholen|v;abholen;v;;"aller chercher ; récupérer";Ich hole dich um acht am Bahnhof ab.;hole;;A2;travail;claude;non_verifie;
+verabredung|n|die;die Verabredung;n;-en;rendez-vous (privé);Ich habe heute Abend eine Verabredung.;Verabredung;;A2;vie courante;claude;non_verifie;
+urlaub|n|der;der Urlaub;n;-e;"vacances (congés) ; congé";Wir fahren im August in Urlaub.;Urlaub;;A2;vie courante;claude;non_verifie;
+antworten|v;antworten;v;;répondre;Bitte antworten Sie bis Freitag.;antworten;;A2;travail;claude;non_verifie;antworten auf + accusatif
+kündigen|v;kündigen;v;;"démissionner ; résilier ; licencier";Er hat seine Stelle gekündigt.;gekündigt;;A2;travail;claude;non_verifie;
+einladung|n|die;die Einladung;n;-en;invitation;Danke für die Einladung zum Essen!;Einladung;;A2;vie courante;claude;non_verifie;
+sich erkälten|v;sich erkälten;v;;"prendre froid ; s'enrhumer";Zieh eine Jacke an, sonst erkältest du dich.;erkältest;;A2;vie courante;claude;non_verifie;
+fragen|v;fragen;v;;"demander ; poser une question";Frag doch den Chef!;Frag;;A2;travail;claude;non_verifie;
+reparieren|v;reparieren;v;;réparer;Der Techniker repariert heute die Heizung.;repariert;;A2;travail;claude;non_verifie;
+geschenk|n|das;das Geschenk;n;-e;cadeau;;;;A2;vie courante;claude;non_verifie;
+sich ausruhen|v;sich ausruhen;v;;se reposer;Am Wochenende will ich mich einfach ausruhen.;ausruhen;;A2;vie courante;claude;non_verifie;
+erklären|v;erklären;v;;expliquer;Können Sie mir das noch einmal erklären?;erklären;;A2;travail;claude;non_verifie;
+planen|v;planen;v;;"planifier ; prévoir";Wir planen ein Fest für den Chef.;planen;;A2;travail;claude;non_verifie;
+aufräumen|v;aufräumen;v;;ranger;Ich muss heute noch die Küche aufräumen.;aufräumen;;A2;vie courante;claude;non_verifie;
+warten|v;warten;v;;attendre;Wir warten schon zwanzig Minuten auf den Bus.;warten;;A2;vie courante;claude;non_verifie;warten auf + accusatif
+zeigen|v;zeigen;v;;montrer;Ich zeige dir, wie der Kopierer funktioniert.;zeige;;A2;travail;claude;non_verifie;
+klappen|v;klappen;v;;"marcher ; réussir (familier)";Hat alles geklappt?;geklappt;;A2;travail;claude;non_verifie;
+putzen|v;putzen;v;;"nettoyer ; se brosser (les dents)";Ich putze zweimal am Tag die Zähne.;putze;;A2;vie courante;claude;non_verifie;
+sich beeilen|v;sich beeilen;v;;se dépêcher;Wir müssen uns beeilen, der Film beginnt gleich.;beeilen;;A2;vie courante;claude;non_verifie;
+brauchen|v;brauchen;v;;avoir besoin de;Brauchst du Hilfe?;Brauchst;;A2;travail;claude;non_verifie;
+selbstständig|adj;selbstständig;adj;;"indépendant ; autonome ; à son compte";Mein Bruder ist seit zwei Jahren selbstständig.;selbstständig;;A2;travail;claude;non_verifie;
+spülen|v;spülen;v;;"faire la vaisselle ; rincer";Nach dem Essen spülen wir zusammen.;spülen;;A2;vie courante;claude;non_verifie;
+parken|v;parken;v;;"se garer ; stationner";Hier darf man nicht parken.;parken;;A2;vie courante;claude;non_verifie;
+benutzen|v;benutzen;v;;utiliser;Darf ich kurz Ihr Telefon benutzen?;benutzen;;A2;travail;claude;non_verifie;
+arbeitslos|adj;arbeitslos;adj;;"au chômage ; sans emploi";Nach der Ausbildung war er drei Monate arbeitslos.;arbeitslos;;A2;travail;claude;non_verifie;
+einkaufen|v;einkaufen;v;;faire les courses;Wir gehen meistens am Freitag einkaufen.;einkaufen;;A2;vie courante;claude;non_verifie;
+tanken|v;tanken;v;;faire le plein;Ich muss vor der Fahrt noch tanken.;tanken;;A2;vie courante;claude;non_verifie;
+fertig|adj;fertig;adj;;"prêt ; fini ; terminé";Ist der Bericht schon fertig?;fertig;;A2;travail;claude;non_verifie;
+fleißig|adj;fleißig;adj;;"travailleur ; assidu";Sie ist eine sehr fleißige Schülerin.;fleißige;;A2;travail;claude;non_verifie;
+bezahlen|v;bezahlen;v;;payer;Kann ich mit Karte bezahlen?;bezahlen;;A2;vie courante;claude;non_verifie;
+krank|adj;krank;adj;;malade;Mein Kollege ist heute krank.;krank;;A2;vie courante;claude;non_verifie;
+frei|adj;frei;adj;;"libre ; gratuit";Ist dieser Platz noch frei?;frei;;A2;travail;claude;non_verifie;
+freundlich|adj;freundlich;adj;;"aimable ; gentil";Die Leute im Büro sind sehr freundlich.;freundlich;;A2;travail;claude;non_verifie;
+bestellen|v;bestellen;v;;commander;Wir haben eine Pizza bestellt.;bestellt;;A2;vie courante;claude;non_verifie;
+gesund|adj;gesund;adj;;"en bonne santé ; sain";Obst und Gemüse sind gesund.;gesund;;A2;vie courante;claude;non_verifie;
+besetzt|adj;besetzt;adj;;occupé;Die Leitung ist leider besetzt.;besetzt;;A2;travail;claude;non_verifie;
+nett|adj;nett;adj;;"gentil ; sympathique";Das ist nett von dir!;nett;;A2;travail;claude;non_verifie;
+kochen|v;kochen;v;;"cuisiner ; faire bouillir";;;;A2;vie courante;claude;non_verifie;
+müde|adj;müde;adj;;fatigué;Nach der Arbeit bin ich immer sehr müde.;müde;;A2;vie courante;claude;non_verifie;
+dringend|adj;dringend;adj;;urgent;Ich habe eine dringende Frage.;dringende;;A2;travail;claude;non_verifie;
+richtig|adj;richtig;adj;;"juste ; correct ; vrai";Ist die Adresse so richtig?;richtig;;A2;travail;claude;non_verifie;
+mieten|v;mieten;v;;louer (comme locataire);Wir möchten eine größere Wohnung mieten.;mieten;;A2;vie courante;claude;non_verifie;louer (comme propriétaire) : vermieten
+pünktlich|adj;pünktlich;adj;;"à l'heure ; ponctuel";Der Zug ist heute pünktlich.;pünktlich;;A2;vie courante;claude;non_verifie;
+wichtig|adj;wichtig;adj;;important;Das ist eine wichtige Information.;wichtige;;A2;travail;claude;non_verifie;
+falsch|adj;falsch;adj;;"faux ; incorrect";Sie haben die falsche Nummer gewählt.;falsche;;A2;travail;claude;non_verifie;
+umtauschen|v;umtauschen;v;;échanger (un article);Kann ich die Hose noch umtauschen?;umtauschen;;A2;vie courante;claude;non_verifie;
+voll|adj;voll;adj;;"plein ; bondé";Morgens ist die U-Bahn immer voll.;voll;;A2;vie courante;claude;non_verifie;
+schwierig|adj;schwierig;adj;;difficile;Die Aufgabe ist ziemlich schwierig.;schwierig;;A2;travail;claude;non_verifie;
+möglich|adj;möglich;adj;;possible;Ist es möglich, den Termin zu verschieben?;möglich;;A2;travail;claude;non_verifie;
+probieren|v;probieren;v;;"goûter ; essayer";Möchtest du den Käse probieren?;probieren;;A2;vie courante;claude;non_verifie;
+geöffnet|adj;geöffnet;adj;;ouvert;Das Museum ist bis 18 Uhr geöffnet.;geöffnet;;A2;vie courante;claude;non_verifie;contraire : geschlossen
+arbeitsplatz|n|der;der Arbeitsplatz;n;¨-e;"poste de travail ; emploi";Mein Arbeitsplatz ist direkt am Fenster.;Arbeitsplatz;;A2;travail;claude;non_verifie;
+genug|adv;genug;adv;;"assez ; suffisamment";Haben wir genug Zeit?;genug;;A2;travail;claude;non_verifie;
+gemütlich|adj;gemütlich;adj;;"confortable ; agréable ; douillet";Euer Wohnzimmer ist sehr gemütlich.;gemütlich;;A2;vie courante;claude;non_verifie;
+geradeaus|adv;geradeaus;adv;;tout droit;Gehen Sie hier geradeaus und dann links.;geradeaus;;A2;vie courante;claude;non_verifie;
+gleich|adv;gleich;adv;;"tout de suite ; tout à l'heure";Ich komme gleich!;gleich;;A2;travail;claude;non_verifie;
+ungefähr|adv;ungefähr;adv;;"environ ; à peu près";Die Fahrt dauert ungefähr eine Stunde.;ungefähr;;A2;travail;claude;non_verifie;
+kaputt|adj;kaputt;adj;;"cassé ; en panne ; épuisé";Mein Fahrrad ist kaputt.;kaputt;;A2;vie courante;claude;non_verifie;
+gegenüber|prep;gegenüber;prep;;en face de;Die Post ist gegenüber dem Bahnhof.;gegenüber;;A2;vie courante;claude;non_verifie;+ datif
+sofort|adv;sofort;adv;;"immédiatement ; tout de suite";Bitte rufen Sie sofort zurück.;sofort;;A2;travail;claude;non_verifie;
+vielleicht|adv;vielleicht;adv;;peut-être;Vielleicht komme ich später.;Vielleicht;;A2;travail;claude;non_verifie;
+günstig|adj;günstig;adj;;"bon marché ; avantageux";Im Supermarkt ist das Obst heute günstig.;günstig;;A2;vie courante;claude;non_verifie;
+draußen|adv;draußen;adv;;"dehors ; à l'extérieur";Die Kinder spielen draußen im Garten.;draußen;;A2;vie courante;claude;non_verifie;
+leider|adv;leider;adv;;malheureusement;Leider habe ich morgen keine Zeit.;Leider;;A2;travail;claude;non_verifie;
+trotzdem|adv;trotzdem;adv;;"quand même ; malgré tout";Es regnet, aber wir gehen trotzdem spazieren.;trotzdem;;A2;travail;claude;non_verifie;
+lecker|adj;lecker;adj;;"délicieux ; bon";Der Kuchen ist wirklich lecker!;lecker;;A2;vie courante;claude;non_verifie;
+gute besserung|expr;gute Besserung;expr;;bon rétablissement;Du bist krank? Gute Besserung!;Gute Besserung;;A2;vie courante;claude;non_verifie;
+zurzeit|adv;zurzeit;adv;;"en ce moment ; actuellement";Zurzeit arbeite ich von zu Hause.;Zurzeit;;A2;travail;claude;non_verifie;
+deshalb|adv;deshalb;adv;;"c'est pourquoi ; pour cette raison";Ich bin krank, deshalb bleibe ich zu Hause.;deshalb;;A2;travail;claude;non_verifie;
+satt|adj;satt;adj;;rassasié;Danke, ich bin schon satt.;satt;;A2;vie courante;claude;non_verifie;
+sonnenbrille|n|die;die Sonnenbrille;n;-n;lunettes de soleil;Ohne Sonnenbrille fahre ich im Sommer nicht Auto.;Sonnenbrille;;A2;vie courante;claude;non_verifie;
+kalender|n|der;der Kalender;n;-;"agenda ; calendrier";Ich trage den Termin gleich in meinen Kalender ein.;Kalender;;A2;travail;claude;non_verifie;
+obwohl|conj;obwohl;conj;;"bien que ; alors que";Er arbeitet, obwohl er krank ist.;obwohl;;A2;travail;claude;non_verifie;subordonnée : verbe à la fin
+wohnungssuche|n|die;die Wohnungssuche;n;;recherche d'appartement;Die Wohnungssuche in München ist sehr schwierig.;Wohnungssuche;;B1;vie courante;claude;non_verifie;sans pluriel
+gesundheit|n|die;die Gesundheit;n;;santé;Rauchen schadet der Gesundheit.;Gesundheit;;B1;vie courante;claude;non_verifie;sans pluriel
+abteilung|n|die;die Abteilung;n;-en;"service ; département";In welcher Abteilung arbeiten Sie?;Abteilung;;B1;travail;claude;non_verifie;
+bewerbung|n|die;die Bewerbung;n;-en;candidature;Ich habe schon zwanzig Bewerbungen geschrieben.;Bewerbungen;;B1;travail;claude;non_verifie;
+kaution|n|die;die Kaution;n;-en;"caution ; dépôt de garantie";Die Kaution beträgt drei Monatsmieten.;Kaution;;B1;vie courante;claude;non_verifie;
+krankheit|n|die;die Krankheit;n;-en;maladie;Diese Krankheit ist zum Glück nicht ansteckend.;Krankheit;;B1;vie courante;claude;non_verifie;
+personalabteilung|n|die;die Personalabteilung;n;-en;"service du personnel ; ressources humaines";Fragen zum Urlaub klärt die Personalabteilung.;Personalabteilung;;B1;travail;claude;non_verifie;
+vorstellungsgespräch|n|das;das Vorstellungsgespräch;n;-e;entretien d'embauche;Morgen habe ich ein Vorstellungsgespräch bei einer Bank.;Vorstellungsgespräch;;B1;travail;claude;non_verifie;
+nebenkosten|n|die;die Nebenkosten;n;;charges (locatives);Die Miete beträgt 800 Euro plus Nebenkosten.;Nebenkosten;;B1;vie courante;claude;ok;pluriel seulement
+verletzung|n|die;die Verletzung;n;-en;blessure;Die Verletzung am Knie heilt langsam.;Verletzung;;B1;vie courante;claude;non_verifie;
+vorgesetzte|n|der;der Vorgesetzte;n;-n;supérieur (hiérarchique);Mein Vorgesetzter ist diese Woche im Urlaub.;Vorgesetzter;;B1;travail;claude;ok;"se décline comme un adjectif : ein Vorgesetzter ; féminin : die Vorgesetzte"
+stellenanzeige|n|die;die Stellenanzeige;n;-n;"offre d'emploi ; annonce";Ich habe die Stellenanzeige im Internet gesehen.;Stellenanzeige;;B1;travail;claude;non_verifie;
+mietvertrag|n|der;der Mietvertrag;n;¨-e;"bail ; contrat de location";Lesen Sie den Mietvertrag genau durch.;Mietvertrag;;B1;vie courante;claude;non_verifie;
+unfall|n|der;der Unfall;n;¨-e;accident;Bei dem Unfall wurde niemand verletzt.;Unfall;;B1;vie courante;claude;non_verifie;
+team|n|das;das Team;n;-s;équipe;Wir sind ein kleines Team von fünf Leuten.;Team;;B1;travail;claude;non_verifie;
+arbeitgeber|n|der;der Arbeitgeber;n;-;employeur;Mein Arbeitgeber bezahlt mir die Fahrkarte.;Arbeitgeber;;B1;travail;claude;non_verifie;
+umzug|n|der;der Umzug;n;¨-e;déménagement;Beim Umzug haben uns viele Freunde geholfen.;Umzug;;B1;vie courante;claude;non_verifie;
+notaufnahme|n|die;die Notaufnahme;n;-n;urgences (à l'hôpital);Wir mussten nachts in die Notaufnahme.;Notaufnahme;;B1;vie courante;claude;non_verifie;
+projekt|n|das;das Projekt;n;-e;projet;Das Projekt muss bis Ende März fertig sein.;Projekt;;B1;travail;claude;non_verifie;
+arbeitnehmer|n|der;der Arbeitnehmer;n;-;salarié;Alle Arbeitnehmer haben Anspruch auf Urlaub.;Arbeitnehmer;;B1;travail;claude;non_verifie;
+möbel|n|die;die Möbel;n;;meubles;Wir haben die Möbel gebraucht gekauft.;Möbel;;B1;vie courante;claude;non_verifie;"pluriel ; un meuble : das Möbelstück"
+krankmeldung|n|die;die Krankmeldung;n;-en;"arrêt maladie ; avis d'arrêt de travail";Schicken Sie die Krankmeldung bitte an die Personalabteilung.;Krankmeldung;;B1;vie courante;claude;non_verifie;
+tagesordnung|n|die;die Tagesordnung;n;-en;ordre du jour;Was steht heute auf der Tagesordnung?;Tagesordnung;;B1;travail;claude;non_verifie;
+probezeit|n|die;die Probezeit;n;-en;période d'essai;Die Probezeit dauert sechs Monate.;Probezeit;;B1;travail;claude;non_verifie;
+hausmeister|n|der;der Hausmeister;n;-;"gardien ; concierge";Rufen Sie den Hausmeister, die Tür klemmt.;Hausmeister;;B1;vie courante;claude;non_verifie;
+untersuchung|n|die;die Untersuchung;n;-en;"examen (médical) ; enquête";Die Untersuchung dauert nur zehn Minuten.;Untersuchung;;B1;vie courante;claude;non_verifie;
+protokoll|n|das;das Protokoll;n;-e;"compte rendu ; procès-verbal";Wer schreibt heute das Protokoll?;Protokoll;;B1;travail;claude;non_verifie;
+kündigung|n|die;die Kündigung;n;-en;"démission ; licenciement ; résiliation";Er hat gestern seine Kündigung bekommen.;Kündigung;;B1;travail;claude;non_verifie;
+behörde|n|die;die Behörde;n;-n;"administration ; autorité";Für den neuen Pass muss ich zur Behörde.;Behörde;;B1;vie courante;claude;non_verifie;
+allergie|n|die;die Allergie;n;-n;allergie;Ich habe eine Allergie gegen Nüsse.;Allergie;;B1;vie courante;claude;non_verifie;Allergie gegen + accusatif
+bericht|n|der;der Bericht;n;-e;"rapport ; compte rendu";Der Bericht liegt auf Ihrem Schreibtisch.;Bericht;;B1;travail;claude;non_verifie;
+kündigungsfrist|n|die;die Kündigungsfrist;n;-en;délai de préavis;;;;B1;travail;claude;non_verifie;
+amt|n|das;das Amt;n;¨-er;"office ; service administratif ; fonction";Ich muss morgen aufs Amt.;Amt;;B1;vie courante;claude;non_verifie;
+ernährung|n|die;die Ernährung;n;;alimentation;Eine gesunde Ernährung ist wichtig.;Ernährung;;B1;vie courante;claude;non_verifie;sans pluriel
+unterlagen|n|die;die Unterlagen;n;;"documents ; dossier";Bringen Sie bitte alle Unterlagen mit.;Unterlagen;;B1;travail;claude;ok;pluriel seulement
+teilzeit|n|die;die Teilzeit;n;;temps partiel;Seit der Geburt arbeitet sie in Teilzeit.;Teilzeit;;B1;travail;claude;non_verifie;"sans pluriel ; contraire : die Vollzeit"
+antrag|n|der;der Antrag;n;¨-e;"demande (officielle) ; dossier";Den Antrag können Sie auch online stellen.;Antrag;;B1;vie courante;claude;non_verifie;einen Antrag stellen : faire une demande
+gewicht|n|das;das Gewicht;n;-e;poids;Ich möchte etwas Gewicht verlieren.;Gewicht;;B1;vie courante;claude;non_verifie;
+frist|n|die;die Frist;n;-en;"délai ; échéance";Die Frist endet am Freitag.;Frist;;B1;travail;claude;non_verifie;
+gehaltserhöhung|n|die;die Gehaltserhöhung;n;-en;augmentation de salaire;Ich möchte nach einer Gehaltserhöhung fragen.;Gehaltserhöhung;;B1;travail;claude;non_verifie;
+anmeldung|n|die;die Anmeldung;n;-en;"inscription ; déclaration (de domicile) ; accueil";Nach dem Umzug brauchen Sie eine Anmeldung beim Bürgeramt.;Anmeldung;;B1;vie courante;claude;non_verifie;
+reise|n|die;die Reise;n;-n;voyage;Die Reise nach Italien war wunderschön.;Reise;;B1;vie courante;claude;non_verifie;
+zeitplan|n|der;der Zeitplan;n;¨-e;"calendrier ; planning";Wir liegen gut im Zeitplan.;Zeitplan;;B1;travail;claude;non_verifie;
+arbeitsvertrag|n|der;der Arbeitsvertrag;n;¨-e;contrat de travail;;;;B1;travail;claude;non_verifie;
+bescheinigung|n|die;die Bescheinigung;n;-en;"attestation ; certificat";Der Arzt hat mir eine Bescheinigung ausgestellt.;Bescheinigung;;B1;vie courante;claude;non_verifie;
+unterkunft|n|die;die Unterkunft;n;¨-e;"hébergement ; logement";Wir suchen eine günstige Unterkunft am Meer.;Unterkunft;;B1;vie courante;claude;non_verifie;
+rückmeldung|n|die;die Rückmeldung;n;-en;"retour ; réponse";Ich warte noch auf eine Rückmeldung vom Kunden.;Rückmeldung;;B1;travail;claude;non_verifie;
+fortbildung|n|die;die Fortbildung;n;-en;formation continue;Die Firma bezahlt mir eine Fortbildung.;Fortbildung;;B1;travail;claude;non_verifie;
+gebühr|n|die;die Gebühr;n;-en;"frais ; taxe ; redevance";Für den Ausweis zahlt man eine Gebühr.;Gebühr;;B1;vie courante;claude;non_verifie;
+buchung|n|die;die Buchung;n;-en;réservation;Ihre Buchung ist bestätigt.;Buchung;;B1;vie courante;claude;non_verifie;
+vorschlag|n|der;der Vorschlag;n;¨-e;"proposition ; suggestion";Hat jemand einen besseren Vorschlag?;Vorschlag;;B1;travail;claude;non_verifie;
+qualifikation|n|die;die Qualifikation;n;-en;qualification;Für die Stelle fehlt mir noch eine Qualifikation.;Qualifikation;;B1;travail;claude;non_verifie;
+überweisung|n|die;die Überweisung;n;-en;"virement ; lettre d'orientation (médecin)";Ich habe die Überweisung gestern gemacht.;Überweisung;;B1;vie courante;claude;ok;
+gepäck|n|das;das Gepäck;n;;bagages;Wie viel Gepäck darf man mitnehmen?;Gepäck;;B1;vie courante;claude;non_verifie;sans pluriel
+entscheidung|n|die;die Entscheidung;n;-en;décision;Die Entscheidung fällt nächste Woche.;Entscheidung;;B1;travail;claude;non_verifie;
+fähigkeit|n|die;die Fähigkeit;n;-en;"capacité ; aptitude";Teamfähigkeit ist eine wichtige Fähigkeit.;Fähigkeit;;B1;travail;claude;non_verifie;
+versicherung|n|die;die Versicherung;n;-en;assurance;Die Versicherung zahlt den Schaden.;Versicherung;;B1;vie courante;claude;non_verifie;
+sehenswürdigkeit|n|die;die Sehenswürdigkeit;n;-en;"curiosité ; site touristique";Der Dom ist die bekannteste Sehenswürdigkeit der Stadt.;Sehenswürdigkeit;;B1;vie courante;claude;non_verifie;
+verantwortung|n|die;die Verantwortung;n;-en;responsabilité;Sie trägt die Verantwortung für das ganze Team.;Verantwortung;;B1;travail;claude;non_verifie;
+stärke|n|die;die Stärke;n;-n;"point fort ; force";Was sind Ihre Stärken?;Stärken;;B1;travail;claude;non_verifie;
+schaden|n|der;der Schaden;n;¨;"dommage ; dégât";Der Sturm hat großen Schaden angerichtet.;Schaden;;B1;vie courante;claude;ok;
+grenze|n|die;die Grenze;n;-n;"frontière ; limite";Hinter der Grenze beginnt Frankreich.;Grenze;;B1;vie courante;claude;non_verifie;
+vertretung|n|die;die Vertretung;n;-en;"remplacement ; remplaçant ; représentation";Während meines Urlaubs übernimmt Herr Klein die Vertretung.;Vertretung;;B1;travail;claude;non_verifie;
+schwäche|n|die;die Schwäche;n;-n;"point faible ; faiblesse";Ungeduld ist meine größte Schwäche.;Schwäche;;B1;travail;claude;non_verifie;
+geldbörse|n|die;die Geldbörse;n;-n;"porte-monnaie ; portefeuille";;;;B1;vie courante;claude;non_verifie;
+beziehung|n|die;die Beziehung;n;-en;"relation ; liaison";Die beiden haben eine gute Beziehung.;Beziehung;;B1;vie courante;claude;non_verifie;
+dienstplan|n|der;der Dienstplan;n;¨-e;planning de service;;;;B1;travail;claude;non_verifie;
+praktikum|n|das;das Praktikum;n;Praktika;stage;Ich mache ein Praktikum in einer Werbeagentur.;Praktikum;;B1;travail;claude;non_verifie;
+geldautomat|n|der;der Geldautomat;n;-en;distributeur de billets;Wo ist hier der nächste Geldautomat?;Geldautomat;;B1;vie courante;claude;non_verifie;masculin faible : den Geldautomaten
+freundschaft|n|die;die Freundschaft;n;-en;amitié;Unsere Freundschaft ist mir sehr wichtig.;Freundschaft;;B1;vie courante;claude;non_verifie;
+schicht|n|die;die Schicht;n;-en;"équipe (de travail posté) ; poste ; couche";Meine Schicht beginnt um sechs Uhr morgens.;Schicht;;B1;travail;claude;non_verifie;
+betrieb|n|der;der Betrieb;n;-e;"entreprise ; exploitation ; activité";In unserem Betrieb arbeiten vierzig Leute.;Betrieb;;B1;travail;claude;non_verifie;
+bankverbindung|n|die;die Bankverbindung;n;-en;coordonnées bancaires;;;;B1;vie courante;claude;non_verifie;
+streit|n|der;der Streit;n;-e;"dispute ; querelle";Sie hatten Streit wegen des Geldes.;Streit;;B1;vie courante;claude;ok;
+dienstreise|n|die;die Dienstreise;n;-n;"voyage d'affaires ; déplacement professionnel";Nächste Woche bin ich auf Dienstreise in Hamburg.;Dienstreise;;B1;travail;claude;non_verifie;
+unternehmen|n|das;das Unternehmen;n;-;entreprise;Das Unternehmen hat Filialen in ganz Europa.;Unternehmen;;B1;travail;claude;non_verifie;
+paket|n|das;das Paket;n;-e;"colis ; paquet";Das Paket ist heute angekommen.;Paket;;B1;vie courante;claude;non_verifie;
+hochzeit|n|die;die Hochzeit;n;-en;mariage (la fête);Die Hochzeit findet im Juni statt.;Hochzeit;;B1;vie courante;claude;non_verifie;ne pas confondre avec die Ehe (le mariage, l'union)
+telefonkonferenz|n|die;die Telefonkonferenz;n;-en;conférence téléphonique;;;;B1;travail;claude;non_verifie;
+filiale|n|die;die Filiale;n;-n;"succursale ; agence";;;;B1;travail;claude;non_verifie;
+lieferung|n|die;die Lieferung;n;-en;livraison;Die Lieferung dauert drei bis fünf Tage.;Lieferung;;B1;vie courante;claude;non_verifie;
+ehe|n|die;die Ehe;n;-n;mariage (l'union);Ihre Ehe hat dreißig Jahre gehalten.;Ehe;;B1;vie courante;claude;non_verifie;
+abwesenheit|n|die;die Abwesenheit;n;-en;absence;Während meiner Abwesenheit wenden Sie sich bitte an Frau Roth.;Abwesenheit;;B1;travail;claude;non_verifie;
+umsatz|n|der;der Umsatz;n;¨-e;chiffre d'affaires;Der Umsatz ist im letzten Jahr gestiegen.;Umsatz;;B1;travail;claude;non_verifie;
+briefkasten|n|der;der Briefkasten;n;¨;boîte aux lettres;Im Briefkasten lag nur Werbung.;Briefkasten;;B1;vie courante;claude;ok;
+erziehung|n|die;die Erziehung;n;;éducation (des enfants);Die Erziehung der Kinder teilen sie sich.;Erziehung;;B1;vie courante;claude;non_verifie;sans pluriel
+erinnerung|n|die;die Erinnerung;n;-en;"rappel ; souvenir";Ich schicke allen noch eine Erinnerung.;Erinnerung;;B1;travail;claude;non_verifie;
+gewinn|n|der;der Gewinn;n;-e;"bénéfice ; gain";Die Firma macht dieses Jahr wenig Gewinn.;Gewinn;;B1;travail;claude;non_verifie;
+absender|n|der;der Absender;n;-;expéditeur;Auf dem Brief fehlt der Absender.;Absender;;B1;vie courante;claude;non_verifie;
+gefühl|n|das;das Gefühl;n;-e;"sentiment ; sensation";Ich habe ein gutes Gefühl bei dieser Sache.;Gefühl;;B1;vie courante;claude;non_verifie;
+kenntnis|n|die;die Kenntnis;n;-se;connaissances (savoirs);Sie hat sehr gute Kenntnisse in Englisch.;Kenntnisse;;B1;travail;claude;ok;"surtout au pluriel ; souvent en composé : Sprachkenntnisse"
+konkurrenz|n|die;die Konkurrenz;n;;concurrence;Die Konkurrenz ist in dieser Branche sehr groß.;Konkurrenz;;B1;travail;claude;non_verifie;sans pluriel
+empfänger|n|der;der Empfänger;n;-;destinataire;;;;B1;vie courante;claude;non_verifie;
+angst|n|die;die Angst;n;¨-e;"peur ; angoisse";Viele Menschen haben Angst vor dem Fliegen.;Angst;;B1;vie courante;claude;non_verifie;Angst vor + datif
+stress|n|der;der Stress;n;;stress;Vor Weihnachten haben wir immer viel Stress.;Stress;;B1;travail;claude;non_verifie;sans pluriel
+branche|n|die;die Branche;n;-n;secteur (d'activité);In welcher Branche arbeiten Sie?;Branche;;B1;travail;claude;non_verifie;
+reklamation|n|die;die Reklamation;n;-en;réclamation;Ich möchte eine Reklamation machen, das Gerät funktioniert nicht.;Reklamation;;B1;vie courante;claude;non_verifie;
+sorge|n|die;die Sorge;n;-n;"souci ; inquiétude";Mach dir keine Sorgen, das klappt schon.;Sorgen;;B1;vie courante;claude;non_verifie;
+leistung|n|die;die Leistung;n;-en;"performance ; prestation ; rendement";Der Chef ist mit unserer Leistung zufrieden.;Leistung;;B1;travail;claude;non_verifie;
+lieferant|n|der;der Lieferant;n;-en;fournisseur;Der Lieferant hat die Ware zu spät gebracht.;Lieferant;;B1;travail;claude;non_verifie;masculin faible : den Lieferanten
+garantie|n|die;die Garantie;n;-n;garantie;Das Handy hat zwei Jahre Garantie.;Garantie;;B1;vie courante;claude;non_verifie;
+enttäuschung|n|die;die Enttäuschung;n;-en;déception;Das Ergebnis war eine große Enttäuschung.;Enttäuschung;;B1;vie courante;claude;non_verifie;
+erledigen|v;erledigen;v;;"régler ; s'occuper de ; accomplir";Ich erledige das sofort.;erledige;;B1;travail;claude;non_verifie;
+ware|n|die;die Ware;n;-n;marchandise;Die Ware kommt morgen an.;Ware;;B1;travail;claude;non_verifie;
+verbraucher|n|der;der Verbraucher;n;-;consommateur;;;;B1;vie courante;claude;non_verifie;
+laune|n|die;die Laune;n;-n;humeur;Heute hat der Chef gute Laune.;Laune;;B1;vie courante;claude;non_verifie;
+vereinbaren|v;vereinbaren;v;;"convenir (de) ; fixer";Wir haben einen Termin für Dienstag vereinbart.;vereinbart;;B1;travail;claude;non_verifie;
+gewerkschaft|n|die;die Gewerkschaft;n;-en;syndicat;Die Gewerkschaft fordert mehr Lohn.;Gewerkschaft;;B1;travail;claude;non_verifie;
+haushalt|n|der;der Haushalt;n;-e;"ménage ; foyer ; budget";Im Haushalt helfen alle mit.;Haushalt;;B1;vie courante;claude;non_verifie;
+geduld|n|die;die Geduld;n;;patience;Mit kleinen Kindern braucht man viel Geduld.;Geduld;;B1;vie courante;claude;non_verifie;sans pluriel
+absagen|v;absagen;v;;"annuler ; décommander";Leider muss ich das Treffen absagen.;absagen;;B1;travail;claude;non_verifie;
+streik|n|der;der Streik;n;-s;grève;Wegen des Streiks fahren heute keine Züge.;Streiks;;B1;travail;claude;non_verifie;
+sich anmelden|v;sich anmelden;v;;"s'inscrire ; se déclarer";Ich möchte mich für den Kurs anmelden.;anmelden;;B1;vie courante;claude;non_verifie;
+vertrauen|n|das;das Vertrauen;n;;confiance;Ich habe volles Vertrauen in dich.;Vertrauen;;B1;vie courante;claude;non_verifie;"sans pluriel ; Vertrauen in + accusatif"
+zusagen|v;zusagen;v;;"accepter ; confirmer (sa venue)";Fast alle Kollegen haben für die Feier zugesagt.;zugesagt;;B1;travail;claude;non_verifie;
+rentner|n|der;der Rentner;n;-;retraité;Mein Vater ist seit letztem Jahr Rentner.;Rentner;;B1;travail;claude;non_verifie;féminin : die Rentnerin
+sich beschweren|v;sich beschweren;v;;se plaindre;Die Nachbarn haben sich über den Lärm beschwert.;beschwert;;B1;vie courante;claude;non_verifie;sich beschweren über + accusatif
+heiraten|v;heiraten;v;;"se marier ; épouser";Meine Schwester heiratet im Sommer.;heiratet;;B1;vie courante;claude;non_verifie;
+berichten|v;berichten;v;;"rapporter ; faire un compte rendu";Bitte berichten Sie kurz über das Projekt.;berichten;;B1;travail;claude;non_verifie;berichten über + accusatif
+rente|n|die;die Rente;n;-n;"retraite ; pension";Mit 67 geht man in Deutschland in Rente.;Rente;;B1;travail;claude;non_verifie;
+beantragen|v;beantragen;v;;"demander (officiellement) ; faire une demande de";Ich habe ein Visum beantragt.;beantragt;;B1;vie courante;claude;non_verifie;
+sich verlieben|v;sich verlieben;v;;tomber amoureux;Sie hat sich in ihren Kollegen verliebt.;verliebt;;B1;vie courante;claude;non_verifie;sich verlieben in + accusatif
+informieren|v;informieren;v;;informer;Wir informieren Sie, sobald die Ware da ist.;informieren;;B1;travail;claude;non_verifie;
+sich vorstellen|v;sich vorstellen;v;;se présenter;Darf ich mich kurz vorstellen?;vorstellen;;B1;travail;claude;non_verifie;sich (datif) etwas vorstellen : s'imaginer quelque chose
+verlängern|v;verlängern;v;;"prolonger ; renouveler";Mein Pass muss verlängert werden.;verlängert;;B1;vie courante;claude;non_verifie;
+sich trennen|v;sich trennen;v;;se séparer;Nach zehn Jahren haben sie sich getrennt.;getrennt;;B1;vie courante;claude;non_verifie;
+sich melden|v;sich melden;v;;"donner des nouvelles ; se manifester";Ich melde mich morgen bei Ihnen.;melde;;B1;travail;claude;non_verifie;
+einstellen|v;einstellen;v;;"embaucher ; régler";Die Firma stellt dieses Jahr zehn neue Leute ein.;stellt;;B1;travail;claude;non_verifie;
+abbuchen|v;abbuchen;v;;prélever (sur un compte);Die Miete wird jeden Monat automatisch abgebucht.;abgebucht;;B1;vie courante;claude;non_verifie;
+sich verabschieden|v;sich verabschieden;v;;"prendre congé ; dire au revoir";Ich muss mich jetzt leider verabschieden.;verabschieden;;B1;vie courante;claude;non_verifie;sich verabschieden von + datif
+weiterleiten|v;weiterleiten;v;;transférer (un message);Können Sie mir die E-Mail weiterleiten?;weiterleiten;;B1;travail;claude;non_verifie;
+arbeitsmarkt|n|der;der Arbeitsmarkt;n;¨-e;marché du travail;Auf dem Arbeitsmarkt werden Pflegekräfte dringend gesucht.;Arbeitsmarkt;;B1;travail;claude;non_verifie;
+liefern|v;liefern;v;;livrer;Die Möbel werden am Montag geliefert.;geliefert;;B1;vie courante;claude;non_verifie;
+sich freuen|v;sich freuen;v;;"se réjouir ; être content";Ich freue mich auf den Urlaub.;freue;;B1;vie courante;claude;non_verifie;"sich freuen auf (à venir) ; sich freuen über (présent)"
+überprüfen|v;überprüfen;v;;"vérifier ; contrôler";Bitte überprüfen Sie die Zahlen noch einmal.;überprüfen;;B1;travail;claude;non_verifie;
+verhandeln|v;verhandeln;v;;négocier;Wir verhandeln noch über den Preis.;verhandeln;;B1;travail;claude;non_verifie;verhandeln über + accusatif
+sich kümmern|v;sich kümmern;v;;s'occuper (de);Wer kümmert sich um die Katze, wenn ihr weg seid?;kümmert;;B1;vie courante;claude;non_verifie;sich kümmern um + accusatif
+sich ärgern|v;sich ärgern;v;;"s'énerver ; être agacé";Ärgere dich nicht über solche Kleinigkeiten!;Ärgere;;B1;vie courante;claude;non_verifie;sich ärgern über + accusatif
+verbessern|v;verbessern;v;;"améliorer ; corriger";Wir wollen unseren Service verbessern.;verbessern;;B1;travail;claude;non_verifie;
+führen|v;führen;v;;"diriger ; mener ; conduire";Sie führt ein kleines Team.;führt;;B1;travail;claude;non_verifie;
+vermieten|v;vermieten;v;;louer (comme propriétaire);Sie vermieten ihre Wohnung an Studenten.;vermieten;;B1;vie courante;claude;non_verifie;
+sich erholen|v;sich erholen;v;;"se reposer ; se rétablir";Im Urlaub habe ich mich gut erholt.;erholt;;B1;vie courante;claude;non_verifie;
+unterstützen|v;unterstützen;v;;"soutenir ; aider";Die Kollegen haben mich am Anfang sehr unterstützt.;unterstützt;;B1;travail;claude;non_verifie;
+leiten|v;leiten;v;;"diriger ; animer";Wer leitet die Sitzung heute?;leitet;;B1;travail;claude;non_verifie;
+renovieren|v;renovieren;v;;rénover;Die Küche wurde letztes Jahr renoviert.;renoviert;;B1;vie courante;claude;non_verifie;
+buchen|v;buchen;v;;réserver;Wir haben den Flug schon gebucht.;gebucht;;B1;vie courante;claude;non_verifie;
+organisieren|v;organisieren;v;;organiser;Wer organisiert die Weihnachtsfeier?;organisiert;;B1;travail;claude;non_verifie;
+sich weiterbilden|v;sich weiterbilden;v;;"se former ; suivre une formation continue";Ich möchte mich im Bereich Marketing weiterbilden.;weiterbilden;;B1;travail;claude;non_verifie;
+sparen|v;sparen;v;;"économiser ; épargner";Wir sparen für ein neues Auto.;sparen;;B1;vie courante;claude;non_verifie;
+besichtigen|v;besichtigen;v;;visiter (un monument, un logement);Morgen besichtigen wir das Schloss.;besichtigen;;B1;vie courante;claude;non_verifie;
+sich konzentrieren|v;sich konzentrieren;v;;se concentrer;Bei dem Lärm kann ich mich nicht konzentrieren.;konzentrieren;;B1;travail;claude;non_verifie;sich konzentrieren auf + accusatif
+streiken|v;streiken;v;;faire grève;Die Piloten streiken schon den dritten Tag.;streiken;;B1;travail;claude;non_verifie;
+mülltrennung|n|die;die Mülltrennung;n;;tri des déchets;In Deutschland nimmt man die Mülltrennung sehr ernst.;Mülltrennung;;B1;vie courante;claude;non_verifie;sans pluriel
+packen|v;packen;v;;"faire (sa valise) ; emballer";Hast du deinen Koffer schon gepackt?;gepackt;;B1;vie courante;claude;non_verifie;
+vorbereiten|v;vorbereiten;v;;préparer;Ich muss noch die Präsentation vorbereiten.;vorbereiten;;B1;travail;claude;non_verifie;
+befristet|adj;befristet;adj;;à durée déterminée;Mein Vertrag ist auf ein Jahr befristet.;befristet;;B1;travail;claude;non_verifie;contraire : unbefristet
+gebraucht|adj;gebraucht;adj;;"d'occasion ; usagé";Ich habe mein Fahrrad gebraucht gekauft.;gebraucht;;B1;vie courante;claude;non_verifie;
+verletzt|adj;verletzt;adj;;blessé;Zum Glück ist niemand verletzt.;verletzt;;B1;vie courante;claude;non_verifie;
+erreichen|v;erreichen;v;;"joindre ; atteindre";Sie erreichen mich unter dieser Nummer.;erreichen;;B1;travail;claude;non_verifie;
+unbefristet|adj;unbefristet;adj;;à durée indéterminée;Endlich habe ich einen unbefristeten Vertrag!;unbefristeten;;B1;travail;claude;non_verifie;
+zuständig|adj;zuständig;adj;;"compétent ; responsable (de)";Wer ist hier für Anträge zuständig?;zuständig;;B1;vie courante;claude;non_verifie;zuständig für + accusatif
+ansteckend|adj;ansteckend;adj;;contagieux;;;;B1;vie courante;claude;non_verifie;
+verantwortlich|adj;verantwortlich;adj;;responsable;Wer ist für das Projekt verantwortlich?;verantwortlich;;B1;travail;claude;non_verifie;verantwortlich für + accusatif
+berufstätig|adj;berufstätig;adj;;"qui exerce une profession ; actif";Beide Eltern sind berufstätig.;berufstätig;;B1;travail;claude;non_verifie;
+gültig|adj;gültig;adj;;"valable ; valide";Ihr Ausweis ist nicht mehr gültig.;gültig;;B1;vie courante;claude;non_verifie;
+glücklich|adj;glücklich;adj;;heureux;Sie sehen sehr glücklich aus.;glücklich;;B1;vie courante;claude;non_verifie;
+erfolgreich|adj;erfolgreich;adj;;"couronné de succès ; qui réussit";Das Projekt war sehr erfolgreich.;erfolgreich;;B1;travail;claude;non_verifie;
+erfahren|adj;erfahren;adj;;expérimenté;Wir suchen einen erfahrenen Koch.;erfahrenen;;B1;travail;claude;non_verifie;à ne pas confondre avec le verbe erfahren (apprendre)
+ruhig|adj;ruhig;adj;;"calme ; tranquille";Die Wohnung liegt in einer ruhigen Straße.;ruhigen;;B1;vie courante;claude;non_verifie;
+traurig|adj;traurig;adj;;triste;Warum bist du so traurig?;traurig;;B1;vie courante;claude;non_verifie;
+anstrengend|adj;anstrengend;adj;;"fatigant ; éprouvant";Die Woche war sehr anstrengend.;anstrengend;;B1;travail;claude;non_verifie;
+flexibel|adj;flexibel;adj;;flexible;Meine Arbeitszeiten sind ziemlich flexibel.;flexibel;;B1;travail;claude;non_verifie;
+laut|adj;laut;adj;;"bruyant ; fort (son)";Die Straße ist nachts sehr laut.;laut;;B1;vie courante;claude;non_verifie;
+nervös|adj;nervös;adj;;nerveux;Vor der Prüfung war ich sehr nervös.;nervös;;B1;vie courante;claude;non_verifie;
+erreichbar|adj;erreichbar;adj;;"joignable ; accessible";Ab Montag bin ich wieder erreichbar.;erreichbar;;B1;travail;claude;non_verifie;
+geeignet|adj;geeignet;adj;;"approprié ; apte ; adapté";Ich halte sie für die Stelle sehr geeignet.;geeignet;;B1;travail;claude;non_verifie;geeignet für + accusatif
+hell|adj;hell;adj;;"clair ; lumineux";Das Zimmer ist schön hell.;hell;;B1;vie courante;claude;non_verifie;
+eifersüchtig|adj;eifersüchtig;adj;;jaloux;Er ist eifersüchtig auf seinen Bruder.;eifersüchtig;;B1;vie courante;claude;non_verifie;eifersüchtig auf + accusatif
+zuverlässig|adj;zuverlässig;adj;;fiable;Sie ist eine sehr zuverlässige Kollegin.;zuverlässige;;B1;travail;claude;non_verifie;
+körperlich|adj;körperlich;adj;;"physique ; corporel";Die Arbeit auf dem Bau ist körperlich sehr hart.;körperlich;;B1;travail;claude;non_verifie;
+inklusive|prep;inklusive;prep;;"compris ; inclus";Der Preis ist inklusive Frühstück.;inklusive;;B1;vie courante;claude;non_verifie;+ génitif ou sans article
+zufrieden|adj;zufrieden;adj;;"satisfait ; content";Sind Sie mit dem Zimmer zufrieden?;zufrieden;;B1;vie courante;claude;non_verifie;zufrieden mit + datif
+ansprechpartner|n|der;der Ansprechpartner;n;-;"interlocuteur ; personne à contacter";Herr Weber ist Ihr Ansprechpartner für alle Fragen.;Ansprechpartner;;B1;travail;claude;non_verifie;féminin : die Ansprechpartnerin
+selbstbewusst|adj;selbstbewusst;adj;;sûr de soi;Im Gespräch sollten Sie selbstbewusst auftreten.;selbstbewusst;;B1;travail;claude;non_verifie;
+monatlich|adj;monatlich;adj;;"mensuel ; par mois";Die monatlichen Kosten sind zu hoch.;monatlichen;;B1;vie courante;claude;non_verifie;
+überrascht|adj;überrascht;adj;;surpris;Ich war überrascht, wie gut er Deutsch spricht.;überrascht;;B1;vie courante;claude;non_verifie;
+regelmäßig|adj;regelmäßig;adj;;"régulier ; régulièrement";Wir treffen uns regelmäßig zum Mittagessen.;regelmäßig;;B1;travail;claude;non_verifie;
+teamfähig|adj;teamfähig;adj;;qui a l'esprit d'équipe;Wir suchen teamfähige Mitarbeiter.;teamfähige;;B1;travail;claude;non_verifie;
+pro|prep;pro;prep;;par;Das Zimmer kostet 60 Euro pro Nacht.;pro;;B1;vie courante;claude;non_verifie;
+ledig|adj;ledig;adj;;célibataire;Mein Bruder ist noch ledig.;ledig;;B1;vie courante;claude;non_verifie;
+bisher|adv;bisher;adv;;jusqu'à présent;Bisher hat alles gut geklappt.;Bisher;;B1;travail;claude;non_verifie;
+brutto|adv;brutto;adv;;brut;Ich verdiene 3000 Euro brutto.;brutto;;B1;travail;claude;non_verifie;contraire : netto
+rechtzeitig|adv;rechtzeitig;adv;;"à temps ; en temps voulu";Bitte melden Sie sich rechtzeitig an.;rechtzeitig;;B1;vie courante;claude;non_verifie;
+unterwegs|adv;unterwegs;adv;;"en route ; en chemin";Ich bin gerade unterwegs, ich rufe dich später an.;unterwegs;;B1;vie courante;claude;non_verifie;
+inzwischen|adv;inzwischen;adv;;"entre-temps ; désormais";Inzwischen arbeite ich in einer anderen Abteilung.;Inzwischen;;B1;travail;claude;non_verifie;
+netto|adv;netto;adv;;net;Netto bleiben mir etwa 2000 Euro.;Netto;;B1;travail;claude;non_verifie;
+strom|n|der;der Strom;n;;"électricité ; courant";Wir müssen beim Strom mehr sparen.;Strom;;B1;vie courante;claude;non_verifie;sans pluriel au sens d'électricité
+aufregung|n|die;die Aufregung;n;-en;"agitation ; excitation ; émoi";Vor lauter Aufregung konnte ich nicht schlafen.;Aufregung;;B1;vie courante;claude;non_verifie;
+außerdem|adv;außerdem;adv;;"en outre ; de plus";Außerdem brauchen wir noch zwei Stühle.;Außerdem;;B1;travail;claude;non_verifie;
+pension|n|die;die Pension;n;-en;"pension de famille ; retraite (des fonctionnaires) ; pension (de retraite)";Wir übernachten in einer kleinen Pension am See.;Pension;;B1;travail;claude;ok;
+gesellschaft|n|die;die Gesellschaft;n;-en;société;Die Gesellschaft wird immer älter.;Gesellschaft;;B2;vie courante;claude;non_verifie;
+bescheid|n|der;der Bescheid;n;-e;"avis (officiel) ; notification ; réponse";Den Bescheid vom Finanzamt habe ich noch nicht bekommen.;Bescheid;;B2;vie courante;claude;ok;Bescheid sagen : prévenir, tenir au courant
+führungskraft|n|die;die Führungskraft;n;¨-e;"cadre dirigeant ; manager";Gute Führungskräfte hören ihren Mitarbeitern zu.;Führungskräfte;;B2;travail;claude;non_verifie;
+karriere|n|die;die Karriere;n;-n;carrière;Sie hat in der Firma schnell Karriere gemacht.;Karriere;;B2;travail;claude;non_verifie;
+umwelt|n|die;die Umwelt;n;;environnement;Wir sollten mehr für die Umwelt tun.;Umwelt;;B2;vie courante;claude;non_verifie;sans pluriel
+mahnung|n|die;die Mahnung;n;-en;"rappel (de paiement) ; mise en demeure";Wenn Sie nicht zahlen, bekommen Sie eine Mahnung.;Mahnung;;B2;vie courante;claude;non_verifie;
+geschäftsleitung|n|die;die Geschäftsleitung;n;-en;direction (de l'entreprise);Die Geschäftsleitung hat neue Ziele festgelegt.;Geschäftsleitung;;B2;travail;claude;non_verifie;
+beförderung|n|die;die Beförderung;n;-en;"promotion (avancement) ; transport";Nach drei Jahren bekam er eine Beförderung.;Beförderung;;B2;travail;claude;non_verifie;
+klimawandel|n|der;der Klimawandel;n;;changement climatique;Der Klimawandel betrifft uns alle.;Klimawandel;;B2;vie courante;claude;non_verifie;sans pluriel
+widerspruch|n|der;der Widerspruch;n;¨-e;"contradiction ; recours (contre une décision)";Gegen den Bescheid können Sie Widerspruch einlegen.;Widerspruch;;B2;vie courante;claude;non_verifie;
+zuständigkeit|n|die;die Zuständigkeit;n;-en;"compétence ; attribution ; ressort";Das liegt nicht in meiner Zuständigkeit.;Zuständigkeit;;B2;travail;claude;non_verifie;
+laufbahn|n|die;die Laufbahn;n;-en;"carrière ; parcours";Sie hat ihre berufliche Laufbahn als Sekretärin begonnen.;Laufbahn;;B2;travail;claude;non_verifie;
+nachhaltigkeit|n|die;die Nachhaltigkeit;n;;"durabilité ; développement durable";Beim Einkaufen achte ich auf Nachhaltigkeit.;Nachhaltigkeit;;B2;vie courante;claude;non_verifie;sans pluriel
+genehmigung|n|die;die Genehmigung;n;-en;"autorisation ; permis";Für den Umbau braucht man eine Genehmigung.;Genehmigung;;B2;vie courante;claude;non_verifie;
+zielsetzung|n|die;die Zielsetzung;n;-en;"fixation d'objectifs ; objectif";Die Zielsetzung für das nächste Jahr ist klar.;Zielsetzung;;B2;travail;claude;non_verifie;
+weiterbildung|n|die;die Weiterbildung;n;-en;formation continue;Die Weiterbildung findet am Wochenende statt.;Weiterbildung;;B2;travail;claude;non_verifie;
+verbrauch|n|der;der Verbrauch;n;;consommation;Der Verbrauch von Strom ist im Winter höher.;Verbrauch;;B2;vie courante;claude;non_verifie;sans pluriel
+vollmacht|n|die;die Vollmacht;n;-en;procuration;Mit dieser Vollmacht darf meine Frau das Paket abholen.;Vollmacht;;B2;vie courante;claude;non_verifie;
+umsetzung|n|die;die Umsetzung;n;-en;"mise en œuvre ; réalisation";Die Idee ist gut, aber die Umsetzung ist schwierig.;Umsetzung;;B2;travail;claude;non_verifie;
+kompetenz|n|die;die Kompetenz;n;-en;compétence;Soziale Kompetenz ist im Beruf sehr wichtig.;Kompetenz;;B2;travail;claude;non_verifie;
+verschwendung|n|die;die Verschwendung;n;-en;gaspillage;Das ist reine Verschwendung von Lebensmitteln.;Verschwendung;;B2;vie courante;claude;non_verifie;
+anspruch|n|der;der Anspruch;n;¨-e;"droit (à) ; exigence ; prétention";Sie haben Anspruch auf Elterngeld.;Anspruch;;B2;vie courante;claude;non_verifie;Anspruch auf + accusatif
+maßnahme|n|die;die Maßnahme;n;-n;mesure (disposition);Wir müssen sofort Maßnahmen ergreifen.;Maßnahmen;;B2;travail;claude;non_verifie;
+belastbarkeit|n|die;die Belastbarkeit;n;;"résistance au stress ; capacité à tenir la charge";In der Anzeige wird Belastbarkeit verlangt.;Belastbarkeit;;B2;travail;claude;non_verifie;sans pluriel
+herausforderung|n|die;die Herausforderung;n;-en;défi;Der Umzug ins Ausland war eine echte Herausforderung.;Herausforderung;;B2;vie courante;claude;non_verifie;
+steuererklärung|n|die;die Steuererklärung;n;-en;déclaration d'impôts;Die Steuererklärung mache ich jedes Jahr im Mai.;Steuererklärung;;B2;vie courante;claude;non_verifie;
+ablauf|n|der;der Ablauf;n;¨-e;"déroulement ; processus";Ich erkläre Ihnen kurz den Ablauf.;Ablauf;;B2;travail;claude;non_verifie;
+eigeninitiative|n|die;die Eigeninitiative;n;;esprit d'initiative;Wir erwarten von Ihnen viel Eigeninitiative.;Eigeninitiative;;B2;travail;claude;non_verifie;sans pluriel
+voraussetzung|n|die;die Voraussetzung;n;-en;"condition (préalable) ; prérequis";Gute Deutschkenntnisse sind eine Voraussetzung für diese Stelle.;Voraussetzung;;B2;vie courante;claude;non_verifie;
+zuschuss|n|der;der Zuschuss;n;¨-e;"subvention ; aide financière";Die Stadt gibt einen Zuschuss für neue Fenster.;Zuschuss;;B2;vie courante;claude;non_verifie;
+aufwand|n|der;der Aufwand;n;;"effort ; dépense ; investissement (en temps, en argent)";Der Aufwand hat sich gelohnt.;Aufwand;;B2;travail;claude;non_verifie;sans pluriel
+arbeitsbedingungen|n|die;die Arbeitsbedingungen;n;;conditions de travail;Die Arbeitsbedingungen haben sich verbessert.;Arbeitsbedingungen;;B2;travail;claude;ok;pluriel
+zusammenhang|n|der;der Zusammenhang;n;¨-e;"rapport ; lien ; contexte";Ich verstehe den Zusammenhang nicht.;Zusammenhang;;B2;vie courante;claude;non_verifie;
+haftpflichtversicherung|n|die;die Haftpflichtversicherung;n;-en;assurance responsabilité civile;Eine Haftpflichtversicherung sollte jeder haben.;Haftpflichtversicherung;;B2;vie courante;claude;non_verifie;
+priorität|n|die;die Priorität;n;-en;priorité;Dieses Projekt hat höchste Priorität.;Priorität;;B2;travail;claude;non_verifie;
+dienstleistung|n|die;die Dienstleistung;n;-en;service (prestation);Unsere Firma bietet Dienstleistungen rund ums Haus an.;Dienstleistungen;;B2;travail;claude;non_verifie;
+ursache|n|die;die Ursache;n;-n;cause;Die Ursache des Unfalls ist noch unklar.;Ursache;;B2;vie courante;claude;non_verifie;
+vorsorge|n|die;die Vorsorge;n;;"prévention ; prévoyance";Zur Vorsorge gehe ich einmal im Jahr zum Zahnarzt.;Vorsorge;;B2;vie courante;claude;non_verifie;sans pluriel
+auslastung|n|die;die Auslastung;n;;"charge (de travail) ; taux d'occupation";Die Auslastung im Team ist zurzeit sehr hoch.;Auslastung;;B2;travail;claude;ok;sans pluriel
+homeoffice|n|das;das Homeoffice;n;-s;télétravail;Zweimal pro Woche arbeite ich im Homeoffice.;Homeoffice;das Home-Office;B2;travail;claude;ok;
+folge|n|die;die Folge;n;-n;"conséquence ; suite ; épisode";Der Streik hatte schwere Folgen für die Wirtschaft.;Folgen;;B2;vie courante;claude;non_verifie;
+beschwerde|n|die;die Beschwerde;n;-n;"plainte ; réclamation ; (pl.) troubles (de santé)";Wir haben eine schriftliche Beschwerde eingereicht.;Beschwerde;;B2;vie courante;claude;ok;
+engpass|n|der;der Engpass;n;¨-e;"goulot d'étranglement ; pénurie";Wegen eines Engpasses beim Personal verzögert sich das Projekt.;Engpasses;;B2;travail;claude;non_verifie;
+gleitzeit|n|die;die Gleitzeit;n;;horaires flexibles;Dank Gleitzeit kann ich meine Kinder zur Schule bringen.;Gleitzeit;;B2;travail;claude;non_verifie;sans pluriel
+einfluss|n|der;der Einfluss;n;¨-e;influence;Die sozialen Medien haben großen Einfluss auf junge Leute.;Einfluss;;B2;vie courante;claude;non_verifie;Einfluss auf + accusatif
+nebenwirkung|n|die;die Nebenwirkung;n;-en;effet secondaire;Das Medikament hat kaum Nebenwirkungen.;Nebenwirkungen;;B2;vie courante;claude;non_verifie;
+verzögerung|n|die;die Verzögerung;n;-en;"retard ; délai";Wir entschuldigen uns für die Verzögerung.;Verzögerung;;B2;travail;claude;non_verifie;
+arbeitsunfähigkeit|n|die;die Arbeitsunfähigkeit;n;;incapacité de travail;Die Arbeitsunfähigkeit muss der Arzt bescheinigen.;Arbeitsunfähigkeit;;B2;travail;claude;non_verifie;sans pluriel
+meinung|n|die;die Meinung;n;-en;"opinion ; avis";Meiner Meinung nach ist das ein Fehler.;Meinung;;B2;vie courante;claude;non_verifie;
+behandlung|n|die;die Behandlung;n;-en;"traitement ; soins";Die Behandlung dauert mehrere Wochen.;Behandlung;;B2;vie courante;claude;non_verifie;
+absprache|n|die;die Absprache;n;-n;"accord ; concertation";Nach Absprache mit dem Chef dürfen Sie früher gehen.;Absprache;;B2;travail;claude;non_verifie;
+elternzeit|n|die;die Elternzeit;n;-en;congé parental;Mein Mann nimmt sechs Monate Elternzeit.;Elternzeit;;B2;travail;claude;non_verifie;
+auseinandersetzung|n|die;die Auseinandersetzung;n;-en;"dispute ; confrontation ; débat";Es kam zu einer heftigen Auseinandersetzung.;Auseinandersetzung;;B2;vie courante;claude;non_verifie;
+vorbeugung|n|die;die Vorbeugung;n;;prévention;Sport ist die beste Vorbeugung gegen Rückenschmerzen.;Vorbeugung;;B2;vie courante;claude;non_verifie;sans pluriel
+abstimmung|n|die;die Abstimmung;n;-en;"vote ; coordination";Die Abstimmung zwischen den Abteilungen klappt nicht gut.;Abstimmung;;B2;travail;claude;non_verifie;
+mutterschutz|n|der;der Mutterschutz;n;;protection maternelle et infantile;Im Mutterschutz darf sie nicht arbeiten.;Mutterschutz;;B2;travail;claude;ok;"sans pluriel ; congé de maternité : der Mutterschaftsurlaub (-e)"
+vorurteil|n|das;das Vorurteil;n;-e;préjugé;Wir müssen gegen Vorurteile kämpfen.;Vorurteile;;B2;vie courante;claude;non_verifie;
+facharzt|n|der;der Facharzt;n;¨-e;médecin spécialiste;Für die Augen müssen Sie zum Facharzt.;Facharzt;;B2;vie courante;claude;non_verifie;féminin : die Fachärztin
+sitzung|n|die;die Sitzung;n;-en;"séance ; réunion";Die Sitzung wurde auf Donnerstag verschoben.;Sitzung;;B2;travail;claude;non_verifie;
+arbeitslosigkeit|n|die;die Arbeitslosigkeit;n;;chômage;Die Arbeitslosigkeit ist in der Region gesunken.;Arbeitslosigkeit;;B2;travail;claude;non_verifie;sans pluriel
+gleichberechtigung|n|die;die Gleichberechtigung;n;;égalité des droits;Die Gleichberechtigung von Frauen und Männern ist noch nicht erreicht.;Gleichberechtigung;;B2;vie courante;claude;non_verifie;sans pluriel
+erschöpfung|n|die;die Erschöpfung;n;;épuisement;Nach dem Marathon war die Erschöpfung groß.;Erschöpfung;;B2;vie courante;claude;non_verifie;sans pluriel
+teilnehmer|n|der;der Teilnehmer;n;-;participant;Alle Teilnehmer bekommen eine Bescheinigung.;Teilnehmer;;B2;travail;claude;non_verifie;féminin : die Teilnehmerin
+fachkräftemangel|n|der;der Fachkräftemangel;n;;pénurie de main-d'œuvre qualifiée;Viele Firmen leiden unter dem Fachkräftemangel.;Fachkräftemangel;;B2;travail;claude;non_verifie;sans pluriel
+wahl|n|die;die Wahl;n;-en;"élection ; choix";Die nächste Wahl findet im Herbst statt.;Wahl;;B2;vie courante;claude;non_verifie;
+lebensqualität|n|die;die Lebensqualität;n;;qualité de vie;Auf dem Land ist die Lebensqualität oft höher.;Lebensqualität;;B2;vie courante;claude;non_verifie;sans pluriel
+auftrag|n|der;der Auftrag;n;¨-e;"commande ; mission ; mandat";Wir haben einen großen Auftrag bekommen.;Auftrag;;B2;travail;claude;non_verifie;
+fachkraft|n|die;die Fachkraft;n;¨-e;"spécialiste ; travailleur qualifié";In der Pflege fehlen viele Fachkräfte.;Fachkräfte;;B2;travail;claude;non_verifie;
+regierung|n|die;die Regierung;n;-en;gouvernement;Die Regierung hat neue Gesetze beschlossen.;Regierung;;B2;vie courante;claude;non_verifie;
+gewohnheit|n|die;die Gewohnheit;n;-en;habitude;Rauchen ist eine schlechte Gewohnheit.;Gewohnheit;;B2;vie courante;claude;non_verifie;
+auftraggeber|n|der;der Auftraggeber;n;-;"client ; donneur d'ordre";;;;B2;travail;claude;non_verifie;
+stellenbeschreibung|n|die;die Stellenbeschreibung;n;-en;fiche de poste;;;;B2;travail;claude;non_verifie;
+gesetz|n|das;das Gesetz;n;-e;loi;Das neue Gesetz tritt im Januar in Kraft.;Gesetz;;B2;vie courante;claude;non_verifie;
+rücksicht|n|die;die Rücksicht;n;;"égard ; considération";Nimm bitte Rücksicht auf die Nachbarn!;Rücksicht;;B2;vie courante;claude;non_verifie;Rücksicht nehmen auf + accusatif
+anfrage|n|die;die Anfrage;n;-n;demande (de renseignements);Vielen Dank für Ihre Anfrage.;Anfrage;;B2;travail;claude;non_verifie;
+arbeitszeugnis|n|das;das Arbeitszeugnis;n;-se;certificat de travail;Ich habe ein sehr gutes Arbeitszeugnis bekommen.;Arbeitszeugnis;;B2;travail;claude;non_verifie;
+bürger|n|der;der Bürger;n;-;citoyen;Viele Bürger sind mit der Politik unzufrieden.;Bürger;;B2;vie courante;claude;non_verifie;féminin : die Bürgerin
+höflichkeit|n|die;die Höflichkeit;n;-en;politesse;Pünktlichkeit ist eine Form der Höflichkeit.;Höflichkeit;;B2;vie courante;claude;non_verifie;
+kostenvoranschlag|n|der;der Kostenvoranschlag;n;¨-e;devis;Wir brauchen einen Kostenvoranschlag bis Freitag.;Kostenvoranschlag;;B2;travail;claude;non_verifie;
+abfindung|n|die;die Abfindung;n;-en;indemnité de départ;Bei der Kündigung bekam er eine hohe Abfindung.;Abfindung;;B2;travail;claude;non_verifie;
+bevölkerung|n|die;die Bevölkerung;n;-en;population;Ein Drittel der Bevölkerung lebt auf dem Land.;Bevölkerung;;B2;vie courante;claude;non_verifie;
+respekt|n|der;der Respekt;n;;respect;Man sollte allen Menschen mit Respekt begegnen.;Respekt;;B2;vie courante;claude;non_verifie;sans pluriel
+budget|n|das;das Budget;n;-s;budget;Das Budget für dieses Jahr ist schon fast verbraucht.;Budget;;B2;travail;claude;non_verifie;
+tarifvertrag|n|der;der Tarifvertrag;n;¨-e;convention collective;Unser Gehalt richtet sich nach dem Tarifvertrag.;Tarifvertrag;;B2;travail;claude;ok;
+armut|n|die;die Armut;n;;pauvreté;Armut ist auch in reichen Ländern ein Problem.;Armut;;B2;vie courante;claude;non_verifie;sans pluriel
+verlegenheit|n|die;die Verlegenheit;n;-en;"embarras ; gêne";Seine Frage brachte mich in Verlegenheit.;Verlegenheit;;B2;vie courante;claude;non_verifie;
+kosten|n|die;die Kosten;n;;"coûts ; frais";Die Kosten für die Reise übernimmt die Firma.;Kosten;;B2;travail;claude;ok;pluriel seulement
+betriebsrat|n|der;der Betriebsrat;n;¨-e;comité d'entreprise;Der Betriebsrat vertritt die Interessen der Mitarbeiter.;Betriebsrat;;B2;travail;claude;ok;
+wohlstand|n|der;der Wohlstand;n;;"prospérité ; aisance";Der Wohlstand ist ungleich verteilt.;Wohlstand;;B2;vie courante;claude;non_verifie;sans pluriel
+erleichterung|n|die;die Erleichterung;n;-en;"soulagement ; allègement";Die gute Nachricht war eine große Erleichterung.;Erleichterung;;B2;vie courante;claude;non_verifie;
+einsparung|n|die;die Einsparung;n;-en;économie (réduction des dépenses);Die Einsparungen betreffen vor allem die Reisekosten.;Einsparungen;;B2;travail;claude;non_verifie;
+mitbestimmung|n|die;die Mitbestimmung;n;;"représentation du personnel ; cogestion";In deutschen Firmen gibt es eine starke Mitbestimmung.;Mitbestimmung;;B2;travail;claude;ok;sans pluriel
+zeitschrift|n|die;die Zeitschrift;n;-en;"magazine ; revue";Ich lese gern Zeitschriften über Reisen.;Zeitschriften;;B2;vie courante;claude;non_verifie;
+vorwurf|n|der;der Vorwurf;n;¨-e;reproche;Ich mache dir keinen Vorwurf.;Vorwurf;;B2;vie courante;claude;non_verifie;
+kundschaft|n|die;die Kundschaft;n;;clientèle;Unsere Kundschaft ist sehr anspruchsvoll.;Kundschaft;;B2;travail;claude;non_verifie;sans pluriel
+zeitdruck|n|der;der Zeitdruck;n;;"pression du temps ; urgence";Unter Zeitdruck mache ich mehr Fehler.;Zeitdruck;;B2;travail;claude;non_verifie;sans pluriel
+schlagzeile|n|die;die Schlagzeile;n;-n;gros titre;Der Skandal machte sofort Schlagzeilen.;Schlagzeilen;;B2;vie courante;claude;non_verifie;
+missverständnis|n|das;das Missverständnis;n;-se;malentendu;Das war nur ein Missverständnis.;Missverständnis;;B2;vie courante;claude;non_verifie;
+zufriedenheit|n|die;die Zufriedenheit;n;;satisfaction;Die Zufriedenheit der Kunden steht an erster Stelle.;Zufriedenheit;;B2;travail;claude;non_verifie;sans pluriel
+überlastung|n|die;die Überlastung;n;-en;"surcharge ; surmenage";Viele Krankmeldungen haben mit Überlastung zu tun.;Überlastung;;B2;travail;claude;non_verifie;
+werbung|n|die;die Werbung;n;;publicité;Im Fernsehen gibt es zu viel Werbung.;Werbung;;B2;vie courante;claude;non_verifie;sans pluriel
+kompromiss|n|der;der Kompromiss;n;-e;compromis;Am Ende haben wir einen Kompromiss gefunden.;Kompromiss;;B2;vie courante;claude;non_verifie;
+rückfrage|n|die;die Rückfrage;n;-n;demande de précision;Bei Rückfragen stehe ich Ihnen gern zur Verfügung.;Rückfragen;;B2;travail;claude;non_verifie;
+anerkennung|n|die;die Anerkennung;n;-en;reconnaissance;Für seine Arbeit bekommt er wenig Anerkennung.;Anerkennung;;B2;travail;claude;non_verifie;
+datenschutz|n|der;der Datenschutz;n;;protection des données;Der Datenschutz ist in Deutschland streng geregelt.;Datenschutz;;B2;vie courante;claude;non_verifie;sans pluriel
+gelegenheit|n|die;die Gelegenheit;n;-en;occasion;Bei dieser Gelegenheit möchte ich mich bedanken.;Gelegenheit;;B2;vie courante;claude;non_verifie;
+verfügung|n|die;die Verfügung;n;-en;disposition;Ich stehe Ihnen jederzeit zur Verfügung.;Verfügung;;B2;travail;claude;non_verifie;zur Verfügung stehen : être à disposition
+wertschätzung|n|die;die Wertschätzung;n;;"estime ; considération";Ein kleines Lob zeigt Wertschätzung.;Wertschätzung;;B2;travail;claude;non_verifie;sans pluriel
+sicherheit|n|die;die Sicherheit;n;-en;"sécurité ; certitude";Die Sicherheit der Kinder geht vor.;Sicherheit;;B2;vie courante;claude;non_verifie;
+ausrede|n|die;die Ausrede;n;-n;"excuse ; prétexte";Das ist doch nur eine Ausrede!;Ausrede;;B2;vie courante;claude;non_verifie;
+koordinieren|v;koordinieren;v;;coordonner;Sie koordiniert die Arbeit der drei Teams.;koordiniert;;B2;travail;claude;non_verifie;
+lob|n|das;das Lob;n;-e;"éloge ; compliment";Danke für das Lob!;Lob;;B2;travail;claude;ok;au tennis : der Lob (-s), le lob
+ehrenamt|n|das;das Ehrenamt;n;¨-er;"bénévolat ; fonction bénévole";Sie engagiert sich im Ehrenamt für Flüchtlinge.;Ehrenamt;;B2;vie courante;claude;non_verifie;
+neugier|n|die;die Neugier;n;;curiosité;Aus Neugier habe ich das Paket geöffnet.;Neugier;;B2;vie courante;claude;non_verifie;sans pluriel
+delegieren|v;delegieren;v;;déléguer;Eine gute Chefin kann Aufgaben delegieren.;delegieren;;B2;travail;claude;non_verifie;
+kritik|n|die;die Kritik;n;-en;critique;Sie kann gut mit Kritik umgehen.;Kritik;;B2;travail;claude;non_verifie;
+diskutieren|v;diskutieren;v;;"discuter ; débattre";Wir haben lange über das Thema diskutiert.;diskutiert;;B2;vie courante;claude;non_verifie;diskutieren über + accusatif
+sich gewöhnen|v;sich gewöhnen;v;;s'habituer;Ich habe mich an das kalte Wetter gewöhnt.;gewöhnt;;B2;vie courante;claude;non_verifie;sich gewöhnen an + accusatif
+umsetzen|v;umsetzen;v;;"mettre en œuvre ; réaliser";Wir müssen die neuen Regeln schnell umsetzen.;umsetzen;;B2;travail;claude;non_verifie;
+ergebnis|n|das;das Ergebnis;n;-se;résultat;Das Ergebnis der Umfrage ist eindeutig.;Ergebnis;;B2;travail;claude;non_verifie;
+behaupten|v;behaupten;v;;"affirmer ; prétendre";Er behauptet, dass er nichts davon wusste.;behauptet;;B2;vie courante;claude;non_verifie;
+sich einigen|v;sich einigen;v;;se mettre d'accord;Wir haben uns auf einen Termin geeinigt.;geeinigt;;B2;vie courante;claude;non_verifie;sich einigen auf + accusatif
+festlegen|v;festlegen;v;;"fixer ; définir";Wir sollten zuerst die Ziele festlegen.;festlegen;;B2;travail;claude;non_verifie;
+erfolg|n|der;der Erfolg;n;-e;"succès ; réussite";Ich wünsche Ihnen viel Erfolg!;Erfolg;;B2;travail;claude;non_verifie;
+zweifeln|v;zweifeln;v;;douter;Ich zweifle nicht an deiner Ehrlichkeit.;zweifle;;B2;vie courante;claude;non_verifie;zweifeln an + datif
+berücksichtigen|v;berücksichtigen;v;;"tenir compte de ; prendre en considération";Bitte berücksichtigen Sie auch die Kosten.;berücksichtigen;;B2;vie courante;claude;non_verifie;
+sich verzögern|v;sich verzögern;v;;"prendre du retard ; être retardé";Die Lieferung verzögert sich um eine Woche.;verzögert;;B2;travail;claude;non_verifie;
+misserfolg|n|der;der Misserfolg;n;-e;échec;;;;B2;travail;claude;non_verifie;
+sich engagieren|v;sich engagieren;v;;"s'engager ; s'investir";Sie engagiert sich für den Umweltschutz.;engagiert;;B2;vie courante;claude;non_verifie;sich engagieren für + accusatif
+beantworten|v;beantworten;v;;répondre à;Ich kann Ihre Frage leider nicht beantworten.;beantworten;;B2;vie courante;claude;non_verifie;+ accusatif, sans préposition
+klären|v;klären;v;;"clarifier ; régler";Diese Frage müssen wir noch mit der Chefin klären.;klären;;B2;travail;claude;non_verifie;
+sich bewähren|v;sich bewähren;v;;faire ses preuves;Die neue Methode hat sich bewährt.;bewährt;;B2;travail;claude;non_verifie;
+verbrauchen|v;verbrauchen;v;;consommer;Das alte Auto verbraucht zu viel Benzin.;verbraucht;;B2;vie courante;claude;non_verifie;
+sich bedanken|v;sich bedanken;v;;remercier;Ich möchte mich herzlich für Ihre Hilfe bedanken.;bedanken;;B2;vie courante;claude;non_verifie;sich bedanken für + accusatif
+sich abstimmen|v;sich abstimmen;v;;"se concerter ; se coordonner";Wir müssen uns noch mit dem Vertrieb abstimmen.;abstimmen;;B2;travail;claude;non_verifie;sich abstimmen mit + datif
+sich durchsetzen|v;sich durchsetzen;v;;s'imposer;Am Ende hat sich die bessere Idee durchgesetzt.;durchgesetzt;;B2;travail;claude;non_verifie;
+verschwenden|v;verschwenden;v;;gaspiller;Wir sollten kein Wasser verschwenden.;verschwenden;;B2;vie courante;claude;non_verifie;
+sich entschuldigen|v;sich entschuldigen;v;;s'excuser;Er hat sich für die Verspätung entschuldigt.;entschuldigt;;B2;vie courante;claude;non_verifie;sich entschuldigen für + accusatif
+beurteilen|v;beurteilen;v;;"juger ; évaluer";Das kann ich noch nicht beurteilen.;beurteilen;;B2;travail;claude;non_verifie;
+sich spezialisieren|v;sich spezialisieren;v;;se spécialiser;Sie hat sich auf Arbeitsrecht spezialisiert.;spezialisiert;;B2;travail;claude;non_verifie;sich spezialisieren auf + accusatif
+fördern|v;fördern;v;;"encourager ; promouvoir ; subventionner";Die Stadt fördert den Radverkehr.;fördert;;B2;vie courante;claude;non_verifie;
+vermuten|v;vermuten;v;;"supposer ; présumer";Ich vermute, dass sie krank ist.;vermute;;B2;vie courante;claude;non_verifie;
+bewältigen|v;bewältigen;v;;"venir à bout de ; maîtriser";Wie sollen wir diese Menge an Arbeit bewältigen?;bewältigen;;B2;travail;claude;non_verifie;
+sich einarbeiten|v;sich einarbeiten;v;;"se familiariser (avec un poste) ; se mettre au courant";Ich brauche noch Zeit, um mich einzuarbeiten.;einzuarbeiten;;B2;travail;claude;non_verifie;
+verursachen|v;verursachen;v;;"causer ; provoquer";Der Sturm hat große Schäden verursacht.;verursacht;;B2;vie courante;claude;non_verifie;
+überzeugen|v;überzeugen;v;;convaincre;Seine Argumente haben mich überzeugt.;überzeugt;;B2;vie courante;claude;non_verifie;
+sich lohnen|v;sich lohnen;v;;"valoir la peine ; être rentable";Die Mühe hat sich gelohnt.;gelohnt;;B2;travail;claude;non_verifie;
+kritisieren|v;kritisieren;v;;critiquer;Der Kunde hat unseren Service kritisiert.;kritisiert;;B2;travail;claude;non_verifie;
+sich auseinandersetzen|v;sich auseinandersetzen;v;;"se confronter (à) ; étudier en profondeur";Wir müssen uns mit diesem Problem auseinandersetzen.;auseinandersetzen;;B2;vie courante;claude;non_verifie;sich auseinandersetzen mit + datif
+erwähnen|v;erwähnen;v;;mentionner;Sie hat ihren Umzug gar nicht erwähnt.;erwähnt;;B2;vie courante;claude;non_verifie;
+ermöglichen|v;ermöglichen;v;;"permettre ; rendre possible";Das neue Programm ermöglicht schnellere Abläufe.;ermöglicht;;B2;travail;claude;non_verifie;
+loben|v;loben;v;;"féliciter ; faire l'éloge de";Die Chefin hat das ganze Team gelobt.;gelobt;;B2;travail;claude;non_verifie;
+nachhaltig|adj;nachhaltig;adj;;"durable ; écologique";Wir wollen nachhaltiger leben.;nachhaltiger;;B2;vie courante;claude;non_verifie;
+verzichten|v;verzichten;v;;"renoncer (à) ; se passer (de)";Auf Zucker kann ich gut verzichten.;verzichten;;B2;vie courante;claude;non_verifie;verzichten auf + accusatif
+effizient|adj;effizient;adj;;efficace;Wir müssen effizienter arbeiten.;effizienter;;B2;travail;claude;non_verifie;
+motivieren|v;motivieren;v;;motiver;Wie kann man die Mitarbeiter besser motivieren?;motivieren;;B2;travail;claude;non_verifie;
+umweltfreundlich|adj;umweltfreundlich;adj;;"écologique ; respectueux de l'environnement";Das Fahrrad ist das umweltfreundlichste Verkehrsmittel.;umweltfreundlichste;;B2;vie courante;claude;non_verifie;
+sich beschäftigen|v;sich beschäftigen;v;;"s'occuper (de) ; s'intéresser (à)";Ich beschäftige mich gern mit Geschichte.;beschäftige;;B2;vie courante;claude;non_verifie;sich beschäftigen mit + datif
+aufwendig|adj;aufwendig;adj;;"coûteux (en temps, en effort) ; complexe";Die Reparatur ist sehr aufwendig.;aufwendig;;B2;travail;claude;non_verifie;
+überfordern|v;überfordern;v;;"surmener ; exiger trop de";Die neue Aufgabe überfordert mich.;überfordert;;B2;travail;claude;non_verifie;
+gerecht|adj;gerecht;adj;;"juste ; équitable";Ist das wirklich gerecht?;gerecht;;B2;vie courante;claude;non_verifie;contraire : ungerecht
+rücksichtsvoll|adj;rücksichtsvoll;adj;;"prévenant ; respectueux des autres";Er ist ein sehr rücksichtsvoller Autofahrer.;rücksichtsvoller;;B2;vie courante;claude;non_verifie;
+vorrangig|adj;vorrangig;adj;;"prioritaire ; en priorité";Diese Aufgabe ist vorrangig zu erledigen.;vorrangig;;B2;travail;claude;non_verifie;
+beruflich|adj;beruflich;adj;;"professionnel ; pour le travail";Ich bin beruflich viel unterwegs.;beruflich;;B2;travail;claude;non_verifie;
+umstritten|adj;umstritten;adj;;controversé;Die neue Regel ist sehr umstritten.;umstritten;;B2;vie courante;claude;non_verifie;
+peinlich|adj;peinlich;adj;;"gênant ; embarrassant";Das war mir total peinlich.;peinlich;;B2;vie courante;claude;non_verifie;
+sachlich|adj;sachlich;adj;;"objectif ; factuel";Bitte bleiben Sie sachlich!;sachlich;;B2;travail;claude;non_verifie;
+anspruchsvoll|adj;anspruchsvoll;adj;;"exigeant ; ambitieux";Die Stelle ist sehr anspruchsvoll.;anspruchsvoll;;B2;travail;claude;non_verifie;
+öffentlich|adj;öffentlich;adj;;public;Rauchen ist in öffentlichen Gebäuden verboten.;öffentlichen;;B2;vie courante;claude;non_verifie;
+erleichtert|adj;erleichtert;adj;;soulagé;Ich bin erleichtert, dass alles gut gegangen ist.;erleichtert;;B2;vie courante;claude;non_verifie;
+verbindlich|adj;verbindlich;adj;;"ferme ; qui engage ; obligatoire";Die Anmeldung ist verbindlich.;verbindlich;;B2;travail;claude;non_verifie;
+belastbar|adj;belastbar;adj;;résistant (au stress);Wir suchen eine belastbare Kollegin.;belastbare;;B2;travail;claude;non_verifie;
+gesellschaftlich|adj;gesellschaftlich;adj;;"social ; de société";Das ist ein gesellschaftliches Problem.;gesellschaftliches;;B2;vie courante;claude;non_verifie;
+neugierig|adj;neugierig;adj;;curieux;Ich bin neugierig, wie das Ende ist.;neugierig;;B2;vie courante;claude;non_verifie;
+vertraulich|adj;vertraulich;adj;;confidentiel;Diese Informationen sind streng vertraulich.;vertraulich;;B2;travail;claude;non_verifie;
+kompetent|adj;kompetent;adj;;compétent;Die Beratung war sehr kompetent.;kompetent;;B2;travail;claude;non_verifie;
+deutlich|adj;deutlich;adj;;"clair ; net ; nettement";Die Preise sind deutlich gestiegen.;deutlich;;B2;vie courante;claude;non_verifie;
+ehrlich|adj;ehrlich;adj;;"honnête ; franc";Ehrlich gesagt habe ich keine Lust.;Ehrlich;;B2;vie courante;claude;non_verifie;
+zeitnah|adj;zeitnah;adj;;"rapidement ; dans les meilleurs délais";Wir melden uns zeitnah bei Ihnen.;zeitnah;;B2;travail;claude;ok;
+motiviert|adj;motiviert;adj;;motivé;Das Team ist hoch motiviert.;motiviert;;B2;travail;claude;non_verifie;
+zunehmend|adv;zunehmend;adv;;de plus en plus;Das Wetter wird zunehmend extremer.;zunehmend;;B2;vie courante;claude;non_verifie;
+vorsichtig|adj;vorsichtig;adj;;prudent;Sei vorsichtig, die Straße ist glatt!;vorsichtig;;B2;vie courante;claude;non_verifie;
+termingerecht|adj;termingerecht;adj;;dans les délais;Die Ware wurde termingerecht geliefert.;termingerecht;;B2;travail;claude;non_verifie;
+gestresst|adj;gestresst;adj;;stressé;Vor den Feiertagen sind alle gestresst.;gestresst;;B2;travail;claude;non_verifie;
+allerdings|adv;allerdings;adv;;"toutefois ; cependant ; certes";Das Hotel war schön, allerdings sehr teuer.;allerdings;;B2;vie courante;claude;non_verifie;
+unabhängig|adj;unabhängig;adj;;indépendant;Sie wollte finanziell unabhängig sein.;unabhängig;;B2;vie courante;claude;non_verifie;unabhängig von + datif
+bezüglich|prep;bezüglich;prep;;"concernant ; au sujet de";Bezüglich Ihrer Anfrage kann ich Ihnen Folgendes mitteilen.;Bezüglich;;B2;travail;claude;non_verifie;+ génitif
+eigenverantwortlich|adj;eigenverantwortlich;adj;;"de manière autonome ; sous sa propre responsabilité";Bei uns arbeiten Sie eigenverantwortlich.;eigenverantwortlich;;B2;travail;claude;non_verifie;
+dennoch|adv;dennoch;adv;;"néanmoins ; pourtant";Es war schwierig, dennoch haben wir es geschafft.;dennoch;;B2;vie courante;claude;non_verifie;
+vorübergehend|adj;vorübergehend;adj;;"temporaire ; provisoirement";Das Geschäft ist vorübergehend geschlossen.;vorübergehend;;B2;vie courante;claude;non_verifie;
+gegebenenfalls|adv;gegebenenfalls;adv;;le cas échéant;Gegebenenfalls müssen wir den Termin verschieben.;Gegebenenfalls;;B2;travail;claude;non_verifie;abréviation : ggf.
+leistungsfähig|adj;leistungsfähig;adj;;"performant ; efficace";;;;B2;travail;claude;non_verifie;
+im gegenteil|expr;im Gegenteil;expr;;au contraire;Ich bin nicht müde, im Gegenteil!;im Gegenteil;;B2;vie courante;claude;non_verifie;
+ausreichend|adj;ausreichend;adj;;suffisant;Wir haben ausreichend Zeit für die Pause.;ausreichend;;B2;vie courante;claude;non_verifie;
+hinsichtlich|prep;hinsichtlich;prep;;en ce qui concerne;Hinsichtlich der Kosten gibt es noch Fragen.;Hinsichtlich;;B2;travail;claude;non_verifie;+ génitif
+hauptberuflich|adj;hauptberuflich;adj;;à titre principal (activité);Er ist hauptberuflich Lehrer und schreibt nebenbei Bücher.;hauptberuflich;;B2;travail;claude;non_verifie;contraire : nebenberuflich
+umfrage|n|die;die Umfrage;n;-n;"sondage ; enquête";Laut einer Umfrage fahren immer mehr Leute Rad.;Umfrage;;B2;vie courante;claude;non_verifie;
+verpflichtung|n|die;die Verpflichtung;n;-en;"obligation ; engagement";Ich habe familiäre Verpflichtungen am Wochenende.;Verpflichtungen;;B2;vie courante;claude;non_verifie;
+vertrieb|n|der;der Vertrieb;n;-e;"service commercial ; distribution ; vente";Sie arbeitet seit fünf Jahren im Vertrieb.;Vertrieb;;B2;travail;claude;non_verifie;
+nebenbei|adv;nebenbei;adv;;"à côté ; en passant";Nebenbei arbeitet sie als Übersetzerin.;Nebenbei;;B2;travail;claude;non_verifie;
+gepflogenheit|n|die;die Gepflogenheit;n;-en;"usage ; coutume ; habitude";Er kennt die örtlichen Gepflogenheiten noch nicht.;Gepflogenheiten;;C1;vie courante;claude;non_verifie;
+zugeständnis|n|das;das Zugeständnis;n;-se;concession;Beide Seiten mussten Zugeständnisse machen.;Zugeständnisse;;C1;vie courante;claude;non_verifie;
+federführung|n|die;die Federführung;n;;"direction ; responsabilité (d'un dossier) ; compétence (d'une administration)";Das Projekt steht unter der Federführung der Marketingabteilung.;Federführung;;C1;travail;claude;ok;sans pluriel
+geschäftsführung|n|die;die Geschäftsführung;n;-en;"direction générale ; gérance";Die Geschäftsführung hat einer Gehaltserhöhung zugestimmt.;Geschäftsführung;;C1;travail;claude;non_verifie;
+befangenheit|n|die;die Befangenheit;n;;"gêne ; timidité ; partialité";Ihre anfängliche Befangenheit legte sich schnell.;Befangenheit;;C1;vie courante;claude;non_verifie;sans pluriel
+sachverhalt|n|der;der Sachverhalt;n;-e;"faits ; état des choses";Bitte schildern Sie kurz den Sachverhalt.;Sachverhalt;;C1;vie courante;claude;non_verifie;
+rücksprache|n|die;die Rücksprache;n;-n;"concertation ; consultation";Nach Rücksprache mit meiner Vorgesetzten kann ich Ihnen zusagen.;Rücksprache;;C1;travail;claude;non_verifie;Rücksprache halten mit + datif
+umstrukturierung|n|die;die Umstrukturierung;n;-en;restructuration;Bei der Umstrukturierung wurden zwei Abteilungen zusammengelegt.;Umstrukturierung;;C1;travail;claude;non_verifie;
+zurückhaltung|n|die;die Zurückhaltung;n;;"réserve ; retenue";Bei diesem Thema übt sie große Zurückhaltung.;Zurückhaltung;;C1;vie courante;claude;non_verifie;sans pluriel
+tragweite|n|die;die Tragweite;n;;"portée ; ampleur";Die Tragweite dieser Entscheidung ist noch nicht absehbar.;Tragweite;;C1;vie courante;claude;non_verifie;sans pluriel
+stellungnahme|n|die;die Stellungnahme;n;-n;"prise de position ; avis";Wir bitten um eine schriftliche Stellungnahme bis Montag.;Stellungnahme;;C1;travail;claude;non_verifie;
+stellenabbau|n|der;der Stellenabbau;n;;suppression d'emplois;Die Gewerkschaft protestiert gegen den geplanten Stellenabbau.;Stellenabbau;;C1;travail;claude;non_verifie;sans pluriel
+gelassenheit|n|die;die Gelassenheit;n;;"sérénité ; calme";Sie nahm die schlechte Nachricht mit erstaunlicher Gelassenheit auf.;Gelassenheit;;C1;vie courante;claude;non_verifie;sans pluriel
+missstand|n|der;der Missstand;n;¨-e;"abus ; situation déplorable";Die Zeitung deckte zahlreiche Missstände auf.;Missstände;;C1;vie courante;claude;non_verifie;
+sachstand|n|der;der Sachstand;n;;état d'avancement;Können Sie mich kurz über den Sachstand informieren?;Sachstand;;C1;travail;claude;ok;sans pluriel
+kurzarbeit|n|die;die Kurzarbeit;n;;chômage partiel;Während der Krise waren viele Beschäftigte in Kurzarbeit.;Kurzarbeit;;C1;travail;claude;non_verifie;sans pluriel
+genugtuung|n|die;die Genugtuung;n;;"satisfaction ; réparation (morale)";Mit Genugtuung stellte er fest, dass er recht hatte.;Genugtuung;;C1;vie courante;claude;non_verifie;sans pluriel
+werdegang|n|der;der Werdegang;n;¨-e;"parcours ; évolution";Erzählen Sie uns etwas über Ihren Werdegang.;Werdegang;;C1;vie courante;claude;non_verifie;
+machbarkeit|n|die;die Machbarkeit;n;;faisabilité;Zuerst prüfen wir die Machbarkeit des Projekts.;Machbarkeit;;C1;travail;claude;non_verifie;sans pluriel
+belegschaft|n|die;die Belegschaft;n;-en;"personnel ; effectif";Die gesamte Belegschaft wurde zur Versammlung eingeladen.;Belegschaft;;C1;travail;claude;non_verifie;
+unbehagen|n|das;das Unbehagen;n;;"malaise ; gêne";Der Gedanke an die Operation bereitet mir Unbehagen.;Unbehagen;;C1;vie courante;claude;non_verifie;sans pluriel
+zwiespalt|n|der;der Zwiespalt;n;-e;"dilemme ; conflit intérieur";Ich befinde mich in einem echten Zwiespalt.;Zwiespalt;;C1;vie courante;claude;non_verifie;
+handlungsbedarf|n|der;der Handlungsbedarf;n;;nécessité d'agir;Hier besteht dringender Handlungsbedarf.;Handlungsbedarf;;C1;travail;claude;non_verifie;sans pluriel
+beschäftigte|n|der;der Beschäftigte;n;-n;"salarié ; employé";Die Beschäftigten fordern bessere Arbeitsbedingungen.;Beschäftigten;;C1;travail;claude;ok;"se décline comme un adjectif ; féminin : die Beschäftigte"
+ratlosigkeit|n|die;die Ratlosigkeit;n;;"perplexité ; désarroi";In seinem Gesicht stand Ratlosigkeit.;Ratlosigkeit;;C1;vie courante;claude;non_verifie;sans pluriel
+spannungsfeld|n|das;das Spannungsfeld;n;-er;champ de tensions;Die Arbeit bewegt sich im Spannungsfeld zwischen Freiheit und Sicherheit.;Spannungsfeld;;C1;vie courante;claude;non_verifie;
+spielraum|n|der;der Spielraum;n;¨-e;marge de manœuvre;Beim Preis haben wir kaum noch Spielraum.;Spielraum;;C1;travail;claude;non_verifie;
+fluktuation|n|die;die Fluktuation;n;-en;rotation du personnel;Die hohe Fluktuation kostet die Firma viel Geld.;Fluktuation;;C1;travail;claude;non_verifie;
+wehmut|n|die;die Wehmut;n;;"mélancolie ; nostalgie";Mit Wehmut denke ich an meine Kindheit zurück.;Wehmut;;C1;vie courante;claude;non_verifie;sans pluriel
+wechselwirkung|n|die;die Wechselwirkung;n;-en;interaction;Zwischen Ernährung und Schlaf gibt es eine Wechselwirkung.;Wechselwirkung;;C1;vie courante;claude;non_verifie;
+zielvereinbarung|n|die;die Zielvereinbarung;n;-en;accord sur les objectifs;Einmal im Jahr wird eine Zielvereinbarung getroffen.;Zielvereinbarung;;C1;travail;claude;non_verifie;
+einarbeitung|n|die;die Einarbeitung;n;-en;"période d'intégration ; formation au poste";Die Einarbeitung neuer Kollegen dauert etwa drei Monate.;Einarbeitung;;C1;travail;claude;non_verifie;
+eitelkeit|n|die;die Eitelkeit;n;-en;vanité;Aus Eitelkeit trägt er seine Brille nicht.;Eitelkeit;;C1;vie courante;claude;non_verifie;
+gratwanderung|n|die;die Gratwanderung;n;-en;"ligne de crête ; corde raide (au figuré)";Humor im Beruf ist immer eine Gratwanderung.;Gratwanderung;;C1;vie courante;claude;ok;eine Gratwanderung machen : marcher sur la corde raide
+rechenschaft|n|die;die Rechenschaft;n;;compte (à rendre);Er muss der Geschäftsführung Rechenschaft ablegen.;Rechenschaft;;C1;travail;claude;non_verifie;"sans pluriel ; Rechenschaft ablegen : rendre des comptes"
+mitarbeiterbindung|n|die;die Mitarbeiterbindung;n;;fidélisation des salariés;;;;C1;travail;claude;non_verifie;
+kränkung|n|die;die Kränkung;n;-en;"offense ; vexation";Die Bemerkung war für sie eine tiefe Kränkung.;Kränkung;;C1;vie courante;claude;non_verifie;
+begebenheit|n|die;die Begebenheit;n;-en;"événement ; fait";Der Film beruht auf einer wahren Begebenheit.;Begebenheit;;C1;vie courante;claude;non_verifie;
+befugnis|n|die;die Befugnis;n;-se;"pouvoir ; habilitation";Dazu fehlt mir leider die Befugnis.;Befugnis;;C1;travail;claude;non_verifie;
+quereinsteiger|n|der;der Quereinsteiger;n;-;personne en reconversion;Als Quereinsteiger hatte er es am Anfang schwer.;Quereinsteiger;;C1;travail;claude;non_verifie;féminin : die Quereinsteigerin
+nachsicht|n|die;die Nachsicht;n;;indulgence;Ich bitte um Ihre Nachsicht.;Nachsicht;;C1;vie courante;claude;non_verifie;sans pluriel
+umbruch|n|der;der Umbruch;n;¨-e;"bouleversement ; mutation";Die Region befindet sich in einem tiefen Umbruch.;Umbruch;;C1;vie courante;claude;non_verifie;
+gewährleistung|n|die;die Gewährleistung;n;-en;garantie (légale);Die Gewährleistung für das Gerät beträgt zwei Jahre.;Gewährleistung;;C1;travail;claude;non_verifie;
+ellenbogengesellschaft|n|die;die Ellenbogengesellschaft;n;-en;société où règne le chacun pour soi;;;;C1;travail;claude;non_verifie;
+verbundenheit|n|die;die Verbundenheit;n;;"attachement ; solidarité";Wir spüren eine tiefe Verbundenheit mit unserer Heimat.;Verbundenheit;;C1;vie courante;claude;non_verifie;sans pluriel
+wandel|n|der;der Wandel;n;;"changement ; évolution";Der demografische Wandel stellt uns vor große Aufgaben.;Wandel;;C1;vie courante;claude;non_verifie;sans pluriel
+haftung|n|die;die Haftung;n;-en;responsabilité (juridique);Für Schäden übernehmen wir keine Haftung.;Haftung;;C1;travail;claude;non_verifie;
+betriebsklima|n|das;das Betriebsklima;n;;ambiance de travail;Das Betriebsklima hat sich deutlich verbessert.;Betriebsklima;;C1;travail;claude;non_verifie;sans pluriel
+zerwürfnis|n|das;das Zerwürfnis;n;-se;"brouille ; rupture";Nach dem Zerwürfnis sprachen die Brüder jahrelang nicht miteinander.;Zerwürfnis;;C1;vie courante;claude;non_verifie;
+teilhabe|n|die;die Teilhabe;n;;participation;Die Teilhabe aller Bürger am kulturellen Leben ist wichtig.;Teilhabe;;C1;vie courante;claude;ok;sans pluriel
+interessenkonflikt|n|der;der Interessenkonflikt;n;-e;conflit d'intérêts;Bei diesem Auftrag gibt es einen Interessenkonflikt.;Interessenkonflikt;;C1;travail;claude;non_verifie;
+mobbing|n|das;das Mobbing;n;;harcèlement moral;Mobbing am Arbeitsplatz ist leider kein Einzelfall.;Mobbing;;C1;travail;claude;non_verifie;sans pluriel
+versöhnung|n|die;die Versöhnung;n;-en;réconciliation;Zu Weihnachten kam es endlich zur Versöhnung.;Versöhnung;;C1;vie courante;claude;non_verifie;
+zivilcourage|n|die;die Zivilcourage;n;;courage civique;Er hat Zivilcourage gezeigt und der Frau geholfen.;Zivilcourage;;C1;vie courante;claude;non_verifie;sans pluriel
+sorgfalt|n|die;die Sorgfalt;n;;"soin ; minutie";Diese Arbeit verlangt große Sorgfalt.;Sorgfalt;;C1;travail;claude;non_verifie;sans pluriel
+burn-out|n|der;der Burn-out;n;-s;"épuisement physique et moral ; burn-out";Nach Jahren voller Überstunden hatte sie einen Burn-out.;Burn-out;der Burnout;C1;travail;claude;ok;das Burnout : crise d'ébullition (technique)
+anteilnahme|n|die;die Anteilnahme;n;;"compassion ; condoléances";Wir danken Ihnen für Ihre Anteilnahme.;Anteilnahme;;C1;vie courante;claude;non_verifie;sans pluriel
+mündigkeit|n|die;die Mündigkeit;n;;"majorité (juridique) ; autonomie de jugement";;;;C1;vie courante;claude;ok;
+rentabilität|n|die;die Rentabilität;n;;rentabilité;Die Rentabilität der Filiale ist deutlich gesunken.;Rentabilität;;C1;travail;claude;non_verifie;sans pluriel
+vereinbarkeit|n|die;die Vereinbarkeit;n;;"conciliation ; compatibilité";Die Vereinbarkeit von Familie und Beruf ist ihr wichtig.;Vereinbarkeit;;C1;travail;claude;non_verifie;sans pluriel
+fürsorge|n|die;die Fürsorge;n;;"sollicitude ; prise en charge";Die Kinder wuchsen mit viel Liebe und Fürsorge auf.;Fürsorge;;C1;vie courante;claude;non_verifie;sans pluriel
+rechtsstaat|n|der;der Rechtsstaat;n;-en;État de droit;In einem Rechtsstaat ist niemand über dem Gesetz.;Rechtsstaat;;C1;vie courante;claude;non_verifie;
+unstimmigkeit|n|die;die Unstimmigkeit;n;-en;"désaccord ; incohérence";In der Abrechnung gibt es einige Unstimmigkeiten.;Unstimmigkeiten;;C1;travail;claude;non_verifie;
+kündigungswelle|n|die;die Kündigungswelle;n;-n;vague de licenciements;Nach der Fusion rollte eine Kündigungswelle durch das Unternehmen.;Kündigungswelle;;C1;travail;claude;non_verifie;
+hingabe|n|die;die Hingabe;n;;"dévouement ; passion";Sie pflegt ihren Garten mit großer Hingabe.;Hingabe;;C1;vie courante;claude;non_verifie;sans pluriel
+gesinnung|n|die;die Gesinnung;n;-en;"conviction ; mentalité";Seine politische Gesinnung ist kein Geheimnis.;Gesinnung;;C1;vie courante;claude;non_verifie;
+versäumnis|n|das;das Versäumnis;n;-se;"omission ; manquement";Das Versäumnis hat uns viel Geld gekostet.;Versäumnis;;C1;travail;claude;non_verifie;
+alleinstellungsmerkmal|n|das;das Alleinstellungsmerkmal;n;-e;"argument de vente unique ; spécificité";Was ist das Alleinstellungsmerkmal Ihres Produkts?;Alleinstellungsmerkmal;;C1;travail;claude;non_verifie;
+überdruss|n|der;der Überdruss;n;;"lassitude ; dégoût";Bis zum Überdruss hat er die Geschichte erzählt.;Überdruss;;C1;vie courante;claude;non_verifie;sans pluriel
+verhältnismäßigkeit|n|die;die Verhältnismäßigkeit;n;;proportionnalité;Bei jeder Maßnahme muss die Verhältnismäßigkeit gewahrt bleiben.;Verhältnismäßigkeit;;C1;vie courante;claude;non_verifie;sans pluriel
+verbindlichkeit|n|die;die Verbindlichkeit;n;-en;"caractère contraignant ; (pl.) dettes";Die Firma hat hohe Verbindlichkeiten bei der Bank.;Verbindlichkeiten;;C1;travail;claude;ok;
+wettbewerbsfähigkeit|n|die;die Wettbewerbsfähigkeit;n;;compétitivité;Die hohen Energiekosten gefährden die Wettbewerbsfähigkeit.;Wettbewerbsfähigkeit;;C1;travail;claude;non_verifie;sans pluriel
+leichtsinn|n|der;der Leichtsinn;n;;"imprudence ; insouciance";So viel Leichtsinn hätte ich ihm nicht zugetraut.;Leichtsinn;;C1;vie courante;claude;non_verifie;sans pluriel
+eigenverantwortung|n|die;die Eigenverantwortung;n;;responsabilité personnelle;Die Regierung setzt stärker auf Eigenverantwortung.;Eigenverantwortung;;C1;vie courante;claude;non_verifie;sans pluriel
+vorgehensweise|n|die;die Vorgehensweise;n;-n;"façon de procéder ; méthode";Wir sollten uns auf eine gemeinsame Vorgehensweise einigen.;Vorgehensweise;;C1;travail;claude;non_verifie;
+nachfrage|n|die;die Nachfrage;n;-n;demande (économique);Die Nachfrage nach Fahrrädern ist stark gestiegen.;Nachfrage;;C1;travail;claude;non_verifie;Nachfrage nach + datif
+gewissenhaftigkeit|n|die;die Gewissenhaftigkeit;n;;"conscience professionnelle ; scrupule";Sie erledigt alles mit großer Gewissenhaftigkeit.;Gewissenhaftigkeit;;C1;vie courante;claude;non_verifie;sans pluriel
+daseinsvorsorge|n|die;die Daseinsvorsorge;n;;services publics essentiels;Wasser und Strom gehören zur Daseinsvorsorge.;Daseinsvorsorge;;C1;vie courante;claude;ok;sans pluriel
+leitfaden|n|der;der Leitfaden;n;¨;"guide ; fil conducteur";Der Leitfaden erklärt alle Schritte im Detail.;Leitfaden;;C1;travail;claude;ok;
+absatz|n|der;der Absatz;n;¨-e;"ventes ; écoulement ; paragraphe";Der Absatz im Ausland ist eingebrochen.;Absatz;;C1;travail;claude;ok;aussi : talon (de chaussure)
+schadenfreude|n|die;die Schadenfreude;n;;joie maligne (de voir le malheur d'autrui);Ein bisschen Schadenfreude konnte ich mir nicht verkneifen.;Schadenfreude;;C1;vie courante;claude;non_verifie;sans pluriel
+gemeinwohl|n|das;das Gemeinwohl;n;;"bien commun ; intérêt général";Die Politik sollte dem Gemeinwohl dienen.;Gemeinwohl;;C1;vie courante;claude;non_verifie;sans pluriel
+anliegen|n|das;das Anliegen;n;-;"requête ; préoccupation";Was ist Ihr Anliegen?;Anliegen;;C1;travail;claude;non_verifie;
+rendite|n|die;die Rendite;n;-n;rendement (financier);Die Rendite dieser Anlage ist gering.;Rendite;;C1;travail;claude;non_verifie;
+sich vergewissern|v;sich vergewissern;v;;s'assurer (de);Vergewissern Sie sich, dass die Tür abgeschlossen ist.;Vergewissern;;C1;vie courante;claude;non_verifie;sich vergewissern + génitif, ou dass…
+politikverdrossenheit|n|die;die Politikverdrossenheit;n;;"désintérêt pour la politique ; désenchantement politique";Die Politikverdrossenheit unter jungen Leuten wächst.;Politikverdrossenheit;;C1;vie courante;claude;non_verifie;sans pluriel
+gegenüberstellung|n|die;die Gegenüberstellung;n;-en;"comparaison ; confrontation";Die Gegenüberstellung der beiden Angebote zeigt deutliche Unterschiede.;Gegenüberstellung;;C1;travail;claude;non_verifie;
+insolvenz|n|die;die Insolvenz;n;-en;"insolvabilité ; faillite";Das Unternehmen musste Insolvenz anmelden.;Insolvenz;;C1;travail;claude;non_verifie;
+sich zieren|v;sich zieren;v;;"faire des manières ; minauder ; faire des façons";Nun zier dich nicht so und nimm dir noch ein Stück Kuchen!;zier;;C1;vie courante;claude;ok;
+fassungslosigkeit|n|die;die Fassungslosigkeit;n;;"stupeur ; consternation";Die Nachricht löste überall Fassungslosigkeit aus.;Fassungslosigkeit;;C1;vie courante;claude;non_verifie;sans pluriel
+ermessensspielraum|n|der;der Ermessensspielraum;n;¨-e;"pouvoir d'appréciation ; marge discrétionnaire";;;;C1;travail;claude;non_verifie;
+standort|n|der;der Standort;n;-e;"site ; implantation";Die Firma will den Standort in Bremen schließen.;Standort;;C1;travail;claude;non_verifie;
+beschwichtigen|v;beschwichtigen;v;;"apaiser ; calmer";Sie versuchte, den wütenden Kunden zu beschwichtigen.;beschwichtigen;;C1;vie courante;claude;non_verifie;
+schieflage|n|die;die Schieflage;n;-n;"déséquilibre ; mauvaise passe";Das Unternehmen ist in finanzielle Schieflage geraten.;Schieflage;;C1;vie courante;claude;non_verifie;
+erörtern|v;erörtern;v;;"examiner ; débattre";Diese Frage erörtern wir in der nächsten Sitzung.;erörtern;;C1;travail;claude;non_verifie;
+auslagerung|n|die;die Auslagerung;n;-en;"externalisation ; délocalisation";Die Auslagerung der Buchhaltung spart Kosten.;Auslagerung;;C1;travail;claude;non_verifie;
+bekräftigen|v;bekräftigen;v;;"confirmer ; réaffirmer";Er bekräftigte seine Absicht, umzuziehen.;bekräftigte;;C1;vie courante;claude;non_verifie;
+hinterfragen|v;hinterfragen;v;;"remettre en question ; s'interroger sur";Man sollte solche Aussagen kritisch hinterfragen.;hinterfragen;;C1;vie courante;claude;non_verifie;
+veranlassen|v;veranlassen;v;;"ordonner ; faire en sorte ; provoquer";Ich werde veranlassen, dass Ihnen die Unterlagen zugeschickt werden.;veranlassen;;C1;travail;claude;non_verifie;
+an einem strang ziehen|expr;an einem Strang ziehen;expr;;"tirer dans le même sens ; faire front commun";Wenn wir alle an einem Strang ziehen, schaffen wir das.;an einem Strang ziehen;;C1;travail;claude;non_verifie;
+zögern|v;zögern;v;;hésiter;Sie zögerte einen Moment, bevor sie antwortete.;zögerte;;C1;vie courante;claude;non_verifie;
+anprangern|v;anprangern;v;;"dénoncer ; stigmatiser";Die Organisation prangert die Zustände in den Fabriken an.;prangert;;C1;vie courante;claude;non_verifie;
+beanstanden|v;beanstanden;v;;"contester ; réclamer (contre)";Der Kunde hat die Qualität der Ware beanstandet.;beanstandet;;C1;travail;claude;non_verifie;
+unter dach und fach|expr;unter Dach und Fach;expr;;"conclu ; bouclé";Der Vertrag ist endlich unter Dach und Fach.;unter Dach und Fach;;C1;travail;claude;non_verifie;
+bedauern|v;bedauern;v;;"regretter ; plaindre";Ich bedauere sehr, dass ich nicht kommen kann.;bedauere;;C1;vie courante;claude;non_verifie;
+verharmlosen|v;verharmlosen;v;;"minimiser ; banaliser";Man darf diese Krankheit nicht verharmlosen.;verharmlosen;;C1;vie courante;claude;non_verifie;
+nachbessern|v;nachbessern;v;;"retoucher ; améliorer après coup";Wir müssen das Angebot noch nachbessern.;nachbessern;;C1;travail;claude;non_verifie;
+etwas auf die lange bank schieben|expr;etwas auf die lange Bank schieben;expr;;"remettre à plus tard ; faire traîner";Diese Entscheidung dürfen wir nicht länger auf die lange Bank schieben.;auf die lange Bank schieben;;C1;travail;claude;non_verifie;
+sich sträuben|v;sich sträuben;v;;"se refuser (à) ; rechigner";Er sträubt sich dagegen, zum Arzt zu gehen.;sträubt;;C1;vie courante;claude;non_verifie;sich sträuben gegen + accusatif
+beschönigen|v;beschönigen;v;;"enjoliver ; édulcorer";Ich will nichts beschönigen: Die Lage ist ernst.;beschönigen;;C1;vie courante;claude;non_verifie;
+priorisieren|v;priorisieren;v;;"hiérarchiser ; prioriser";Wir müssen unsere Aufgaben besser priorisieren.;priorisieren;;C1;travail;claude;non_verifie;
+den faden verlieren|expr;den Faden verlieren;expr;;perdre le fil;Bei der Präsentation habe ich kurz den Faden verloren.;den Faden verloren;;C1;travail;claude;non_verifie;
+verkraften|v;verkraften;v;;"encaisser ; supporter";Die Trennung hat sie nur schwer verkraftet.;verkraftet;;C1;vie courante;claude;non_verifie;
+untermauern|v;untermauern;v;;"étayer ; appuyer";Er untermauert seine These mit vielen Zahlen.;untermauert;;C1;vie courante;claude;non_verifie;
+gewichten|v;gewichten;v;;"pondérer ; accorder du poids à";Wie gewichten Sie die einzelnen Kriterien?;gewichten;;C1;travail;claude;non_verifie;
+ins fettnäpfchen treten|expr;ins Fettnäpfchen treten;expr;;faire une gaffe;Mit dieser Bemerkung bin ich ganz schön ins Fettnäpfchen getreten.;ins Fettnäpfchen getreten;;C1;travail;claude;non_verifie;
+grübeln|v;grübeln;v;;"ruminer ; se creuser la tête";Hör auf zu grübeln und schlaf endlich!;grübeln;;C1;vie courante;claude;non_verifie;grübeln über + accusatif
+relativieren|v;relativieren;v;;relativiser;Die neuen Zahlen relativieren den Erfolg etwas.;relativieren;;C1;vie courante;claude;non_verifie;
+präzisieren|v;präzisieren;v;;préciser;Könnten Sie Ihre Frage etwas präzisieren?;präzisieren;;C1;travail;claude;non_verifie;
+nägel mit köpfen machen|expr;Nägel mit Köpfen machen;expr;;"faire les choses à fond ; passer aux actes";Jetzt sollten wir Nägel mit Köpfen machen und den Vertrag unterschreiben.;Nägel mit Köpfen machen;;C1;travail;claude;non_verifie;
+beharren|v;beharren;v;;"persister (dans) ; insister (sur)";Er beharrt auf seiner Meinung.;beharrt;;C1;vie courante;claude;ok;beharren auf + datif (ou bei + datif)
+einräumen|v;einräumen;v;;"concéder ; allouer ; ranger";Sie räumte ein, einen Fehler gemacht zu haben.;räumte;;C1;vie courante;claude;ok;
+konkretisieren|v;konkretisieren;v;;"concrétiser ; préciser";Wir müssen den Plan noch konkretisieren.;konkretisieren;;C1;travail;claude;non_verifie;
+auf dem laufenden halten|expr;auf dem Laufenden halten;expr;;tenir au courant;Bitte halten Sie mich auf dem Laufenden.;auf dem Laufenden;;C1;travail;claude;non_verifie;
+sich anmaßen|v;sich anmaßen;v;;"se permettre ; s'arroger";Ich maße mir kein Urteil darüber an.;maße;;C1;vie courante;claude;non_verifie;
+sich auswirken|v;sich auswirken;v;;avoir des répercussions (sur);Die Krise wirkt sich auf alle Bereiche aus.;wirkt;;C1;vie courante;claude;non_verifie;sich auswirken auf + accusatif
+erläutern|v;erläutern;v;;"expliquer ; commenter";Ich möchte Ihnen kurz die Zahlen erläutern.;erläutern;;C1;travail;claude;non_verifie;
+aufwerten|v;aufwerten;v;;"valoriser ; revaloriser";Die Stelle wurde durch neue Aufgaben deutlich aufgewertet.;aufgewertet;;C1;travail;claude;non_verifie;
+schmollen|v;schmollen;v;;bouder;;;;C1;vie courante;claude;non_verifie;
+gewährleisten|v;gewährleisten;v;;"garantir ; assurer";Die Sicherheit der Besucher muss gewährleistet sein.;gewährleistet;;C1;vie courante;claude;non_verifie;
+beauftragen|v;beauftragen;v;;"charger (de) ; mandater";Wir haben eine Agentur mit der Kampagne beauftragt.;beauftragt;;C1;travail;claude;non_verifie;beauftragen mit + datif
+ausloten|v;ausloten;v;;"sonder ; explorer (les possibilités)";Wir sollten zunächst die Möglichkeiten einer Zusammenarbeit ausloten.;ausloten;;C1;travail;claude;non_verifie;
+beiläufig|adj;beiläufig;adj;;"en passant ; incident";Sie erwähnte beiläufig, dass sie kündigen will.;beiläufig;;C1;vie courante;claude;non_verifie;
+entschärfen|v;entschärfen;v;;désamorcer;Mit einem Witz entschärfte sie die angespannte Situation.;entschärfte;;C1;vie courante;claude;non_verifie;
+zurückstellen|v;zurückstellen;v;;"mettre de côté ; reporter";Das Projekt muss vorerst zurückgestellt werden.;zurückgestellt;;C1;travail;claude;non_verifie;
+bündeln|v;bündeln;v;;"regrouper ; concentrer";Wir müssen unsere Kräfte bündeln.;bündeln;;C1;travail;claude;non_verifie;
+befangen|adj;befangen;adj;;"gêné ; intimidé ; partial";Im Gespräch mit dem Professor war ich etwas befangen.;befangen;;C1;vie courante;claude;ok;
+sich zuspitzen|v;sich zuspitzen;v;;"s'aggraver ; s'envenimer";Die Lage hat sich in den letzten Tagen zugespitzt.;zugespitzt;;C1;vie courante;claude;non_verifie;
+fachkundig|adj;fachkundig;adj;;"compétent ; expert";Wir wurden fachkundig beraten.;fachkundig;;C1;travail;claude;non_verifie;
+sich behaupten|v;sich behaupten;v;;"s'imposer ; tenir bon";Das kleine Unternehmen konnte sich gegen die Konkurrenz behaupten.;behaupten;;C1;travail;claude;non_verifie;
+gelassen|adj;gelassen;adj;;"serein ; calme";Trotz des Stresses blieb sie gelassen.;gelassen;;C1;vie courante;claude;non_verifie;
+befürworten|v;befürworten;v;;"être favorable à ; préconiser";Die meisten Ärzte befürworten die Impfung.;befürworten;;C1;vie courante;claude;non_verifie;
+sachdienlich|adj;sachdienlich;adj;;"utile (à l'affaire) ; pertinent";Sachdienliche Hinweise nimmt jede Polizeidienststelle entgegen.;Sachdienliche;;C1;travail;claude;ok;
+outsourcen|v;outsourcen;v;;externaliser;Die IT wurde vor zwei Jahren outgesourct.;outgesourct;;C1;travail;claude;ok;
+nachtragend|adj;nachtragend;adj;;rancunier;Sei nicht so nachtragend!;nachtragend;;C1;vie courante;claude;non_verifie;
+absehbar|adj;absehbar;adj;;prévisible;Ein Ende der Krise ist nicht absehbar.;absehbar;;C1;vie courante;claude;non_verifie;
+stichhaltig|adj;stichhaltig;adj;;"solide ; valable (argument)";Seine Argumente sind nicht stichhaltig.;stichhaltig;;C1;travail;claude;non_verifie;
+verschlanken|v;verschlanken;v;;"alléger ; dégraisser (des structures)";Die Verwaltung soll deutlich verschlankt werden.;verschlankt;;C1;travail;claude;non_verifie;
+zuvorkommend|adj;zuvorkommend;adj;;"prévenant ; obligeant";Das Personal im Hotel war äußerst zuvorkommend.;zuvorkommend;;C1;vie courante;claude;non_verifie;
+unumgänglich|adj;unumgänglich;adj;;"inévitable ; indispensable";Eine Reform ist unumgänglich.;unumgänglich;;C1;vie courante;claude;non_verifie;
+tragfähig|adj;tragfähig;adj;;"viable ; solide";Wir brauchen eine tragfähige Lösung.;tragfähige;;C1;travail;claude;non_verifie;
+rationalisieren|v;rationalisieren;v;;rationaliser;Die Produktion soll weiter rationalisiert werden.;rationalisiert;;C1;travail;claude;non_verifie;
+taktvoll|adj;taktvoll;adj;;plein de tact;Sie hat die Kritik sehr taktvoll formuliert.;taktvoll;;C1;vie courante;claude;non_verifie;
+fragwürdig|adj;fragwürdig;adj;;"douteux ; contestable";Seine Methoden sind ziemlich fragwürdig.;fragwürdig;;C1;vie courante;claude;non_verifie;
+unerlässlich|adj;unerlässlich;adj;;indispensable;Eine gute Vorbereitung ist unerlässlich.;unerlässlich;;C1;travail;claude;non_verifie;
+abfedern|v;abfedern;v;;"amortir ; atténuer";Staatliche Hilfen sollen die Folgen der Krise abfedern.;abfedern;;C1;travail;claude;non_verifie;
+unverblümt|adj;unverblümt;adj;;"franc ; sans détours";Er sagte mir unverblümt seine Meinung.;unverblümt;;C1;vie courante;claude;non_verifie;
+eindringlich|adj;eindringlich;adj;;"insistant ; pressant";Der Arzt warnte ihn eindringlich vor den Folgen.;eindringlich;;C1;vie courante;claude;non_verifie;
+maßgeblich|adj;maßgeblich;adj;;"déterminant ; décisif";Sie war maßgeblich am Erfolg beteiligt.;maßgeblich;;C1;travail;claude;non_verifie;
+ausschlaggebend|adj;ausschlaggebend;adj;;"décisif ; déterminant";Ausschlaggebend für die Entscheidung war der Preis.;Ausschlaggebend;;C1;travail;claude;non_verifie;
+schlagfertig|adj;schlagfertig;adj;;qui a la répartie;Sie ist sehr schlagfertig und lässt sich nichts gefallen.;schlagfertig;;C1;vie courante;claude;non_verifie;
+nachvollziehbar|adj;nachvollziehbar;adj;;"compréhensible ; cohérent";Ihre Entscheidung ist für mich gut nachvollziehbar.;nachvollziehbar;;C1;vie courante;claude;non_verifie;
+zielführend|adj;zielführend;adj;;"efficace ; qui mène au but";Diese Diskussion ist nicht zielführend.;zielführend;;C1;travail;claude;non_verifie;
+rentabel|adj;rentabel;adj;;rentable;Die Filiale arbeitet nicht mehr rentabel.;rentabel;;C1;travail;claude;non_verifie;
+eigenwillig|adj;eigenwillig;adj;;"capricieux ; volontaire ; entêté";Das Kind hat einen sehr eigenwilligen Charakter.;eigenwilligen;;C1;vie courante;claude;ok;
+vielschichtig|adj;vielschichtig;adj;;"complexe ; à plusieurs facettes";Das Problem ist vielschichtiger, als es scheint.;vielschichtiger;;C1;vie courante;claude;non_verifie;
+einschlägig|adj;einschlägig;adj;;"pertinent ; dans le domaine concerné";Sie verfügt über einschlägige Berufserfahrung.;einschlägige;;C1;travail;claude;non_verifie;
+wettbewerbsfähig|adj;wettbewerbsfähig;adj;;compétitif;Wir müssen wettbewerbsfähig bleiben.;wettbewerbsfähig;;C1;travail;claude;non_verifie;
+verbissen|adj;verbissen;adj;;"acharné ; obstiné";Er kämpfte verbissen um den Sieg.;verbissen;;C1;vie courante;claude;non_verifie;
+weitreichend|adj;weitreichend;adj;;"de grande portée ; considérable";Die Reform hat weitreichende Folgen.;weitreichende;;C1;vie courante;claude;non_verifie;
+umgehend|adj;umgehend;adj;;"immédiat ; sans délai";Bitte antworten Sie umgehend.;umgehend;;C1;travail;claude;non_verifie;
+fusion|n|die;die Fusion;n;-en;fusion;Nach der Fusion arbeiten 5000 Menschen im Konzern.;Fusion;;C1;travail;claude;non_verifie;
+bedächtig|adj;bedächtig;adj;;"posé ; réfléchi ; lent";Der alte Mann sprach langsam und bedächtig.;bedächtig;;C1;vie courante;claude;non_verifie;
+zwiespältig|adj;zwiespältig;adj;;"mitigé ; ambivalent";Ich habe zwiespältige Gefühle bei diesem Plan.;zwiespältige;;C1;vie courante;claude;non_verifie;
+etwaig|adj;etwaig;adj;;éventuel;Etwaige Fragen beantworte ich gern.;Etwaige;;C1;travail;claude;ok;
+zukunftsweisend|adj;zukunftsweisend;adj;;"d'avenir ; novateur";Das ist ein zukunftsweisendes Konzept.;zukunftsweisendes;;C1;travail;claude;non_verifie;
+mürrisch|adj;mürrisch;adj;;"grincheux ; renfrogné";Morgens ist er immer etwas mürrisch.;mürrisch;;C1;vie courante;claude;non_verifie;
+mutmaßlich|adj;mutmaßlich;adj;;"présumé ; supposé";Die Polizei hat den mutmaßlichen Täter festgenommen.;mutmaßlichen;;C1;vie courante;claude;non_verifie;
+diesbezüglich|adv;diesbezüglich;adv;;"à ce sujet ; à cet égard";Diesbezüglich gibt es noch keine Entscheidung.;Diesbezüglich;;C1;travail;claude;non_verifie;
+richtungsweisend|adj;richtungsweisend;adj;;"qui fait date ; qui donne le cap";Das Urteil gilt als richtungsweisend für die ganze Branche.;richtungsweisend;;C1;travail;claude;non_verifie;
+gewissenhaft|adj;gewissenhaft;adj;;consciencieux;Er ist ein sehr gewissenhafter Mitarbeiter.;gewissenhafter;;C1;vie courante;claude;non_verifie;
+gleichwohl|adv;gleichwohl;adv;;"néanmoins ; pourtant";Die Aufgabe war schwierig, gleichwohl hat sie sie gelöst.;gleichwohl;;C1;vie courante;claude;non_verifie;
+seitens|prep;seitens;prep;;de la part de;Seitens der Geschäftsführung gibt es keine Einwände.;Seitens;;C1;travail;claude;non_verifie;+ génitif
+branchenüblich|adj;branchenüblich;adj;;habituel dans le secteur;Das Gehalt ist branchenüblich.;branchenüblich;;C1;travail;claude;non_verifie;
+leichtfertig|adj;leichtfertig;adj;;"à la légère ; inconsidéré";Man sollte solche Versprechen nicht leichtfertig machen.;leichtfertig;;C1;vie courante;claude;non_verifie;
+nichtsdestotrotz|adv;nichtsdestotrotz;adv;;"néanmoins ; malgré tout";Nichtsdestotrotz bleibe ich optimistisch.;Nichtsdestotrotz;;C1;vie courante;claude;non_verifie;
+zwecks|prep;zwecks;prep;;"en vue de ; aux fins de";Wir treffen uns zwecks Abstimmung am Montag.;zwecks;;C1;travail;claude;non_verifie;"+ génitif ; style administratif"
+zweckmäßig|adj;zweckmäßig;adj;;"approprié ; pratique ; judicieux";Diese Lösung ist einfach und zweckmäßig.;zweckmäßig;;C1;travail;claude;non_verifie;
+ohnehin|adv;ohnehin;adv;;"de toute façon ; déjà";Ich muss ohnehin in die Stadt, ich kann dich mitnehmen.;ohnehin;;C1;vie courante;claude;non_verifie;
+infolgedessen|adv;infolgedessen;adv;;par conséquent;Es regnete stark, infolgedessen fiel das Konzert aus.;infolgedessen;;C1;vie courante;claude;non_verifie;
+mittels|prep;mittels;prep;;au moyen de;Die Daten werden mittels einer Software ausgewertet.;mittels;;C1;travail;claude;non_verifie;+ génitif
+ertragreich|adj;ertragreich;adj;;"lucratif ; productif";;;;C1;travail;claude;non_verifie;
+mitunter|adv;mitunter;adv;;"parfois ; de temps à autre";Mitunter dauert es etwas länger.;Mitunter;;C1;vie courante;claude;non_verifie;
+angesichts|prep;angesichts;prep;;"face à ; vu";Angesichts der hohen Kosten verzichten wir auf das Projekt.;Angesichts;;C1;vie courante;claude;non_verifie;+ génitif
+weisungsbefugnis|n|die;die Weisungsbefugnis;n;-se;pouvoir de donner des instructions;Als Teamleiterin hat sie Weisungsbefugnis gegenüber fünf Mitarbeitern.;Weisungsbefugnis;;C1;travail;claude;non_verifie;
+vorerst|adv;vorerst;adv;;"pour l'instant ; dans un premier temps";Vorerst ändert sich für Sie nichts.;Vorerst;;C1;travail;claude;non_verifie;
+schlechthin|adv;schlechthin;adv;;"par excellence ; tout bonnement";Sie ist die Gastgeberin schlechthin.;schlechthin;;C1;vie courante;claude;ok;
+zwangsläufig|adj;zwangsläufig;adj;;"forcément ; inévitablement";Das führt zwangsläufig zu Problemen.;zwangsläufig;;C1;vie courante;claude;non_verifie;
+verschwiegenheit|n|die;die Verschwiegenheit;n;;"discrétion ; secret professionnel";Ihr Vertrag verpflichtet Sie zur Verschwiegenheit.;Verschwiegenheit;;C1;travail;claude;non_verifie;sans pluriel
+tochtergesellschaft|n|die;die Tochtergesellschaft;n;-en;filiale (société);Die Tochtergesellschaft in Polen arbeitet sehr profitabel.;Tochtergesellschaft;;C1;travail;claude;non_verifie;
