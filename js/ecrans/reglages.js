@@ -1,10 +1,11 @@
-/* F8. Réglages (thème, sens des cartes, mode de réponse des verbes, sauvegarde, numéro de version). */
+/* F8. Réglages : thème, sens des cartes, nouvelles fiches par jour, modes de réponse, article obligatoire,
+   tolérance ae/oe/ue, intervalles des 5 boîtes, sauvegarde (F9), numéro de version. */
 import { definirEntete } from "../ui/entete.js";
 import { lireReglages, modifierReglages } from "../stockage/reglages.js";
 import { lireDivers } from "../stockage/db.js";
 import { exporterSauvegarde, brancherImport } from "../ui/sauvegarde.js";
 import { VERSION } from "../version.js";
-import { CHOIX_NOUVELLES } from "../logique/reglages.js";
+import { CHOIX_NOUVELLES, REGLAGES_DEFAUT, lireIntervalles } from "../logique/reglages.js";
 
 const THEMES = [["auto", "Automatique"], ["clair", "Clair"], ["sombre", "Sombre"]];
 const MODES = [["clavier", "Clavier"], ["qcm", "QCM"]];
@@ -84,8 +85,27 @@ export async function afficherReglages(ecran) {
           ${[["oui", "Oui"], ["non", "Non"]].map(([v, l]) => `<input type="radio" name="article" id="article-${v}" value="${v}"${(r.articleObligatoire ? "oui" : "non") === v ? " checked" : ""}><label for="article-${v}">${l}</label>`).join("")}
         </div>
       </div>
+      <div class="ligne">
+        <span class="ligne-texte" id="libelle-tolerance">Tolérance ae, oe, ue<small>« Schluessel » accepté pour « Schlüssel » (ss pour ß est toujours accepté)</small></span>
+        <div class="segments" role="radiogroup" aria-labelledby="libelle-tolerance">
+          ${[["oui", "Oui"], ["non", "Non"]].map(([v, l]) => `<input type="radio" name="tolerance" id="tolerance-${v}" value="${v}"${(r.toleranceUmlaut ? "oui" : "non") === v ? " checked" : ""}><label for="tolerance-${v}">${l}</label>`).join("")}
+        </div>
+      </div>
     </div>
-    <p class="discret petit">Après les révisions du jour, « Révision libre » repropose autant que tu veux les fiches déjà vues, sans changer leurs boîtes. Les autres réglages (intervalles des boîtes, tolérance ae/oe/ue…) arriveront à l'étape 8. Boîtes actuelles : ${r.intervalles.join(", ")} jours.</p>
+    <p class="discret petit">Après les révisions du jour, « Révision libre » repropose autant que tu veux les fiches déjà vues, sans changer leurs boîtes.</p>
+
+    <h3 id="titre-intervalles">Intervalles des boîtes, en jours</h3>
+    <div class="groupe">
+      <form class="ligne intervalles" id="form-intervalles" novalidate aria-labelledby="titre-intervalles">
+        ${r.intervalles.map((n, i) => `<label class="intervalle" for="intervalle-${i}">Boîte ${i + 1}
+          <span><input id="intervalle-${i}" aria-label="Boîte ${i + 1}, en jours" type="text" inputmode="numeric" pattern="[0-9]*" maxlength="3" value="${n}" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" enterkeyhint="done"></span>
+        </label>`).join("")}
+      </form>
+      <div class="ligne ligne-intervalles">
+        <span class="ligne-texte"><span id="etat-intervalles" role="status" aria-live="polite">${r.intervalles.join(" · ") === REGLAGES_DEFAUT.intervalles.join(" · ") ? "Valeurs par défaut : 1, 2, 4, 8, 16 jours" : "Valeurs personnalisées"}</span><small>Une fiche revient après ce nombre de jours dans sa boîte. Un changement s'applique aux réponses suivantes.</small></span>
+        <button type="button" class="bouton" id="intervalles-defaut"${r.intervalles.join() === REGLAGES_DEFAUT.intervalles.join() ? " disabled" : ""} aria-label="Rétablir les intervalles par défaut">Rétablir</button>
+      </div>
+    </div>
 
     <h3>Sauvegarde</h3>
     <div class="groupe">
@@ -127,6 +147,40 @@ export async function afficherReglages(ecran) {
   colonne.querySelectorAll('input[name="mode-verbe"]').forEach((el) => {
     el.addEventListener("change", () => modifierReglages({ modeReponse: { ...lireReglages().modeReponse, verbe: el.value } }));
   });
+  colonne.querySelectorAll('input[name="tolerance"]').forEach((el) => {
+    el.addEventListener("change", () => modifierReglages({ toleranceUmlaut: el.value === "oui" }));
+  });
+
+  // Intervalles : enregistrés dès que les 5 valeurs sont valides ; sinon le message dit quoi corriger.
+  const champsIntervalles = [...colonne.querySelectorAll(".intervalle input")];
+  const etatIntervalles = colonne.querySelector("#etat-intervalles");
+  const boutonDefaut = colonne.querySelector("#intervalles-defaut");
+  const estDefaut = (liste) => liste.join() === REGLAGES_DEFAUT.intervalles.join();
+  function enregistrerIntervalles() {
+    const lu = lireIntervalles(champsIntervalles.map((c) => c.value));
+    champsIntervalles.forEach((c) => c.removeAttribute("aria-invalid"));
+    if (lu.erreur) {
+      const i = Number((/Boîte (\d)/.exec(lu.erreur) || [])[1]) - 1;
+      if (champsIntervalles[i]) champsIntervalles[i].setAttribute("aria-invalid", "true");
+      etatIntervalles.textContent = lu.erreur;
+      etatIntervalles.classList.add("erreur-intervalles");
+      return;
+    }
+    modifierReglages({ intervalles: lu.intervalles });
+    etatIntervalles.classList.remove("erreur-intervalles");
+    etatIntervalles.textContent = estDefaut(lu.intervalles) ? "Valeurs par défaut : 1, 2, 4, 8, 16 jours" : "Enregistré : " + lu.intervalles.join(", ") + " jours";
+    boutonDefaut.disabled = estDefaut(lu.intervalles);
+  }
+  champsIntervalles.forEach((c) => c.addEventListener("input", enregistrerIntervalles));
+  colonne.querySelector("#form-intervalles").addEventListener("submit", (e) => {
+    e.preventDefault();
+    document.activeElement.blur();
+  });
+  boutonDefaut.addEventListener("click", () => {
+    champsIntervalles.forEach((c, i) => { c.value = REGLAGES_DEFAUT.intervalles[i]; });
+    enregistrerIntervalles();
+  });
+
   colonne.querySelector("#exporter").addEventListener("click", async () => {
     if (await exporterSauvegarde()) afficherReglages(ecran);
   });

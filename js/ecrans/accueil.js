@@ -1,10 +1,11 @@
-/* F1. Accueil : fiches à réviser aujourd'hui par mode (cartes, verbes, phrases à trous), rappel de sauvegarde. */
+/* F1. Accueil : série en jours, fiches à réviser aujourd'hui par mode (cartes, verbes, phrases à trous), rappel de sauvegarde. */
 import { definirEntete } from "../ui/entete.js";
 import { lireDivers } from "../stockage/db.js";
 import { jourLocal } from "../logique/dates.js";
 import { doitRappelerSauvegarde } from "../logique/sauvegarde.js";
 import { exporterSauvegarde } from "../ui/sauvegarde.js";
 import { MODES, carteMode, carteMixte } from "./jouer.js";
+import { lireSerie } from "./stats.js";
 
 export async function afficherAccueil(ecran) {
   definirEntete({
@@ -34,6 +35,19 @@ export async function afficherAccueil(ecran) {
   titre.innerHTML = '<span lang="de">Willkommen!</span>';
   colonne.append(titre);
 
+  // Série de jours (F7) : un lien vers les statistiques.
+  let serie = null;
+  try { serie = await lireSerie(); } catch (e) { /* stockage indisponible : pas de série */ }
+  if (serie !== null) {
+    const lienSerie = document.createElement("a");
+    lienSerie.className = "serie-accueil";
+    lienSerie.href = "#stats";
+    lienSerie.innerHTML = serie > 0
+      ? `Série : <strong>${serie} jour${serie > 1 ? "s" : ""}</strong>`
+      : "Pas encore de série : termine une session pour la commencer";
+    colonne.append(lienSerie);
+  }
+
   const modes = MODES.map((m) => carteMode(m, { detail: false }));
   colonne.append(...modes.map((m) => m.element));
   colonne.append(carteMixte({ detail: false }));
@@ -41,7 +55,7 @@ export async function afficherAccueil(ecran) {
 
   const suite = document.createElement("p");
   suite.className = "discret petit";
-  suite.textContent = "Vos listes de mots et de verbes s'importent depuis la Bibliothèque. Les familles de verbes sont dans Jouer. La série de jours arrivera à la prochaine étape.";
+  suite.textContent = "Vos listes de mots et de verbes s'importent depuis la Bibliothèque. Les familles de verbes sont dans Jouer.";
   colonne.append(suite);
 
   ecran.replaceChildren(colonne);
