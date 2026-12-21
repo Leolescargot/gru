@@ -95,3 +95,26 @@ export async function lireDivers(cle) {
 export function ecrireDivers(cle, valeur) {
   return ecrire("divers", { cle, valeur });
 }
+
+/* Plusieurs écritures en une seule transaction (tout ou rien) : [{ magasin, valeur }]. */
+export async function ecrirePlusieurs(ecritures) {
+  const db = await ouvrirBase();
+  const noms = [...new Set(ecritures.map((e) => e.magasin))];
+  const tx = db.transaction(noms, "readwrite");
+  for (const { magasin, valeur } of ecritures) tx.objectStore(magasin).put(valeur);
+  return finTransaction(tx);
+}
+
+/* Supprime les éléments d'un magasin qui vérifient une condition. */
+export async function supprimerSi(magasin, condition) {
+  const db = await ouvrirBase();
+  const tx = db.transaction(magasin, "readwrite");
+  const requete = tx.objectStore(magasin).openCursor();
+  requete.onsuccess = () => {
+    const curseur = requete.result;
+    if (!curseur) return;
+    if (condition(curseur.value)) curseur.delete();
+    curseur.continue();
+  };
+  return finTransaction(tx);
+}
