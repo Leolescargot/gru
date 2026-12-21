@@ -55,7 +55,7 @@ export async function afficherReglages(ecran) {
         </div>
       </div>
       <div class="ligne">
-        <span class="ligne-texte" id="libelle-nouvelles">Nouvelles fiches par jour<small>Par mode (cartes, verbes). Les révisions sont sans limite.</small></span>
+        <span class="ligne-texte" id="libelle-nouvelles">Nouvelles fiches par jour<small>Par mode (cartes, verbes, phrases à trous). Les révisions sont sans limite.</small></span>
         <div class="segments" role="radiogroup" aria-labelledby="libelle-nouvelles">
           ${choixNouvelles(r.nouvellesParJour).map((n) => `<input type="radio" name="nouvelles" id="nouvelles-${n}" value="${n}"${r.nouvellesParJour === n ? " checked" : ""}><label for="nouvelles-${n}">${n}</label>`).join("")}
         </div>
@@ -70,6 +70,18 @@ export async function afficherReglages(ecran) {
         <span class="ligne-texte" id="libelle-mode-trou">Phrases à trous<small>Saisie au clavier ou 4 propositions</small></span>
         <div class="segments" role="radiogroup" aria-labelledby="libelle-mode-trou">
           ${MODES.map(([v, l]) => `<input type="radio" name="mode-trou" id="mode-trou-${v}" value="${v}"${r.modeReponse.trou === v ? " checked" : ""}><label for="mode-trou-${v}">${l}</label>`).join("")}
+        </div>
+      </div>
+      <div class="ligne">
+        <span class="ligne-texte" id="libelle-mode-mixte">Mode mixte<small>Saisie au clavier ou 4 propositions, pour toutes ses questions</small></span>
+        <div class="segments" role="radiogroup" aria-labelledby="libelle-mode-mixte">
+          ${MODES.map(([v, l]) => `<input type="radio" name="mode-mixte" id="mode-mixte-${v}" value="${v}"${r.modeReponse.mixte === v ? " checked" : ""}><label for="mode-mixte-${v}">${l}</label>`).join("")}
+        </div>
+      </div>
+      <div class="ligne">
+        <span class="ligne-texte" id="libelle-article">Article obligatoire<small>Pour un nom en français → allemand (mode mixte) : « der Schlüssel », pas « Schlüssel »</small></span>
+        <div class="segments" role="radiogroup" aria-labelledby="libelle-article">
+          ${[["oui", "Oui"], ["non", "Non"]].map(([v, l]) => `<input type="radio" name="article" id="article-${v}" value="${v}"${(r.articleObligatoire ? "oui" : "non") === v ? " checked" : ""}><label for="article-${v}">${l}</label>`).join("")}
         </div>
       </div>
     </div>
@@ -102,6 +114,12 @@ export async function afficherReglages(ecran) {
   });
   colonne.querySelectorAll('input[name="sens"]').forEach((el) => {
     el.addEventListener("change", () => modifierReglages({ sens: el.value }));
+  });
+  colonne.querySelectorAll('input[name="mode-mixte"]').forEach((el) => {
+    el.addEventListener("change", () => modifierReglages({ modeReponse: { ...lireReglages().modeReponse, mixte: el.value } }));
+  });
+  colonne.querySelectorAll('input[name="article"]').forEach((el) => {
+    el.addEventListener("change", () => modifierReglages({ articleObligatoire: el.value === "oui" }));
   });
   colonne.querySelectorAll('input[name="mode-trou"]').forEach((el) => {
     el.addEventListener("change", () => modifierReglages({ modeReponse: { ...lireReglages().modeReponse, trou: el.value } }));

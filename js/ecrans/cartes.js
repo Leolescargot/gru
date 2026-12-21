@@ -190,6 +190,7 @@ export async function afficherCartes(ecran) {
         ${carte.type === "mot" && f.alt ? `<p class="discret petit">Aussi : <span lang="de">${echapper(f.alt)}</span></p>` : ""}
         ${lesSens(f.fr).length > 1 ? `<ol class="sens">${lesSens(f.fr).map((s) => `<li>${echapper(s)}</li>`).join("")}</ol>` : `<p class="sens-unique">${echapper(f.fr)}</p>`}
         ${morceaux ? `<p class="exemple" lang="de">${echapper(morceaux[0])}<strong>${echapper(morceaux[1])}</strong>${echapper(morceaux[2])}</p>` : ""}
+        ${morceaux && f.example_fr ? `<p class="traduction-phrase">${echapper(f.example_fr)}</p>` : ""}
         ${f.note ? `<p class="discret petit">${echapper(f.note)}</p>` : ""}
         ${autres.length ? `<p class="petit">Autres mots pour ce sens : <span lang="de">${autres.map(echapper).join(", ")}</span></p>` : ""}
         <div class="verif-carte"></div>`;

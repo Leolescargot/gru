@@ -149,8 +149,10 @@ export async function afficherTrous(ecran) {
             ${marqueStatut(statutEffectif(f, etats.get(trou.type + ":" + f.id)))}
           </div>
           <p class="phrase-trou" lang="de">${echapper(avant)}<span class="trou" aria-label="mot manquant">&nbsp;</span>${echapper(apres)}</p>
-          <button type="button" class="bouton bouton-petit bouton-indice" id="indice" aria-expanded="false">Indice</button>
-          <p class="indice" id="texte-indice" hidden></p>
+          ${f.example_fr
+            ? `<p class="traduction-phrase">${echapper(f.example_fr)}</p>`
+            : `<button type="button" class="bouton bouton-petit bouton-indice" id="indice" aria-expanded="false">Indice</button>
+               <p class="indice" id="texte-indice" hidden></p>`}
         </div>
         <form class="reponse-trou" novalidate>
           ${qcm
@@ -169,8 +171,9 @@ export async function afficherTrous(ecran) {
       ecran.replaceChildren(colonne);
       window.scrollTo(0, 0);
 
+      // Sans traduction de la phrase (fiche perso), le bouton « Indice » affiche le sens du mot.
       const indice = colonne.querySelector("#indice");
-      indice.addEventListener("click", () => {
+      if (indice) indice.addEventListener("click", () => {
         const texte = colonne.querySelector("#texte-indice");
         texte.textContent = f.fr;
         texte.hidden = false;

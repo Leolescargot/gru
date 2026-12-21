@@ -4,7 +4,7 @@ import { lireDivers } from "../stockage/db.js";
 import { jourLocal } from "../logique/dates.js";
 import { doitRappelerSauvegarde } from "../logique/sauvegarde.js";
 import { exporterSauvegarde } from "../ui/sauvegarde.js";
-import { MODES, carteMode } from "./jouer.js";
+import { MODES, carteMode, carteMixte } from "./jouer.js";
 
 export async function afficherAccueil(ecran) {
   definirEntete({
@@ -36,11 +36,12 @@ export async function afficherAccueil(ecran) {
 
   const modes = MODES.map((m) => carteMode(m, { detail: false }));
   colonne.append(...modes.map((m) => m.element));
+  colonne.append(carteMixte({ detail: false }));
   await Promise.all(modes.map((m) => m.pret));
 
   const suite = document.createElement("p");
   suite.className = "discret petit";
-  suite.textContent = "Vos listes de mots et de verbes s'importent depuis la Bibliothèque. Le mode mixte, les familles de verbes et la série de jours arriveront aux prochaines étapes.";
+  suite.textContent = "Vos listes de mots et de verbes s'importent depuis la Bibliothèque. Les familles de verbes et la série de jours arriveront aux prochaines étapes.";
   colonne.append(suite);
 
   ecran.replaceChildren(colonne);

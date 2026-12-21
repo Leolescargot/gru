@@ -391,7 +391,7 @@ function exempleHtml(fiche) {
     const i = fiche.example_de.indexOf(fiche.cloze);
     html = echapper(fiche.example_de.slice(0, i)) + "<strong>" + echapper(fiche.cloze) + "</strong>" + echapper(fiche.example_de.slice(i + fiche.cloze.length));
   }
-  return `<p class="exemple" lang="de">${html}</p>`;
+  return `<p class="exemple" lang="de">${html}</p>` + (fiche.example_fr ? `<p class="traduction-phrase">${echapper(fiche.example_fr)}</p>` : "");
 }
 
 function auxiliaire(fiche) {
@@ -463,7 +463,7 @@ function dessinerDetail() {
 
 const LIBELLES_CHAMPS = {
   de: "Mot allemand (avec l'article pour un nom)", plural: "Pluriel (ex. -e, ¨e, -n, -)", fr: "Sens français (séparés par « ; »)",
-  example_de: "Phrase d'exemple", cloze: "Mot à trouver dans la phrase (cloze)", alt: "Autres graphies ou variantes acceptées",
+  example_de: "Phrase d'exemple", example_fr: "Traduction de la phrase d'exemple", cloze: "Mot à trouver dans la phrase (cloze)", alt: "Autres graphies ou variantes acceptées",
   note: "Note", pres3: "Présent (3e pers.)", pret3: "Prétérit (3e pers.)", part2: "Participe II (* si sein)", aux_info: "haben ou sein selon le sens"
 };
 
@@ -517,7 +517,7 @@ function dessinerCorrection(zone, e) {
       <div class="groupe">
         ${champs.map((c) => `<div class="correction-champ">
           <label for="champ-${c}">${echapper(LIBELLES_CHAMPS[c] || c)}</label>
-          ${c === "example_de" || c === "fr" || c === "note"
+          ${c === "example_de" || c === "example_fr" || c === "fr" || c === "note"
             ? `<textarea id="champ-${c}" data-champ="${c}"${allemand(c) ? ' lang="de"' : ""} autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false">${echapper(e.fiche[c] || "")}</textarea>`
             : `<input id="champ-${c}" data-champ="${c}" type="text"${allemand(c) ? ' lang="de"' : ""} autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" value="${echapper(e.fiche[c] || "")}">`}
         </div>`).join("")}

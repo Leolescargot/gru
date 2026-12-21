@@ -243,6 +243,7 @@ export async function afficherVerbes(ecran) {
       }
       if (verbe.note) explications.push(`<p>${echapper(verbe.note)}</p>`);
       if (verbe.example_de) explications.push(`<p class="exemple" lang="de">${echapper(verbe.example_de)}</p>`);
+      if (verbe.example_de && verbe.example_fr) explications.push(`<p class="traduction-phrase">${echapper(verbe.example_fr)}</p>`);
 
       function afficherNotation() {
         const p = progressions.get(cleVerbe(verbe)) || null;
