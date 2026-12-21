@@ -41,7 +41,7 @@ export async function afficherAccueil(ecran) {
 
   const suite = document.createElement("p");
   suite.className = "discret petit";
-  suite.textContent = "Vos listes de mots et de verbes s'importent depuis la Bibliothèque. Les familles de verbes et la série de jours arriveront aux prochaines étapes.";
+  suite.textContent = "Vos listes de mots et de verbes s'importent depuis la Bibliothèque. Les familles de verbes sont dans Jouer. La série de jours arrivera à la prochaine étape.";
   colonne.append(suite);
 
   ecran.replaceChildren(colonne);

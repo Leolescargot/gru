@@ -1,13 +1,10 @@
-/* Jouer : accès à chaque mode. Étape 6 : cartes, entraîneur de verbes, phrases à trous et mode mixte ; les familles de verbes arrivent ensuite. */
+/* Jouer : accès à chaque mode : cartes, entraîneur de verbes, phrases à trous, mode mixte et familles de verbes. */
 import { definirEntete } from "../ui/entete.js";
 import { compterVerbesDuJour } from "./verbes.js";
 import { compterCartesDuJour } from "./cartes.js";
 import { compterTrousDuJour } from "./trous.js";
+import { compterFamilles } from "./familles.js";
 import { lireDivers } from "../stockage/db.js";
-
-const A_VENIR = [
-  ["Familles de verbes", "Les verbes préfixés d'une même racine."]
-];
 
 /* Modes jouables : titre, sous-titre, lien, compteur du jour, mot pour « nouveaux ». */
 export const MODES = [
@@ -57,17 +54,25 @@ export function carteMixte({ detail = true } = {}) {
   return a;
 }
 
+/* Familles de verbes : entraînement libre, toujours disponible ; affiche le nombre de familles. */
+export function carteFamilles() {
+  const a = document.createElement("a");
+  a.className = "carte mode";
+  a.href = "#familles";
+  a.innerHTML = `<span class="mode-texte"><strong>Familles de verbes</strong><span class="discret petit">Les verbes préfixés d'une même racine</span><span class="mode-compteur">Entraînement libre</span></span>${FLECHE}`;
+  compterFamilles().then((n) => {
+    if (n > 0) a.querySelector(".mode-compteur").textContent = n + " familles · entraînement libre";
+  }).catch(() => {});
+  return a;
+}
+
 export async function afficherJouer(ecran) {
   definirEntete({ titre: "Jouer" });
   const colonne = document.createElement("div");
   colonne.className = "colonne";
   const cartes = MODES.map((m) => carteMode(m));
   colonne.append(...cartes.map((c) => c.element));
-  colonne.append(carteMixte());
-  const bientot = document.createElement("div");
-  bientot.innerHTML = `<h3>Bientôt</h3>
-    ${A_VENIR.map(([t, d]) => `<div class="carte mode mode-inactif" aria-disabled="true"><span class="mode-texte"><strong>${t}</strong><span class="discret petit">${d}</span></span></div>`).join("")}`;
-  colonne.append(...bientot.childNodes);
+  colonne.append(carteMixte(), carteFamilles());
   await Promise.all(cartes.map((c) => c.pret));
   ecran.replaceChildren(colonne);
 }

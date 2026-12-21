@@ -19,6 +19,7 @@ import { brancherTouches } from "../ui/touches.js";
 import { idVerbe, infinitifAffiche, marqueAuxiliaire, sens, lireVariantes } from "../logique/verbes.js";
 import { NIVEAUX } from "../logique/verbes.js";
 import { LIBELLES_FORMES } from "../logique/entraineur.js";
+import { familles as calculerFamilles, familleDuVerbe } from "../logique/familles.js";
 
 const PAS = 100;              // fiches affichées à la fois (puis « Afficher plus »)
 const TAILLE_MAX = 5e6;       // 5 Mo : au-delà, ce n'est pas une liste de fiches
@@ -28,6 +29,7 @@ const grandEcran = window.matchMedia("(min-width: 768px)");
 const etat = { filtres: { ...FILTRES_VIDES }, selection: null, limite: PAS, filtresOuverts: false, rapport: null, aVerifier: false, edition: null };
 let entrees = [];
 let fichesPerso = [];
+let lesFamilles = []; // familles de verbes (F5), pour le lien « Voir la famille » d'une fiche de verbe
 let ecranCourant = null;
 let retirerTouches = () => {}; // rangée ä ö ü ß du formulaire de correction
 
@@ -49,6 +51,7 @@ async function charger() {
   const [mots, verbes, progressions, etats] = await Promise.all([
     chargerMots(fichesPerso), chargerVerbes(fichesPerso), lireSur("progression"), lireSur("etats")
   ]);
+  lesFamilles = calculerFamilles(verbes);
   entrees = entreesBibliotheque({
     mots, verbes,
     progressions: new Map(progressions.map((p) => [p.cle, p])),
@@ -56,9 +59,13 @@ async function charger() {
   });
 }
 
-export async function afficherBibliotheque(ecran) {
+/* Fiche ouverte quand on est parti vers sa famille ; « #bibliotheque/fiche » la rouvre au retour. */
+let ficheAvantFamille = null;
+
+export async function afficherBibliotheque(ecran, parametre = "") {
   ecranCourant = ecran;
-  etat.selection = null;
+  etat.selection = parametre === "fiche" ? ficheAvantFamille : null;
+  ficheAvantFamille = null;
   etat.rapport = null;
   etat.edition = null;
   etat.aVerifier = false;
@@ -401,6 +408,15 @@ function auxiliaire(fiche) {
   return "Auxiliaire haben.";
 }
 
+/* Lien vers la famille d'un verbe (racine ou verbe préfixé), s'il en a une. */
+function lienFamille(f) {
+  const id = familleDuVerbe(lesFamilles, f.id);
+  if (!id) return "";
+  const g = lesFamilles.find((x) => x.id === id);
+  const racine = infinitifAffiche(g.racine.inf);
+  return `<a class="bouton bouton-large lien-famille" href="#familles/${encodeURIComponent(id)}">Famille de <span lang="de">${echapper(racine)}</span><small>${g.membres.length} verbe${g.membres.length > 1 ? "s" : ""} préfixé${g.membres.length > 1 ? "s" : ""}</small></a>`;
+}
+
 function dessinerDetail() {
   const zone = document.getElementById("detail");
   if (!zone) return;
@@ -428,7 +444,8 @@ function dessinerDetail() {
           return `<div class="ligne"><span>${echapper(LIBELLES_FORMES[forme])}</span><strong lang="de" class="texte-droite">${echapper(f[forme])}${autres.length ? `<small class="discret"> ou ${echapper(autres.join(", "))}</small>` : ""}</strong></div>`;
         }).join("")}
       </div>
-      <p class="petit auxiliaire">${echapper(auxiliaire(f))}</p>`;
+      <p class="petit auxiliaire">${echapper(auxiliaire(f))}</p>
+      ${lienFamille(f)}`;
   } else {
     const lignes = [];
     if (f.plural) lignes.push("Pluriel : " + f.plural);
@@ -457,6 +474,8 @@ function dessinerDetail() {
   const supprimer = zone.querySelector("#supprimer-fiche");
   if (supprimer) supprimer.addEventListener("click", () => retirer(e));
   dessinerVerification(zone.querySelector("#verification"), e);
+  const versFamille = zone.querySelector(".lien-famille");
+  if (versFamille) versFamille.addEventListener("click", () => { ficheAvantFamille = e.cle; });
 }
 
 /* ---------- Vérification d'une fiche (F6) ---------- */
