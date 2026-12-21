@@ -306,6 +306,14 @@ def main():
           return { inf, juste: !!bien, boite: p ? p.boite : null };""")
         verifier(v["inf"] == "sein" and v["juste"] and v["boite"] == 2,
                  "hors ligne : l'entraîneur de verbes charge data/verbes.csv, corrige et enregistre (sein en boîte 2)")
+        b = nav.js("""
+          location.hash = '#bibliotheque';
+          for (let i = 0; i < 30 && !document.getElementById('compte'); i++) await new Promise((ok) => setTimeout(ok, 100));
+          const compte = document.getElementById('compte') ? document.getElementById('compte').textContent : null;
+          location.hash = '#accueil';
+          await new Promise((ok) => setTimeout(ok, 300));
+          return { compte };""")
+        verifier(b["compte"] == "260 fiches", "hors ligne : la bibliothèque affiche les 260 verbes (%s)" % b["compte"])
 
         # 3. Version 2 publiée : 1er lancement en ligne = bandeau, 2e lancement = version 2
         changer_version(copie, 2)
